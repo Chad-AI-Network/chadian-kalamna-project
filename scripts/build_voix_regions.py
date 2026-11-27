@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 « D'autres voix du Tchad » : la rangée de visages sous la bande des voix,
@@ -88,17 +87,17 @@ def main() -> None:
         ]
     lignes += ["  </ul>"]
     if provisoires:
-        lignes.append('  <p class="kn-vregions__note">Sons provisoires&nbsp;: un court motif musical tient la place '
-                      "de chaque enregistrement, en attendant les voix enregistrées dans chacune de ces langues. "
-                      "Les visages sont des illustrations.</p>")
+        lignes.append('  <p class="kn-vregions__note"> '
+                      " "
+                      "</p>")
     else:
-        lignes.append('  <p class="kn-vregions__note">Les visages sont des illustrations&nbsp;: ils ne représentent pas '
-                      "les personnes enregistrées.</p>")
+        lignes.append('  <p class="kn-vregions__note"> '
+                      ".</p>")
     lignes += ["</div>", "```", ""]
     OUT.write_text("\n".join(l for l in lignes if l != ""), encoding="utf-8")
     print(f"_includes/_voix_regions.qmd : {len(voix)} voix, dont {provisoires} au son provisoire")
     if manquants:
-        print("  ATTENTION, fichiers son introuvables :", ", ".join(manquants))
+        print("...", ", ".join(manquants))
 
 
 if __name__ == "__main__":

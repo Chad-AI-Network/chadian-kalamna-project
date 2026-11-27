@@ -2,7 +2,7 @@
 <ul class="kn-team" data-cascade>
   <li class="kn-rev">
     <button type="button" class="kn-member" data-fiche="fiche-harane" aria-haspopup="dialog">
-      <span class="kn-member__photo"><img src="images/AbdelazizHaraneprofil.png" alt="" width="339" height="394" loading="lazy"><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
+      <span class="kn-member__photo"><img src="images/AbdelazizHaraneprofil.jpg" alt="" width="339" height="394" loading="lazy"><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
       <span class="kn-member__nom" translate="no">Abdel-aziz Harane Abounounou</span>
       <span class="kn-member__role">Responsable technique</span>
       <span class="visually-hidden">— ouvrir la fiche</span>
@@ -34,10 +34,12 @@
       <h2 id="titre-harane" translate="no">Abdel-aziz Harane Abounounou</h2>
       <p class="kn-fiche__role">Responsable technique</p>
       <div class="kn-fiche__liens"><a href="https://linkedin.com/in/abdel-aziz-harane" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a><a href="https://github.com/abdelazizharane" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a><a href="wwww.abdelazizharane.com" rel="noopener"><i class="bi bi-globe2" aria-hidden="true"></i>Site personnel</a></div>
-      <div class="kn-fiche__bio"><p>Fondateur de Chad AI Network et ingénieur en Machine Learning et Traitement Automatique des Langues (TAL). Il dirige le développement technique du programme Kalam-na, consacré à la documentation, la collecte, la structuration et la digitalisation des langues tchadiennes. Ses travaux portent notamment sur les technologies de la parole, la reconnaissance et la synthèse vocales, la traduction automatique et le développement de ressources linguistiques pour ses langues. Il a contribué à constituer un corpus de plus de 58 000 segments de parole couvrant les 16 langues Sara et à développer des outils et ressources pour leur intégration dans les systèmes d&#x27;IA.</p></div>
+      <div class="kn-fiche__bio"><p>Fondateur de Chad AI Network et ingénieur en Machine Learning et Traitement Automatique des Langues (TAL). Il dirige le développement technique du programme Kalam-na, consacré à la documentation, la collecte, la structuration et la digitalisation des langues tchadiennes.</p></div>
     </div>
   </div>
 </dialog>
+
+<!--
 <dialog id="fiche-florian-lionnet" class="kn-fiche" aria-labelledby="titre-florian-lionnet">
   <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
   <div class="kn-fiche__corps">
@@ -64,5 +66,6 @@
     </div>
   </div>
 </dialog>
+-->
 <script src="assets/js/equipe.js" defer></script>
 ```

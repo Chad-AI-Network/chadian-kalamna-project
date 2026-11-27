@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Kalam-na — fiches d'équipe
+   fiches d'équipe
    --------------------------------------------------------------------------
    Chaque portrait ouvre la fiche <dialog> correspondante. On s'appuie sur
    l'élément natif : le piège au clavier, la touche Échap et le retour du
@@ -15,7 +15,7 @@
     var d = document.getElementById(id);
     if (!d) return;
     if (typeof d.showModal === "function") d.showModal();
-    else d.setAttribute("open", "");          // navigateurs sans <dialog> modal
+    else d.setAttribute("open", ""); // navigateurs sans <dialog> modal
     d.__declencheur = declencheur;
   }
 

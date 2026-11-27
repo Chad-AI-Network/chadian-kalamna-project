@@ -3,11 +3,8 @@
 # --------------------------------------------------------------------------
 # Ce fichier est la SEULE source des sections « Axes de recherche »,
 # « Projets et travaux » et « Publications et contributions ».
-# Ajouter un projet = ajouter un bloc « type: projet » ci-dessous, puis
-# relancer « quarto render ». La page, les compteurs des axes et les filtres
-# se mettent à jour d'eux-mêmes : il n'y a rien d'autre à modifier.
 #
-# Règles éditoriales (à respecter pour chaque ajout) :
+# Règles éditoriales (pour chaque ajout) :
 #   - texte brut uniquement (pas de HTML ni de Markdown dans les valeurs) ;
 #   - « resultats » ne contient que ce qui existe et se vérifie ;
 #   - un projet n'est jamais présenté comme un résultat publié ;

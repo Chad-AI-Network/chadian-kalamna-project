@@ -94,7 +94,7 @@ include-after-body: _includes/footer.html
       <p class="kn-rjoindre__appel">Les contributions de terrain comptent autant que le code.</p>
     </div>
     <div class="kn-rjoindre__actions">
-      <a class="kn-btn kn-btn--encre" href="communaute.html">Modalités de contribution <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+      <a class="kn-btn kn-btn--encre" href="mailto:contact@chadainetwork.org">Nous écrire <i class="bi bi-envelope" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>

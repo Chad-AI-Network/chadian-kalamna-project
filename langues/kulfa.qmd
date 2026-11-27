@@ -1,0 +1,32 @@
+---
+title: "Kulfa"
+pagetitle: "Kulfa — langue documentée par Kalam-na"
+description-meta: "Kulfa : famille, classification, vitalité, corpus et ressources réunis par le programme Kalam-na sur les langues du Tchad."
+toc: true
+toc-title: "Sur cette page"
+body-classes: kn-page-langue
+---
+
+
+```{=html}
+<div class="kn-lfiche kn-lfiche--page">
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">kxj</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">kulf1238</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div></dl>
+  <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Peripherique</li><li>Koulfaic</li></ol></section>
+  <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">2 395</span> segments, 1 h 23 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">2 421</span> lignes, français et anglais</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
+</div>
+```
+
+
+## Corpus audio
+
+**2 395 segments audio**, soit 83,02 minutes de parole — 4,1&nbsp;% du corpus sara, qui couvre seize langues. Enregistrements convertis du MP3 vers le WAV, un seul canal, 16&nbsp;bits. Décompte du corpus Kalam-na, novembre 2026 ; détail des seize langues sur la page [Ressources](../corpus.qmd#audio).
+
+
+## Corpus de traduction
+
+**2 421 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
+
+
+[← Revenir au catalogue des langues](../langues.qmd#kxj)
+

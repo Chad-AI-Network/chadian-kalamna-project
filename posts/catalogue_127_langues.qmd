@@ -1,0 +1,282 @@
+---
+title: "127 langues : familles, territoires, vitalité (comment le catalogue a été construit)"
+author: "Abdel-aziz Harane Abounounou"
+date: "2026-11-14"
+categories: [Données, Catalogue, Linguistique]
+couverture: "assets/img/mosaique/couv-catalogue.svg"
+image: "../assets/img/partage/couv-catalogue.png"
+description: >-
+  Combien de langues compte le Tchad, à quelles familles appartiennent-elles,
+  où se parlent-elles, lesquelles sont menacées, et que savons-nous vraiment
+  de chacune ? Un état des lieux du catalogue, famille par famille, avec ses
+  sources et ses limites.
+---
+
+::: {.kn-bref}
+En bref
+
+- Le catalogue suit un inventaire unique : les **127 langues autochtones** de la fiche pays d'Ethnologue, soit **123 langues vivantes et 4 langues éteintes**.
+- Trois grands ensembles : **afro-asiatique (55)**, **nilo-saharien (46)**, **niger-congo (23)**, et trois cas à part : un isolat, une langue des signes, une langue non classée.
+- Les trois quarts des langues localisées au Tchad ont leur point de référence au sud de la latitude de N'Djamena ; le nord saharien n'en compte qu'une poignée.
+- Selon les statuts compilés par Glottolog, **40 langues sur 127** ne se transmettent plus normalement aux enfants (risquent de disparaître).
+- Le projet documente aujourd'hui **20 langues**: il en reste **107 sans aucune ressource** de notre part.
+
+**_Très bonne lecture !_**
+:::
+
+Le laal se parle dans deux villages des bords du Chari, _Gori_ et _Damtar_, par quelque 800 personnes. On ne lui connaît aucune langue parente. Plus au sud-ouest, le Ngambay sert de langue d'échange dans tout le sud du pays et jusqu'à N'Djamena ; il compte, selon les estimations, autour d'un million de locuteurs (les chiffres datent et peut être bien au-delà). Les deux figurent dans notre catalogue avec le même statut : une ligne, un code, une fiche.
+
+Ce contraste dit l'essentiel de la diversité linguistique du Tchad. Elle n'est pas seulement grande ; elle est faite de langues de tailles, d'histoires et d'états de santé (eh bien, on parle de vitalité ici; ne vous nous prenez pas) très différents.
+En effet, dans cet article, nous expliquons comment nous les avons comptées, comment nous les classons, où elles se parlent, lesquelles sont menacées et ce que nous savons (ou ne savons pas encore) de chacune. Tous les chiffres qui suivent se recalculent à partir de fichiers publiés ; la dernière partie dit comment.
+
+## Compter : 123, 127, ou 126 ?
+
+Le texte de présentation du projet parlait de 123 langues ; notre catalogue en affiche 127. Les deux chiffres sont exacts et viennent de la même source. Ethnologue, l'inventaire de référence publié par SIL International, recense au Tchad **123 langues autochtones vivantes**, auxquelles s'ajoutent **4 langues autochtones aujourd'hui éteintes** et 6 langues non autochtones établies dans le pays dont le français et l'arabe standard, les deux langues officielles.
+
+Nous avons choisi de garder les quatre langues éteintes. Une langue disparue a encore un code, une bibliographie, parfois des enregistrements et des descendants qui s'en réclament ; la retirer du catalogue reviendrait à effacer la trace de sa disparition. D'après les statuts que compile Glottolog, ces quatre langues sont le **berakou** et le **horo** (deux langues sara-baguirmiennes), le **mabire** et le **muskum** (deux langues tchadiques). Le mabire comptait encore trois locuteurs au début des années 2000, dans le Guéra. Cependant, nous ne savons pas sur leur état actuel en termes de locuteurs, en date de 2026.
+
+On pourrait aussi descendre à 126. Ethnologue attribue un code propre au **buso** \[bso\], mais Glottolog a retiré cette entrée : selon les travaux qu'il cite, le buso est la même langue que le **kwang** \[kvi\], déjà inventorié. Nous gardons les deux lignes, parce que notre règle est de suivre un seul inventaire ; mais la fiche du buso le signale.
+
+La règle, justement, tient en une phrase : **une langue n'entre au catalogue que si son code ISO 639-3 figure dans la liste des langues autochtones de la fiche pays d'Ethnologue.** Notre jeu de travail compte 138 entrées ; les onze qui restent hors du catalogue sont sept langues qu'Ethnologue ne compte pas parmi les langues autochtones du Tchad (le français et l'arabe standard), langues officielles, le haoussa ou l'arabe soudanais — et quatre variétés sara qui n'ont pas de code ISO 639-3 : bebote, daba, kabana et nar. Elles restent dans le fichier et comptent dans nos corpus ; elles n'apparaissent simplement pas dans la liste des 127.
+
+**_Attention_** : le catalogue ne prétend pas recenser toutes les langues parlées au Tchad. Il y a plusieurs sources qui divergent. Cependant, le catalogue suit l'inventaire d'Ethnologue et ne retient que les langues autochtones qui y figurent.
+
+## Qu'est-ce qu'une « langue » dans ce catalogue ?
+
+Le mot recouvre une décision. Ethnologue distingue deux langues quand leurs locuteurs ne se comprennent pas sans les avoir apprises et peut aussi les séparer quand elles portent depuis longtemps des identités ethnolinguistiques distinctes, même si l'intercompréhension existe. Chaque langue ainsi définie reçoit un code de trois lettres, le code **ISO 639-3** et qui est issu des codes d'Ethnologue et devenu norme internationale.
+
+_Pour nous, le code est la clé :_ c'est lui qui relie notre fichier à Ethnologue, à Glottolog, aux archives et aux corpus. Les noms, eux, varient. Une même langue peut porter un nom d'usage, un nom donné par les voisins et un autonyme : le laal est appelé « gori » par ses voisins, du nom de son village d'origine ; la langue que l'étude sara de 2025 nommait « bebiondo » est celle que le projet collecte sous les noms **nangnda** et **bediondo** et qu'Ethnologue enregistre comme bedjond \[bjv\]. Nous avons identifié ce dernier cas en juillet 2026 ; la variété a rejoint le catalogue sous son code.
+
+## Trois grands ensembles, trois façons de les classer
+
+### Le classement d'Ethnologue
+
+C'est celui que le catalogue affiche dans sa colonne « Famille ». Il répartit les 127 langues ainsi :
+
+| Phylum (Ethnologue) | Langues | Part |
+|:---|---:|---:|
+| Afro-asiatique | 55 | 43 % |
+| Nilo-saharien | 46 | 36 % |
+| Niger-congo | 23 | 18 % |
+| Isolat (laal) | 1 | - |
+| Langue des signes | 1 | - |
+| Non classée (kujarge) | 1 | - |
+| **Total** | **127** | |
+
+
+Trois des quatre grands ensembles que Joseph Greenberg avait proposés pour l'Afrique se rencontrent donc sur le territoire tchadien. Seul manque le khoisan, parlé en Afrique australe et orientale.
+
+### Le classement de Glottolog
+
+Glottolog, la base généalogique publiée par l'Institut Max Planck d'anthropologie évolutionniste de Leipzig, ne reconnaît pas le **nilo-saharien** comme une famille démontrée. Il le découpe en six familles indépendantes : soudanique central, maban, saharien, tama, fur et daju. Il ne retient pas non plus le niger-congo comme un tout et place nos 23 langues dans l'**atlantique-congo**. Ces écarts ne sont pas des erreurs de l'une ou l'autre source : ils reflètent un débat ouvert en linguistique historique, où la parenté de ces familles reste une hypothèse.
+
+| Famille (Glottolog 5.2) | Langues | Sous-groupes présents au Tchad |
+|:---|---:|:---|
+| Afro-asiatique | 54 | tchadique oriental 35, biu-mandara 11, masa 7 ; sémitique 1 (arabe tchadien) |
+| Soudanique central | 25 | sara-bongo-baguirmien : sara central 11, bagirmien 7, sara périphérique 4, autres 3 |
+| Atlantique-congo | 23 | groupe bua 10, groupe kim 3, day 1, mbum 7, peul 2 |
+| Maban | 9 | maba, masalit, karanga, runga, kibet… |
+| Saharien | 5 | zaghawa ; kanembu, kanuri ; tedaga, dazaga |
+| Tama | 3 | tama, assangori, mararit |
+| Fur | 2 | fur, amdang |
+| Daju | 2 | daju du Dar Sila, daju du Dar Daju |
+| Isolats | 2 | laal, kujarge |
+| Langue des signes | 1 | langue des signes tchadienne |
+| Entrée retirée | 1 | buso (= kwang) |
+| **Total** | **127** | |
+
+: Les mêmes 127 langues selon la classification généalogique de Glottolog 5.2, retrouvée par le code ISO 639-3. {.striped}
+
+Les deux tableaux se recoupent exactement : les 46 langues « nilo-sahariennes » d'Ethnologue sont les 25 + 9 + 5 + 3 + 2 + 2 langues des six familles de Glottolog ; l'écart de une langue sur l'afro-asiatique tient au buso ; le kujarge, « non classé » chez Ethnologue, est un isolat chez Glottolog.
+
+## Famille par famille
+
+### Afro-asiatique : les langues tchadiques et l'arabe tchadien
+
+La famille **tchadique** tient son nom du lac Tchad. Elle compte environ 170 langues réparties entre le Nigeria, le Cameroun, le Tchad et le Niger, la plus parlée étant le _Haoussa_. Elle se divise en quatre branches ; trois sont présentes au Tchad et totalisent **53 langues** du catalogue, soit la plus grande famille du pays.
+
+- **Le tchadique oriental (35 langues)** est presque entièrement tchadien. Sa sous-branche A s'étend surtout dans la Tandjilé et le Mandoul (nancere, gabri, kera, kwang, lele, kabalai, kimré, soumraye) avec des prolongements vers le Guéra. Sa sous-branche B se concentre dans le Guéra et ses abords : une vingtaine de langues, dont le dangaléat, le migaama, le bidiyo, le mubi, le toram, le birgit ou le barein. _Joseph Lovestrand_ en a proposé en 2012 une classification interne détaillée. C'est dans ce domaine que se trouve le mabire, l'une des quatre langues éteintes du catalogue et bien des langues aux communautés de quelques milliers de personnes. _Nous vous epargnons les détails et dont vous pouvez consulter la fiche de chaque langue dans le catalogue._
+- **Le biu-mandara, ou tchadique central (11 langues)**, occupe l'ouest du pays, le long du Chari, du Logone et du lac : langues kotoko (lagwan, mser, maslam, malgbe, mpade, majera), buduma des îles du lac, musgu, mbara, gidar. Beaucoup de ces langues sont partagées avec le Cameroun.
+- **Le masa (7 langues)** se parle dans le Mayo-Kebbi Est et les deux Logone : masana, marba, musey, pévé, mesme, herdé, ngete.
+
+L'**arabe tchadien** est la seule langue sémitique de l'inventaire. Langue maternelle d'une partie de la population, il est surtout la grande langue véhiculaire (quotidienne) et commerciale du pays. Il ne faut pas le confondre avec l'arabe standard, langue officielle et non autochtone.
+
+### Soudanique central : le domaine sara-bongo-baguirmien
+
+Les 25 langues soudaniques centrales du catalogue appartiennent presque toutes au groupe **sara-bongo-baguirmien**, une quarantaine de langues réparties entre le Tchad, la Centrafrique, le Soudan, le Soudan du Sud et la RD Congo. Pascal Boyeldieu (CNRS, LLACAN) en a étudié la filiation à travers la comparaison de leurs systèmes tonals, et un lexique comparatif historique, réalisé avec Pierre Nougayrol et Pierre Palayer, est consultable en ligne.
+
+- **Le sara central (11 langues)** est le cœur du domaine, dans les deux Logone, le Mandoul, la Tandjilé et le Moyen-Chari : ngambay, sar, mbay, gulay, laka, kaba, mango, gor, ngam, bedjond et le horo, éteint.
+- **Le bagirmien (7 langues)** s'étend vers le nord et l'est, du Chari-Baguirmi au Guéra et au Salamat : bagirmi, kenga, naba, jaya, gula, morom, et le berakou, éteint.
+- **Le sara périphérique (4 langues)** regroupe les deux variétés sara kaba (Moyen-Chari, Salamat), le disa et le kulfa.
+- Trois langues complètent l'ensemble : le **sinyar**, le **luto** et le **fongoro**, ce dernier presque éteint.
+
+C'est dans ce domaine que Kalam-na a commencé son travail : les seize langues de notre [corpus](../corpus.qmd#audio) en relèvent toutes. Parmi les langues du catalogue que Glottolog range dans le sara central, **les dix langues vivantes sont enregistrées** ; seul manque le horo, qui n'a plus de locuteurs.
+
+### Les autres familles du « nilo-saharien »
+
+- **Maban (9 langues)**, à l'est, dans le Ouaddaï, le Sila et le Salamat : le maba, langue du royaume historique du Ouaddaï, le masalit, partagé avec le Darfour, le karanga, le kendeje, le marfa, le massalat, le surbakhal, le runga et le kibet. John Edgar en a publié la grammaire du masalit et un lexique comparatif du groupe.
+- **Saharien (5 langues)**, du lac au Tibesti : le **kanembu** et le **kanuri** au Kanem et au Lac ; le **tedaga** et le **dazaga**, les deux langues teda-daza du Tibesti et du Borkou ; le **zaghawa** (ou beria), dans l'Ennedi Est et le Wadi Fira, décrit notamment par Angelika Jakobi et Joachim Crass.
+- **Tama (3 langues)** : tama, assangori (ou sungor) et mararit, au Wadi Fira, au Ouaddaï et au Sila.
+- **Fur (2 langues)** : le fur, langue du Darfour, présente au Sila, et l'amdang, au Wadi Fira.
+- **Daju (2 langues)** : les dajus du Dar Sila et du Dar Daju.
+
+### Atlantique-congo : les langues « adamawa » et le peul
+
+Les 23 langues de cet ensemble se répartissent en trois groupes, tous dans la moitié sud.
+
+- **Le groupe bua (10 langues)**, l'ancien « Adamawa 13 » de Greenberg, entre le Chari et le massif du Guéra : bua, niellim, tunia, noy le long du moyen Chari (la branche « riveraine »), fania, zan gula, bon gula, gula iro, koke et bolgo plus à l'est (la branche « intérieure »). Pascal Boyeldieu, Raimund Kastenholz, Ulrich Kleinewillinghöfer et Florian Lionnet en ont dressé un état de l'art comparatif en 2018.
+- **Le groupe kim (3 langues)** : kim, besme, goundo et le **day**, seul de son rameau, dans le Logone Oriental. À la fin des années 1990, le goundo n'était plus parlé que par vingt à trente personnes de plus de cinquante ans.
+- **Le groupe mbum (7 langues)**, au sud-ouest : tupuri et mundang dans les Mayo-Kebbi, mambai, kuo, karang, nzakambay et pana vers les Logone, souvent à cheval sur le Cameroun ou la Centrafrique.
+- Enfin, deux variétés de **peul** : le fulfulde de l'Adamawa et celui du Baguirmi.
+
+### Les cas à part
+
+- **Le Laal** est l'une des rares langues isolées d'Afrique. Décrit d'abord par Pascal Boyeldieu à la fin des années 1970, il fait depuis 2010 l'objet d'une documentation approfondie menée par Florian Lionnet. Il porte des traces de contact avec les langues bua et tchadiques voisines, mais aucune parenté n'a pu être établie.
+- **Le kujarge** était parlé en 1981 par un millier de personnes, dans quelques villages autour du Jebel Mirra et de l'autre côté de la frontière soudanaise ; on ne le connaît que par une liste d'environ deux cents mots. Ethnologue le laisse non classé, Glottolog le traite en isolat, et plusieurs chercheurs y voient une langue tchadique orientale isolée de ses parentes.
+- **La langue des signes tchadienne** est la seule langue des signes de l'inventaire. Glottolog la rattache aux langues des signes issues de la langue des signes américaine, diffusée à partir des années 1960 par les écoles qu'a fondées Andrew Foster ; les enseignants tchadiens pour sourds sont souvent formés au Nigeria. Bientôt, le projet Kalam-na commencera à documenter cette langue (bien evidemment avec leur communauté), qui est la langue maternelle de nombreux sourds tchadiens.
+- **Le buso**, déjà évoqué, est une entrée administrative plus qu'une langue : Glottolog l'identifie au kwang, et le catalogue des langues menacées note que son usage se limitait à la caste des forgerons de la ville de Bousso.
+
+## Où se parlent-elles ?
+
+Situer 127 langues sur une carte demande des données que nous n'avons pas encore produites nous-mêmes : des relevés de villages, géoréférencés et attribués. Deux sources donnent néanmoins une première image.
+
+### Ce que disent les points de Glottolog
+
+Glottolog attribue à chaque langue un point de référence (un seul point), pas une aire de diffusion. Pour 110 des 127 langues, ce point tombe au Tchad ; pour les 17 autres, il est placé dans un pays voisin (neuf au Cameroun, trois au Soudan, deux au Niger, deux en Centrafrique, un au Nigeria), parce que ces langues sont transfrontalières : le tupuri, le masana, les langues kotoko, le fur, le masalit, le kanuri…
+
+Sur les 110 points situés au Tchad :
+
+- **84 se trouvent au sud de la latitude de N'Djamena** (12,1° N) ;
+- **25 entre N'Djamena et le 16ᵉ parallèle**, dans la bande sahélienne, du lac au Ouaddaï ;
+- **un seul au nord du 16ᵉ parallèle**, dans les espaces sahariens : celui du zaghawa. (Le point du tedaga est placé au Niger et pourtant la langue se parle au Tibesti et au Borkou.)
+
+Le contraste est saisissant. Le nord, qui couvre une grande partie du territoire, compte une poignée de langues sahariennes parlées sur d'immenses étendues ; le sud et le centre, beaucoup plus petits, en concentrent l'essentiel. Le massif du Guéra en est l'exemple extrême : **26 des 110 points** tombent dans un rectangle d'environ 255 km sur 270 km tracé autour du massif, soit à peine plus de 5 % du territoire. S'y côtoient des langues tchadiques orientales, bua, bagirmiennes et daju (quatre familles différentes).
+
+## Lesquelles sont menacées ?
+
+La vitalité d'une langue se mesure d'abord à sa transmission : les enfants l'apprennent-ils encore à la maison ? L'échelle de référence est l'**EGIDS** (*Expanded Graded Intergenerational Disruption Scale*), proposée par Paul Lewis et Gary Simons en 2010 à partir de l'échelle de Joshua Fishman. Glottolog en tire un statut agrégé, compilé à partir de plusieurs sources (Ethnologue, le catalogue des langues menacées ElCat, et d'autres), que nous reprenons ici pour les 127 langues.
+
+| Statut agrégé (Glottolog) | Ce que cela veut dire | Langues |
+|:---|:---|---:|
+| Non menacée | transmise aux enfants (EGIDS 6a ou mieux) | 68 |
+| Menacée | parlée par toutes les générations, mais perd des locuteurs (6b) | 19 |
+| En recul | les parents la parlent, ne la transmettent plus (7) | 29 |
+| Moribonde | seuls les grands-parents la parlent (8a) | 5 |
+| Presque éteinte | quelques locuteurs âgés (8b) | 2 |
+| Éteinte | plus de locuteurs (9 et 10) | 4 |
+| **Total** | | **127** |
+
+: Vitalité des 127 langues du catalogue selon le statut agrégé de Glottolog 5.2. {.striped}
+
+**68 langues sur 127** sont transmises normalement. Les **40** des quatre dernières lignes ne le sont plus, ou plus du tout. Les noms comptent plus que les totaux :
+
+- **éteintes** : berakou, horo, mabire, muskum ;
+- **presque éteintes** : fongoro, goundo ;
+- **moribondes** : boor, buso, massalat, mser, noy ;
+- **en recul**, notamment : le laal, le kujarge, le kulfa (l'une de nos seize langues sara), plusieurs langues bua (fania, zan gula, bon gula, koke, tunia, niellim), et de nombreuses langues tchadiques du Guéra et du Batha (barein, toram, sokoro, saba, mawa, zerenkel…).
+
+La menace est très inégale selon les groupes. Elle touche **7 des 10 langues bua**, 2 des 3 langues kim, 5 des 11 langues biu-mandara, 14 des 35 langues tchadiques orientales et 3 des 9 langues maban, contre 4 des 22 langues sara et bagirmiennes, dont deux déjà éteintes. À l'inverse, aucune langue masa, mbum, saharienne, tama ou daju n'est signalée en recul. Ce sont surtout les petites langues du centre du pays qui cèdent, au profit de l'arabe tchadien et des grandes langues régionales.
+
+Ces statuts restent des estimations, parfois anciennes et les sources se contredisent. Certaines sources attribuent au horo 6 200 locuteurs et un statut « moribond » ; Ethnologue et Glottolog le donnent pour éteint. Pour le massalat, l'atlas avance 21 000 locuteurs quand le catalogue des langues menacées le juge « en grand danger », avec une certitude qu'il chiffre lui-même à 20 %. Nous ne tranchons pas ces désaccords et en effet seule une enquête sur le terrain permettra de conclure.
+
+## Combien de locuteurs ?
+
+C'est la question la plus souvent posée et celle où nous sommes le plus prudents. D'ailleurs, ces chiffres restent des estimations, parfois anciennes (voir très anciennes) et les sources se contredisent.
+Les chiffres que nous publions viennent de l'atlas transmis au projet, pour 83 langues, sans date d'enquête ni source précise. Ils donnent un ordre de grandeur, pas une mesure.
+
+Selon ces chiffres, la langue médiane du catalogue compte environ **31 000 locuteurs** (_attention :_ les chiffres datent et peut être plus de deux millions chacun actuellement). Deux langues dépassent le demi-million : l'arabe tchadien et le ngambay (), ce dernier avec environ un million de locuteurs, ce que d'autres sources confirment. Onze se situent entre 100 000 et 500 000 : maba, masana, tupuri, kanembu, peul de l'Adamawa, zaghawa, mbay, fur, dazaga, buduma, masalit. À l'autre extrémité, dix langues comptent moins de 10 000 locuteurs, dont le laal, environ 750.
+
+Autrement dit, l'essentiel de la diversité linguistique du Tchad repose sur des communautés de quelques milliers à quelques dizaines de milliers de personnes. C'est la situation où une langue disparaît le plus vite quand la transmission s'interrompte et où la documentation compte le plus.
+
+**_Sur cet aspect, les statistiques de vitalité et de locuteurs se recoupent : les langues les plus menacées sont aussi celles qui comptent le moins de locuteurs. Et puis, seule une étude de terrain, une fois de plus, permettra de savoir si ces chiffres sont encore d'actualité (beaucoup sont caducs)._**
+
+## « Documentée » ne veut pas dire « répertoriée »
+
+Une langue est dite **documentée** dans notre catalogue dès que le projet dispose pour elle d'un corpus, d'un alphabet relevé, d'un échantillon ou d'un outil publié. À ce jour, cela concerne **20 langues** :
+
+- les **seize langues Sara** de notre corpus de 58 647 segments audio, plus de 35 heures de parole et 72 314 lignes de traduction (voir l'[état du corpus](etat_du_corpus_sara.qmd)) ;
+- l'**arabe tchadien**, pour lequel un tokeniseur a été entraîné
+- le **laal**, pour lequel un corpus de 1 000 phrases a été obtenu auprès de chercheurs
+- Le **Gourane (_Tedaga & Dazaga_)**, pour lequel un corpus de plus 1 000 phrases a été constitué.
+- ...
+
+Treize de ces langues appartiennent à l'inventaire des 127 ; les quatre autres sont les variétés sara sans code (bebote, daba, kabana, nar). Les deux chiffres ne se soustraient donc pas : 20 langues documentées, mais **107 langues de l'inventaire sur 127 n'ont encore aucune ressource produite par le projet**.
+
+La répartition est très déséquilibrée et nous préférons le dire :
+
+| Ensemble | Langues au catalogue | Documentées par Kalam-na |
+|:---|---:|---:|
+| Soudanique central (sara-bongo-baguirmien) | 25 | 12 |
+| Afro-asiatique (dont arabe tchadien) | 55 | 1 |
+| Maban, saharien, tama, fur, daju | 21 | 0 |
+| Atlantique-congo | 23 | 0 |
+| Laal, kujarge, langue des signes | 3 | 0 |
+| **Total** | **127** | **13** |
+
+: Langues de l'inventaire documentées par le projet, par ensemble. {.striped}
+
+Aucune des 53 langues tchadiques, aucune langue bua, aucune langue saharienne ou maban n'est encore couverte par nos corpus. C'est la conséquence d'un choix : commencer par un ensemble cohérent, les langues sara, pour mettre au point les méthodes. Et c'est la direction des prochaines collectes.
+
+Ce chiffre ne mesure que **notre** travail. Beaucoup de ces langues ont été décrites par d'autres, parfois depuis des décennies : le laal, documenté dans le cadre du programme DoBeS ; les langues bua, objet d'un projet comparatif ; les langues tchadiques du Guéra, décrites notamment par Khalil Alio (_Un grand linguiste auquel nous avons un grand respect et devons beaucoup entant que Tchadiens_) et Herrmann Jungraithmayr et classées par Joseph Lovestrand ; les langues sara-bongo-baguirmiennes, étudiées au LLACAN. Glottolog en recense la bibliographie, langue par langue.
+
+## Les cas qui résistent
+
+Un catalogue honnête montre ses cas litigieux. En voici quatre, tous visibles dans les fichiers :
+
+- **Les variétés sara sans code.** Le bebote, le daba, le kabana et le nar sont enregistrés dans notre corpus, mais n'ont pas de code ISO 639-3. Faut-il demander des codes, ou les rattacher à des langues existantes ? La réponse demande une étude d'intercompréhension que nous n'avons pas faite.
+- **Le bedjond et le sar.** L'étude sara de 2025 associait le code \[bjv\] au sar. L'inventaire donne au sar le code \[mwm\] et attribue \[bjv\] au bedjond, que nous collectons sous les noms nangnda et bediondo. Nous avons corrigé, et gardé la trace de l'ancienne attribution.
+- **Le buso et le kwang.** Deux codes, une seule langue selon Glottolog. Nous suivons l'inventaire, mais la fiche le dit.
+- **Les langues éteintes que l'atlas croit vivantes.** Le cas du horo n'est pas isolé : l'atlas transmis au projet a été confronté au registre ISO 639-3 et à Glottolog, et une partie importante de ses couples nom–code posent problème. Aucune valeur n'a été remplacée en silence : la valeur reçue, la proposition et le motif sont conservés côte à côte.
+
+## Vérifier par soi-même
+
+Trois fichiers sont [publiés avec le site](../corpus.qmd#catalogue) : le jeu de travail complet (`langues_tchad.csv`, 138 lignes), l'inventaire de référence (`ethnologue_tchad.csv`, 127 lignes) et l'extrait de Glottolog pour les codes cités (`glottolog_sous_ensemble.csv`). Chaque ligne du jeu de travail porte son code ISO 639-3 et son glottocode, ce qui permet de la relier à toute autre base.
+
+Quelques lignes suffisent pour retrouver les chiffres de cet article :
+
+```python
+import csv
+from collections import Counter
+
+langues = list(csv.DictReader(open("langues_tchad.csv", encoding="utf-8")))
+catalogue = [l for l in langues if l["ethnologue"] == "autochtone"]
+
+print(len(catalogue))                              # 127
+print(Counter(l["phylum"] for l in catalogue))     # 55, 46, 23, 1, 1, 1
+print(Counter(l["famille"] for l in catalogue))    # le découpage de Glottolog
+```
+
+Les statuts de vitalité et les points de référence ne sont pas dans nos fichiers : ils proviennent de la version 5.2 de Glottolog, publiée en accès libre (fichiers `values.csv`, paramètre `aes`, et `languages.csv`), et se joignent aux nôtres par le glottocode. Quiconque veut refaire le décompte, ou le contester, le peut.
+
+## Ce que nous améliorerons
+
+Le catalogue est un document vivant. Nous avons déjà corrigé des codes ISO erronés, ajouté des langues et des variantes et identifié des doublons ; nous continuerons. Trois chantiers sont ouverts : vérifier sur le terrain les localisations et les nombres de locuteurs que nous ne pouvons aujourd'hui que citer ; trancher le statut des variétés sara sans code ; et étendre nos corpus au-delà du domaine sara, en commençant par des langues tchadiques et sahariennes.
+
+Linguistes, locuteurs, enseignants : si une fiche contient une erreur, si une langue manque ou si un nom n'est pas celui que sa communauté emploie, écrivez-nous. Chaque correction sera datée, sourcée et visible.
+
+## Références
+
+- Boyeldieu, Pascal. 1982a. *Deux études laal (Moyen-Chari, Tchad)*. Berlin : Reimer.
+- Boyeldieu, Pascal. 1982b. « Quelques questions portant sur la classification du laal (Tchad) ». In H. Jungraithmayr (dir.), *The Chad Languages in the Hamitosemitic-Nigritic Border Area*, 80–93. Berlin : Reimer.
+- Boyeldieu, Pascal. 2000. *Identité tonale et filiation des langues sara-bongo-baguirmiennes (Afrique centrale)*. Cologne : Rüdiger Köppe (SUGIA, Beiheft 10).
+- Boyeldieu, Pascal. 2016. « Stratigraphie lexicale et renouvellement du vocabulaire dans les langues SBB “occidentales” (Afrique centrale) ». *Faits de Langues* 47. [HAL](https://halshs.archives-ouvertes.fr/halshs-01487214v1/file/Stratigraphie%20lexicale%20SBB%20%28Faits%20de%20langue%2047%29.pdf)
+- Boyeldieu, Pascal, Raimund Kastenholz, Ulrich Kleinewillinghöfer & Florian Lionnet. 2018. « The Bua Group languages (Chad, Adamawa 13): A comparative perspective ». In R. Kramer & R. Kießling (dir.), *Current Approaches to Adamawa and Gur Languages*, 53–126. Cologne : Rüdiger Köppe. [HAL](https://halshs.archives-ouvertes.fr/halshs-03096908)
+- Boyeldieu, Pascal, Pierre Nougayrol & Pierre Palayer. 2006. *Lexique comparatif historique des langues sara-bongo-baguirmiennes*. Document électronique, LLACAN. [llacan.cnrs.fr/SBB](https://llacan.cnrs.fr/SBB/)
+- Alio, Khalil & Herrmann Jungraithmayr. 1989. *Lexique bidiya : une langue centre-africaine (République du Tchad)*. Francfort : Klostermann.
+- Blažek, Václav. 2015. « On the position of Kujarke within Chadic ». *Folia Orientalia* 52.
+- Cabot, Jean & Christian Bouquet (dir.). 1972. *Atlas pratique du Tchad*. N'Djamena / Paris : Institut national tchadien pour les sciences humaines / Institut géographique national.
+- Caprile, Jean-Pierre & Jacques Fédry. 1969. *Le groupe des langues « sara » (République du Tchad)*. Lyon : Afrique et langage.
+- Eberhard, David M., Gary F. Simons & Charles D. Fennig. 2025. *Ethnologue: Languages of the World*, 28ᵉ éd. Dallas : SIL International. Fiche pays : [ethnologue.com/country/TD](https://www.ethnologue.com/country/TD)
+- Edgar, John. 1989. *A Masalit Grammar, with Notes on Other Languages of Darfur and Wadai*. Berlin : Dietrich Reimer.
+- Edgar, John. 1991. *Maba-Group Lexicon*. Berlin : Dietrich Reimer.
+- Edgar, John. 1991. « First steps toward Proto-Tama ». In M. L. Bender (dir.), *Proceedings of the Fourth Nilo-Saharan Linguistics Colloquium*, 111–131. Hambourg : Helmut Buske.
+- Endangered Languages Catalogue (ElCat). *Endangered Languages Project*. [endangeredlanguages.com](https://endangeredlanguages.com)
+- Hammarström, Harald, Robert Forkel, Martin Haspelmath & Sebastian Bank. 2025. *Glottolog 5.2*. Leipzig : Max Planck Institute for Evolutionary Anthropology. [doi:10.5281/zenodo.15525265](https://doi.org/10.5281/zenodo.15525265)
+- Harane, Abdelaziz. 2025. « [Étude des langues sara du Tchad](langues_sara.qmd) ». Kalam-na.
+- Jakobi, Angelika & Joachim Crass. 2004. *Grammaire du beria (langue saharienne)*. Cologne : Rüdiger Köppe (NISA 18).
+- Lewis, M. Paul & Gary F. Simons. 2010. « Assessing endangerment: expanding Fishman's GIDS ». *Revue roumaine de linguistique* 55 (2) : 103–120.
+- Lionnet, Florian. *Documentation of Laal*, programme DoBeS (Fondation Volkswagen). [dobes.mpi.nl/projects/laal](https://dobes.mpi.nl/projects/laal/language/)
+- Lovestrand, Joseph. 2012. « Classification and description of the Chadic languages of the Guéra (East Chadic B) ». *SIL Electronic Working Papers* 2012-004.
+- Newman, Paul. 2013. *The Chadic Language Family: Classification and Name Index*. Publication électronique, Méga-Tchad. [PDF](https://megatchad.cepam.cnrs.fr/publications/Newman-2013-Chadic-Classification-and-Index.pdf)
+- République du Tchad. Constitution de 2018, article 9 : « Les langues officielles sont le Français et l'Arabe. »
+- Roberts, James. « Goundo, a dying language of Chad ». Communication, World Congress of African Linguistics, Cologne. [PDF](https://www.uni-koeln.de/phil-fak/afrikanistik/wocal/schedule/abstracts/2-5-1%20James%20Roberts.pdf)

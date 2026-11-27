@@ -1,0 +1,9 @@
+```{=html}
+<!-- Généré par scripts/build_corpus.py — ne pas éditer à la main. -->
+<ul class="kn-chiffres__cartes kn-inv-hero__chiffres" data-cascade>
+  <li class="kn-chiffre kn-rev"><p class="kn-chiffre__n"><b data-compte="58647" translate="no">58 647</b></p><h3>Segments audio</h3><p>Transcrits segment par segment.</p></li>
+  <li class="kn-chiffre kn-rev"><p class="kn-chiffre__n"><b translate="no">35 h 17</b></p><h3>De parole</h3><p>WAV 16 bits mono, converti depuis le MP3.</p></li>
+  <li class="kn-chiffre kn-rev"><p class="kn-chiffre__n"><b data-compte="72314" translate="no">72 314</b></p><h3>Lignes de traduction</h3><p>Français et anglais, traduits dans chaque langue.</p></li>
+  <li class="kn-chiffre kn-rev"><p class="kn-chiffre__n"><b data-compte="16" translate="no">16</b></p><h3>Langues sara</h3><p>Toutes enregistrées et traduites.</p></li>
+</ul>
+```

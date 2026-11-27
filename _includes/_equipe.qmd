@@ -1,0 +1,68 @@
+```{=html}
+<ul class="kn-team" data-cascade>
+  <li class="kn-rev">
+    <button type="button" class="kn-member" data-fiche="fiche-harane" aria-haspopup="dialog">
+      <span class="kn-member__photo"><img src="images/AbdelazizHaraneprofil.png" alt="" width="339" height="394" loading="lazy"><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
+      <span class="kn-member__nom" translate="no">Abdel-aziz Harane Abounounou</span>
+      <span class="kn-member__role">Responsable technique</span>
+      <span class="visually-hidden">— ouvrir la fiche</span>
+    </button>
+  </li>
+  <li class="kn-rev">
+    <button type="button" class="kn-member" data-fiche="fiche-florian-lionnet" aria-haspopup="dialog">
+      <span class="kn-member__photo"><span class="kn-member__initiales" aria-hidden="true">DF</span><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
+      <span class="kn-member__nom" translate="no">Dr Florian Lionnet</span>
+      <span class="kn-member__role">Conseiller scientifique</span>
+      <span class="visually-hidden">— ouvrir la fiche</span>
+    </button>
+  </li>
+  <li class="kn-rev">
+    <button type="button" class="kn-member kn-member--a-venir" data-fiche="fiche-membre-3" aria-haspopup="dialog">
+      <span class="kn-member__photo"><span class="kn-member__initiales kn-member__initiales--vide" aria-hidden="true"><i class="bi bi-person"></i></span><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
+      <span class="kn-member__nom">Nom à venir</span>
+      <span class="kn-member__role">Ingénieur parole et TAL</span>
+      <span class="visually-hidden">— ouvrir la fiche</span>
+    </button>
+  </li>
+</ul>
+<dialog id="fiche-harane" class="kn-fiche" aria-labelledby="titre-harane">
+  <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
+  <div class="kn-fiche__corps">
+    <div class="kn-fiche__photo"><img src="images/AbdelazizHaraneprofil.jpg" alt="Portrait de Abdel-aziz Harane Abounounou" width="339" height="394" loading="lazy"></div>
+    <div>
+      <p class="kn-fiche__groupe">Fondation</p>
+      <h2 id="titre-harane" translate="no">Abdel-aziz Harane Abounounou</h2>
+      <p class="kn-fiche__role">Responsable technique</p>
+      <div class="kn-fiche__liens"><a href="https://linkedin.com/in/abdel-aziz-harane" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a><a href="https://github.com/abdelazizharane" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a><a href="wwww.abdelazizharane.com" rel="noopener"><i class="bi bi-globe2" aria-hidden="true"></i>Site personnel</a></div>
+      <div class="kn-fiche__bio"><p>Fondateur de Chad AI Network et ingénieur en Machine Learning et Traitement Automatique des Langues (TAL). Il dirige le développement technique du programme Kalam-na, consacré à la documentation, la collecte, la structuration et la digitalisation des langues tchadiennes. Ses travaux portent notamment sur les technologies de la parole, la reconnaissance et la synthèse vocales, la traduction automatique et le développement de ressources linguistiques pour ses langues. Il a contribué à constituer un corpus de plus de 58 000 segments de parole couvrant les 16 langues Sara et à développer des outils et ressources pour leur intégration dans les systèmes d&#x27;IA.</p></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="fiche-florian-lionnet" class="kn-fiche" aria-labelledby="titre-florian-lionnet">
+  <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
+  <div class="kn-fiche__corps">
+    <div class="kn-fiche__photo"><span class="kn-member__initiales" aria-hidden="true">DF</span></div>
+    <div>
+      <p class="kn-fiche__groupe">Conseil scientifique</p>
+      <h2 id="titre-florian-lionnet" translate="no">Dr Florian Lionnet</h2>
+      <p class="kn-fiche__role">Conseiller scientifique</p>
+      <div class="kn-fiche__liens"><a href="https://florianlionnet.com/" rel="noopener"><i class="bi bi-globe2" aria-hidden="true"></i>Site personnel</a></div>
+      <div class="kn-fiche__bio"><p>Associate Professor of Linguistics à Princeton University et spécialiste de la phonologie, de la documentation et de la description des langues africaines. Ses recherches portent notamment sur les systèmes sonores, les phénomènes tonals et les langues peu documentées d&#x27;Afrique centrale. Il mène depuis plusieurs années des travaux de recherche sur Laal (au Tchad). Il apporte son expertise scientifique en linguistique descriptive, en documentation linguistique et en analyse des systèmes phonologiques.</p></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="fiche-membre-3" class="kn-fiche" aria-labelledby="titre-membre-3">
+  <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
+  <div class="kn-fiche__corps">
+    <div class="kn-fiche__photo"><span class="kn-member__initiales kn-member__initiales--vide" aria-hidden="true"><i class="bi bi-person"></i></span></div>
+    <div>
+      <p class="kn-fiche__groupe">Équipe</p>
+      <h2 id="titre-membre-3">Ingénieur parole et TAL</h2>
+      <p class="kn-fiche__role">Nom à venir — présentation en cours de rédaction.</p>
+      
+      <div class="kn-fiche__bio"><p class="kn-fiche__label">Mission du poste</p><p>Chaînes ASR et TTS, tokenisation, outils de collecte.</p></div>
+    </div>
+  </div>
+</dialog>
+<script src="assets/js/equipe.js" defer></script>
+```

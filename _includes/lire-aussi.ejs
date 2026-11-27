@@ -1,0 +1,29 @@
+```{=html}
+<%
+/* « Lire aussi », au pied de chaque article : les autres articles du blog.
+   Le gabarit ne sait pas quel article est affiché : la liste contient donc
+   tous les articles, et assets/js/sections.js retire celui qu'on lit et ne
+   garde que les trois plus récents. Sans JavaScript, la liste reste entière. */
+const DEFAUT = "../assets/img/mosaique/couv-collecte.svg";
+const liste = items.filter(i => i.title);
+%>
+<aside class="kn-suite-articles" aria-labelledby="lire-aussi-titre" data-lire-aussi>
+  <div class="kn-suite-articles__tete">
+    <h2 id="lire-aussi-titre">Lire aussi</h2>
+    <a class="kn-lien-fleche" href="../blog.html">Tous les articles</a>
+  </div>
+  <ul class="kn-suite-articles__liste">
+<% liste.forEach(item => { %>
+    <li>
+      <a class="kn-bcarte__lien" href="<%- item.path %>">
+        <span class="kn-bcarte__couv"><img src="<%- item.couverture ? '../' + item.couverture : DEFAUT %>" alt="" width="640" height="360" loading="lazy"></span>
+        <span class="kn-bcarte__corps">
+          <span class="kn-bcarte__meta"><time><%- item.date %></time></span>
+          <span class="kn-bcarte__titre"><%- item.title %></span>
+        </span>
+      </a>
+    </li>
+<% }) %>
+  </ul>
+</aside>
+```

@@ -1,0 +1,6 @@
+<!-- Quarto n'émet « quarto:offset » que lorsque la recherche de site est
+     activée ; elle est désactivée ici (la loupe encombrait la barre). Sans
+     cette balise, quarto.js cherche listings.json à côté de la page au lieu
+     de la racine, et les pages d'articles affichent une 404 en console.
+     Les pages de la racine n'en ont pas besoin : l'offset y est vide. -->
+<meta name="quarto:offset" content="../">

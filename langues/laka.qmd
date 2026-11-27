@@ -1,0 +1,39 @@
+---
+title: "Laka"
+pagetitle: "Laka — langue documentée par Kalam-na"
+description-meta: "Laka : famille, classification, vitalité, corpus et ressources réunis par le programme Kalam-na sur les langues du Tchad."
+toc: true
+toc-title: "Sur cette page"
+body-classes: kn-page-langue
+---
+
+
+```{=html}
+<div class="kn-lfiche kn-lfiche--page">
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">lap</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">laka1254</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">58 000</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Province</dt><dd>Logone Oriental</dd></div></dl>
+  <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Central</li><li>Sara Central Logone</li><li>Gore</li></ol></section>
+  <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">3 164</span> segments, 1 h 27 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">3 972</span> lignes, français et anglais</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
+</div>
+```
+
+
+## Corpus audio
+
+**3 164 segments audio**, soit 86,98 minutes de parole — 5,4&nbsp;% du corpus sara, qui couvre seize langues. Enregistrements convertis du MP3 vers le WAV, un seul canal, 16&nbsp;bits. Décompte du corpus Kalam-na, novembre 2026 ; détail des seize langues sur la page [Ressources](../corpus.qmd#audio).
+
+
+## Corpus de traduction
+
+**3 972 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
+
+
+## Compléments
+
+```{=html}
+<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Doba</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Sara Propre</dd></div><div class="kn-lfiche__fait"><dt>À vérifier</dt><dd>Nommée « Laga [lap] » dans l&#x27;article Sara, « Laka [lap] » dans l&#x27;inventaire Ethnologue — même code ISO, graphie du nom à trancher.</dd></div><div class="kn-lfiche__fait"><dt>Code de l&#x27;atlas</dt><dd>L&#x27;atlas porte cette langue sous le code « lak ». lak n&#x27;existe pas dans le registre ISO 639-3 ; Glottolog le rattache au laka de Lau, au Nigeria. Le laka du Tchad a pour code lap.</dd></div></dl>
+```
+
+
+[← Revenir au catalogue des langues](../langues.qmd#lap)
+

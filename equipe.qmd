@@ -1,0 +1,101 @@
+---
+pagetitle: "L'équipe — Kalam-na"
+description-meta: >-
+  L'équipe du programme Kalam-na, porté par le Chad AI Network à N'Djamena :
+  recherche, collecte de corpus, développement et liens avec les communautés
+  de locuteurs.
+page-layout: custom
+toc: false
+anchor-sections: false
+include-after-body: _includes/footer.html
+---
+
+```{=html}
+<!-- ======================================================================
+     1. OUVERTURE
+     ====================================================================== -->
+<section class="kn-phero kn-phero--equipe" aria-labelledby="equipe-titre">
+  <canvas class="kn-phero__trame" aria-hidden="true" data-trame></canvas>
+  <div class="kn-wrap kn-phero__inner">
+    <div class="kn-phero__texte">
+      <p class="kn-phero__sur">Team</p>
+      <h1 class="kn-phero__titre" id="equipe-titre">Celles et ceux qui portent le programme</h1>
+      <p class="kn-phero__lede">Kalam-na est porté par <strong translate="no">Chad AI Network</strong>. Le programme associe recherche en traitement automatique des langues, collecte de corpus sur le terrain et développement d'outils, en lien direct avec les communautés de locuteurs.</p>
+      <div class="kn-actions">
+        <a class="kn-btn kn-btn--clair" href="#rejoindre">Rejoindre le programme</a>
+        <a class="kn-btn kn-btn--contour" href="about.html">Le projet</a>
+      </div>
+    </div>
+    <div class="kn-phero__visuel kn-phero__trio" aria-hidden="true">
+      <span class="kn-pix kn-pix--geant"><img src="assets/img/mosaique/picto-livre.svg" alt="" width="72" height="72"></span>
+      <span class="kn-pix kn-pix--geant"><img src="assets/img/mosaique/picto-code.svg" alt="" width="72" height="72"></span>
+      <span class="kn-pix kn-pix--geant"><img src="assets/img/mosaique/picto-micro.svg" alt="" width="72" height="72"></span>
+    </div>
+  </div>
+  <div class="kn-rscience__fondu" aria-hidden="true"></div>
+</section>
+
+<!-- ======================================================================
+     2. LES PERSONNES , team kalam-na
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-tsection" id="equipe" aria-labelledby="personnes-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="personnes-titre">Les membres</h2>
+      </div>
+    </div>
+```
+
+{{< include _includes/_equipe.qmd >}}
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     3. REJOINDRE LE PROGRAMME ... profils
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="rejoindre" aria-labelledby="rejoindre-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="rejoindre-titre">Rejoindre le programme</h2>
+      </div>
+      <p class="kn-chapo">Le programme cherche des linguistes, des ingénieurs en traitement de la parole et des locuteurs natifs prêts à relire des transcriptions. Les contributions de terrain comptent autant que le code.</p>
+    </div>
+    <ul class="kn-tprofils" data-cascade>
+      <li class="kn-tprofil kn-rev">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-livre.svg" alt="" width="36" height="36"></span>
+        <h3>Linguistes et étudiants en linguistique</h3>
+        <p>Description de phonologie, relevé d'alphabets, validation de transcriptions.</p>
+      </li>
+      <li class="kn-tprofil kn-rev">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-code.svg" alt="" width="36" height="36"></span>
+        <h3>Ingénieurs et étudiants en informatique</h3>
+        <p>Chaînes ASR et TTS, tokenisation, modélisation, outils de collecte...</p>
+      </li>
+      <li class="kn-tprofil kn-rev">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-micro.svg" alt="" width="36" height="36"></span>
+        <h3>Locuteurs natifs</h3>
+        <p>Enregistrements, relecture, arbitrage des variantes dialectales.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     4. L'APPEL
+     ====================================================================== -->
+<section class="kn-rjoindre" aria-labelledby="appel-titre">
+  <div class="kn-wrap kn-rjoindre__inner">
+    <div>
+      <h2 class="kn-rjoindre__label" id="appel-titre">Rejoindre</h2>
+      <p class="kn-rjoindre__appel">Les contributions de terrain comptent autant que le code.</p>
+    </div>
+    <div class="kn-rjoindre__actions">
+      <a class="kn-btn kn-btn--encre" href="communaute.html">Modalités de contribution <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+```

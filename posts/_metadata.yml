@@ -1,0 +1,31 @@
+# Options appliquées à tous nos articles du dossier.
+
+# Réutilisation des résultats d'exécution figés (voir _freeze/).
+freeze: true
+
+# Les articles sont un niveau sous la racine : ils utilisent la variante du
+# pied de page dont les liens sont préfixés par « ../ »
+include-after-body: ../_includes/footer-sub.html
+
+# En-tête d'article : bandeau pleine largeur (titre, résumé, catégories),
+# mis en forme par la section 50 de assets/css/kalam-na.css
+title-block-banner: true
+body-classes: kn-article
+
+# « Lire aussi » : les autres articles, ajoutés à la fin de chaque
+# article (gabarit _includes/lire-aussi.ejs).
+listing:
+  id: lire-aussi
+  contents: "*.qmd"
+  sort: ["date desc", "title asc"]
+  template: ../_includes/lire-aussi.ejs
+  fields: [date, title, description, categories]
+  date-format: "D MMMM YYYY"
+toc: true
+toc-title: "Sur cette page"
+toc-depth: 3
+page-layout: article
+reading-time: true
+
+# Offset de chemin
+include-in-header: ../_includes/head-sub.html

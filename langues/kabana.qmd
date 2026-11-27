@@ -1,0 +1,38 @@
+---
+title: "KabaNa"
+pagetitle: "KabaNa — langue documentée par Kalam-na"
+description-meta: "KabaNa : famille, classification, vitalité, corpus et ressources réunis par le programme Kalam-na sur les langues du Tchad."
+toc: true
+toc-title: "Sur cette page"
+body-classes: kn-page-langue
+---
+
+
+```{=html}
+<div class="kn-lfiche kn-lfiche--page">
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Sara-Baguirmi</span></dd></div><div class="kn-lfiche__fait"><dt>Province</dt><dd>Sud du Tchad</dd></div></dl>
+  <section class="kn-lfiche__rubrique"><h3>Classification</h3><p class="kn-lfiche__texte">Ensemble <span translate="no">Sara-Baguirmi</span>, selon l'étude sara du projet.</p></section>
+  <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">5 692</span> segments, 3 h 60 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">7 540</span> lignes, français et anglais</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
+</div>
+```
+
+
+## Corpus audio
+
+**5 692 segments audio**, soit 239,92 minutes de parole — 9,7&nbsp;% du corpus sara, qui couvre seize langues. Enregistrements convertis du MP3 vers le WAV, un seul canal, 16&nbsp;bits. Décompte du corpus Kalam-na, novembre 2026 ; détail des seize langues sur la page [Ressources](../corpus.qmd#audio).
+
+
+## Corpus de traduction
+
+**7 540 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
+
+
+## Compléments
+
+```{=html}
+<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Inventaire</dt><dd>Absente de l&#x27;inventaire Ethnologue pour le Tchad et sans code ISO 639-3 : elle ne figure pas au catalogue, mais son corpus compte dans les volumes publiés.</dd></div></dl>
+```
+
+
+[← Revenir au catalogue des langues](../langues.qmd)
+

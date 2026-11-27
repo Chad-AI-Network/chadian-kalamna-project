@@ -1,0 +1,209 @@
+---
+title: "Corpus sara : seize langues; ce qu'il contient, ce qu'il permet, ce qui manque encore"
+author: "Équipe Kalam-na"
+date: "2026-11-03"
+date-modified: "2026-11-20"
+categories: [Données, Parole, Traduction]
+couverture: "assets/img/mosaique/couv-corpus.svg"
+image: "../assets/img/partage/couv-corpus.png"
+description: >-
+  Un état des lieux complet du corpus sara, sa composition,
+  ses déséquilibres, son écriture, les modèles qu'il nourrit et ce qu'il ne
+  contient pas encore.
+---
+
+::: {.kn-bref}
+En bref
+
+- **16 langues** du domaine sara-baguirmien, **58 647 segments** audio transcrits, **35 h 17 min** de parole.
+- **72 314 lignes** de texte en français et en anglais, traduites dans chacune des seize langues.
+- Aucune de ces langues ne figure parmi les 99 langues de Whisper ni parmi les 200 de NLLB ; le plus grand modèle ouvert de reconnaissance vocale en couvre six, mais sans les tons.
+- Le corpus est déséquilibré : le mbay en fournit un cinquième, le nangnda moins de 2 % de la durée.
+- La reconnaissance vocale est en cours d'affinage, la traduction et la synthèse vocale suivront ; aucun modèle n'est publié avant d'avoir été évalué langue par langue.
+:::
+
+[*ùnd-á njîd-njîd.*]{.ling} — trois mots de ngambay, 0,78 seconde. [*à rèē bíᶉí.*]{.ling} — trois mots de sar, un peu plus d'une seconde. [*Kàndɨ̄ kāgɨ̄ kíǹ nə̀l̄ ndḛ́.*]{.ling} — cinq mots de bebote, une seconde et demie. Ce sont les trois extraits que l'on peut [écouter sur ce site](../corpus.qmd#echantillons). Multipliés par vingt mille, répartis entre seize langues, accompagnés de leur transcription et de leur traduction, ils forment le corpus sara de Kalam-na.
+
+Un corpus se présente souvent par son total. Le nôtre est 58 647 segments, 35 heures et 17 minutes et il cache l'essentiel : de quoi il est fait, comment ses heures se répartissent, comment on l'écrit, ce qu'il permet déjà de construire, et ce qu'il ne permet pas encore. **_C'est ce que cet article met à plat, chiffres à l'appui._**
+
+## Pourquoi les langues sara
+
+Les langues sara se parlent dans le sud du Tchad (Logone, Mandoul, Moyen-Chari, Tandjilé) et pour quelques-unes dans le nord de la Centrafrique. On estime à environ deux millions le nombre de leurs locuteurs. Le ngambay, la plus parlée, sert de langue d'échange dans tout le sud et jusqu'à N'Djamena. Elles appartiennent au groupe sara-bongo-baguirmien, de la famille soudanique centrale (voir notre article sur [les 127 langues du catalogue](catalogue_127_langues.qmd)).
+
+Ce sont des **langues à tons**. M. Keegan, qui a consacré une grande partie de son travail au mbay, décrit trois tons ponctuels dans ces langues : [*là*]{.ling} « être large », [*bā*]{.ling} « rivière », [*ká*]{.ling} « bruit » ne diffèrent que par la hauteur de la voix. Le ton y porte aussi de la grammaire : dans toutes les langues sara-baguirmiennes, il sert notamment à marquer, dans le verbe, des changements de sujet. Un système de reconnaissance vocale qui ignorerait les tons ne produirait pas une transcription approximative ; il produirait souvent un autre mot.
+
+Nous avons commencé par cet ensemble pour trois raisons. Ce sont des langues proches, qui permettent de tester une hypothèse simple : un seul modèle peut-il servir une famille entière, en mettant en commun ce que les langues partagent ? Elles sont parlées par près de quatre millions de personnes, et pourtant absentes des grands systèmes ouverts; nous y revenons plus bas. Enfin, elles ont été décrites avec soin par des linguistes, au LLACAN (CNRS) et par Keegan : dictionnaires, grammaires, lexiques comparatifs.
+
+## Ce que contient le corpus
+
+### Deux corpus en un
+
+Pour chaque langue, le corpus réunit des lignes de texte et des enregistrements. Une ligne porte la phrase ou le mot dans la langue, transcrit avec ses tons, sa traduction en français et en anglais, et, quand il existe, le fichier audio correspondant. Il en sort deux ensembles :
+
+- un **corpus de parole** : 58 647 segments audio transcrits, 2 117,45 minutes, soit 35 h 17 min 27 s ;
+- un **corpus de traduction** : 72 314 lignes alignées, du français et de l'anglais vers chacune des seize langues.
+
+Les lignes vont du simple au composé : des mots isolés d'abord, puis des phrases qui les réemploient. D'où la brièveté des segments : **2,2 secondes en moyenne**, le total divisé par le nombre de segments. Les enregistrements ont été convertis du MP3 vers le WAV, en un seul canal et 16 bits ; les extraits publiés sont échantillonnés à 44,1 kHz.
+
+
+### Seize langues, langue par langue
+
+| Langue | Segments | Minutes | Durée moy. | Lignes trad. |
+|:---|---:|---:|---:|---:|
+| Mbay (myb) | 11 645 | 333,78 | 1,7 s | 14 654 |
+| KabaNa | 5 692 | 239,92 | 2,5 s | 7 540 |
+| Ngambay (sba) | 5 628 | 143,57 | 1,5 s | 5 251 |
+| Bagirmi (bmi) | 5 521 | 207,82 | 2,3 s | 5 248 |
+| Sar (mwm) | 3 488 | 233,30 | 4,0 s | 8 037 |
+| Gulay (gvl) | 3 446 | 120,80 | 2,1 s | 3 500 |
+| Mango (mge) | 3 417 | 118,82 | 2,1 s | 3 402 |
+| Nar | 3 302 | 96,51 | 1,8 s | 3 127 |
+| Laka (lap) | 3 164 | 86,98 | 1,6 s | 3 972 |
+| Gor (gqr) | 2 622 | 92,95 | 2,1 s | 2 432 |
+| Kulfa (kxj) | 2 395 | 83,02 | 2,1 s | 2 421 |
+| Bebote | 2 153 | 67,82 | 1,9 s | 2 075 |
+| Daba | 2 053 | 67,44 | 2,0 s | 1 950 |
+| Kaba (ksp) | 1 817 | 83,57 | 2,8 s | 2 116 |
+| Nangnda-Bediondo (bjv) | 1 694 | 37,80 | 1,3 s | 3 778 |
+| Ngam (nmc) | 610 | 103,35 | 10,2 s | 2 811 |
+| **Total** | **58 647** | **2 117,45** | **2,2 s** | **72 314** |
+
+: Le corpus sara, par nombre de segments décroissant, avec le code ISO 639-3 de chaque langue quand elle en a un. Valeurs de `data/langues_tchad.csv` ; la durée moyenne est la durée totale divisée par le nombre de segments ; « lignes trad. » : lignes du corpus de traduction. {.striped}
+
+Quelques précisions de nomenclature, qui évitent des confusions fréquentes :
+
+- **Ngam et ngambay**, **kaba et kabana** sont des langues entièrement distinctes, malgré leurs noms voisins.
+- **Douze langues ont un code ISO 639-3**. Dix appartiennent au sara central de Glottolog, ce sont toutes les langues vivantes de ce sous-groupe dans le _catalogue_, le bagirmi au rameau bagirmien, le kulfa au sara périphérique.
+- **Quatre n'ont pas de code** : kabana, nar, bebote, daba. Le bebote, que certains répertoires donnent pour un autre nom du bedjond, a été collecté à part, avec ses propres enregistrements.
+- **Le nangnda, bediondo, bedjondo (bedjond ou bédjonde) et bedjond \[bjv\]** sont les noms d'une même langue. L'appelation est parfois calquée à une ville et varie largement d'une source à l'autre. _Nous avons choisi le nom de la commune où nous avons collecté les enregistrements, Nangnda, et le code ISO 639-3 `bjv` qui lui est attribué._
+
+## Lire les chiffres
+
+### Un corpus déséquilibré, mais pas concentré sur une seule langue
+
+Le mbay pèse à lui seul un cinquième des segments (19,9 %) et un sixième de la durée. Les trois langues les mieux dotées (mbay, kabana, ngambay) totalisent 39 % des segments. À l'autre bout, le nangnda ne représente que 1,8 % de la durée, avec 38 minutes de parole.
+
+Le déséquilibre est réel, mais il ne faut pas l'exagérer. Si l'on mesure la diversité du corpus comme les écologues mesurent celle d'un peuplement (avec l'indice de Simpson inversé), ses seize langues « pèsent » à peu près autant que **onze langues parfaitement équilibrées**, que l'on compte les segments, les minutes ou les lignes de traduction. Aucune langue n'écrase les autres ; quelques-unes sont nettement en retrait.
+
+
+### Combien d'heures par langue ?
+
+Rapportée à chaque langue, la quantité de parole est modeste :
+
+- **six langues dépassent deux heures** : mbay (5 h 34), kabana (4 h), sar (3 h 53), bagirmi (3 h 28), ngambay (2 h 24), gulay (2 h 01) ;
+- **six restent sous une heure et demie** : laka, kulfa, kaba, bebote, daba, et le nangnda avec 38 minutes ;
+- la langue médiane compte **environ une heure quarante**.
+
+À titre de comparaison, FLEURS, l'un des jeux de référence de la reconnaissance vocale multilingue (_aucune langue prise en compte_), fournit environ douze heures de parole transcrite par langue, pour 102 langues. Notre langue la mieux dotée en a moins de la moitié. Ce n'est pas un obstacle insurmontable : depuis wav2vec 2.0, on sait qu'un modèle pré-entraîné sur de grandes quantités de parole non transcrite peut être affiné avec très peu de données annotées — dix minutes ont suffi, en anglais, pour obtenir un taux d'erreur de mots de 4,8 % sur des enregistrements propres (_selon l'article de ce dernier_). Mais ce résultat vaut pour une langue que le modèle a beaucoup entendue pendant son pré-entraînement. Pour des langues tonales qu'aucun modèle n'a jamais entendues, la question reste ouverte et c'est précisément l'une de celles que nous étudions.
+
+### Segments, minutes, lignes : trois mesures qui ne disent pas la même chose
+
+Sur l'ensemble du corpus, les trois mesures vont de pair : plus une langue a de segments, plus elle a de minutes et de lignes de traduction. Mais quelques langues s'écartent nettement de la tendance et ces écarts sont instructifs.
+
+- **Le ngam** a le moins de segments (610) mais plus de minutes que huit autres langues : ses enregistrements durent en moyenne 10,2 secondes, contre 2,2 pour l'ensemble. Il compte aussi 4,6 lignes de traduction par enregistrement, contre 1,2 en moyenne. Les deux rapports coïncident presque : tout se passe comme si chaque fichier ngam couvrait plusieurs lignes du texte. Si c'est le cas, il faudra le redécouper, ligne par ligne, avant tout entraînement.
+- **Le sar** présente la même tendance, en moins marqué : 4,0 secondes par segment et 2,3 lignes de traduction par enregistrement.
+- **Le nangnda** suit le chemin inverse : 2,2 lignes de traduction par enregistrement, mais des enregistrements très courts (1,3 seconde). Ici, l'hypothèse la plus simple est que des lignes n'ont pas encore leur audio.
+
+Ce sont des hypothèses, tirées des seuls décomptes ; elles seront vérifiées dans les fichiers. Nous les publions parce que c'est exactement le genre d'anomalie qui, découverte après l'entraînement, fausse une évaluation entière.
+
+## Écrire pour une machine
+
+Un modèle de reconnaissance vocale n'apprend pas une langue : il apprend à produire une suite de caractères. Le choix de ces caractères est donc une décision de recherche.
+
+### Garder les tons
+
+Les orthographes sara notent les tons par des accents (grave, aigu, macron) et la nasalité par un tilde souscrit : [*a̰*, *ḛ*, *ḭ*]{.ling}. Elles utilisent aussi des lettres absentes du français, comme [*ɓ*, *ɗ*, *ɨ*, *ə*]{.ling} ou [*ᶉ*]{.ling} et des digrammes, *mb*, *nd*, *ng*, *nj*, qui comptent comme une seule lettre de l'alphabet. Les alphabets du ngambay et du sar sont détaillés dans notre article sur [l'écriture des langues sara](ecrire_les_langues_sara.qmd).
+
+Nous conservons les tons dans les transcriptions, donc dans le jeu de caractères du modèle et dans son découpage en unités. C'est plus coûteux : l'inventaire de symboles grossit et les erreurs possibles se multiplient. Cependant, une transcription sans tons perdrait des distinctions de sens et de grammaire que les locuteurs, eux, entendent.
+
+### Un même mot, trois écritures binaires
+
+Les accents posent un problème plus discret. En Unicode, une lettre accentuée peut s'écrire d'un seul tenant (*é*) ou comme une lettre suivie d'un accent « combinant » (*e* + ◌́). Les deux formes s'affichent à l'identique, mais ce ne sont pas les mêmes octets. La norme Unicode définit pour cela des formes normalisées, dites NFC (composée) et NFD (décomposée), qui garantissent qu'un même texte n'a qu'une seule représentation.
+
+Notre propre extrait bebote en donne un exemple. La phrase [*Kàndɨ̄ kāgɨ̄ kíǹ nə̀l̄ ndḛ́.*]{.ling} nous est parvenue sous une forme de **29 caractères** ; normalisée en NFC, elle en compte **28** ; en NFD, **33**. Pour l'œil, c'est la même phrase. Pour un tokeniseur ou pour le calcul du taux d'erreur, ce sont trois phrases différentes et un modèle parfait pourrait être compté faux. Certaines lettres sara, comme le [*ɨ*]{.ling} surmonté d'un macron, n'ont d'ailleurs aucune forme précomposée : l'accent combinant est inévitable.
+
+La règle que nous appliquons est donc simple : **une seule forme normalisée pour tout le corpus, appliquée avant l'entraînement comme avant l'évaluation**. La même transcription bebote nous était d'abord parvenue dans un encodage plus ancien, propre à une police de caractères et illisible hors d'elle ; elle a été ré-encodée en Unicode en janvier 2026.
+
+## Ce que le corpus permet et ce que nous en faisons
+
+### Ce qui existe déjà ailleurs
+
+Avant d'entraîner quoi que ce soit, nous avons vérifié ce que les grands systèmes ouverts savent déjà faire pour ces langues.
+
+- **Whisper** (OpenAI), entraîné sur 680 000 heures de parole, reconnaît 99 langues. Aucune langue sara n'en fait partie.
+- **MMS** (Meta, 2024) a étendu la reconnaissance vocale à 1 107 langues, à partir de lectures de textes religieux.
+- **NLLB-200** (Meta), le modèle de traduction ouvert de référence, couvre 200 langues, dont 55 africaines. D'après la liste de son jeu d'évaluation, FLORES-200, il ne couvre **aucune des seize langues sara** (ni l'arabe tchadien).
+- ... et les autres modèles ouverts de traduction automatique, comme Nemotron ASR (Nvidia), M2M-100 (Facebook) ou OPUS-MT (Helsinki), ne couvrent pas non plus ces langues.
+
+**En effet, il ne s'agit pas d'améliorer de quelques points des systèmes existants, mais de rendre possibles une reconnaissance vocale qui écrit les tons et une traduction automatique qui n'existent pas encore pour ces langues.**
+
+### Reconnaissance vocale : l'affinage est engagé
+
+Nous affinons deux familles de modèles pré-entraînés sur le corpus : **Wav2Vec 2**, appris de façon auto-supervisée sur de la parole non transcrite, et **Whisper**, entraîné de façon supervisée et nativement multilingue. L'hypothèse de travail est celle d'un **système unique pour les seize langues**, qui mutualise ce qu'elles ont en commun. C'est une hypothèse, assumée comme telle : il se peut qu'un modèle par langue, ou par sous-groupe, fasse mieux.
+
+L'évaluation est elle-même un objet de recherche, car il n'existe aucun jeu de test de référence pour ces langues. Elle reposera sur quelques principes :
+
+- des résultats **langue par langue**, jamais une seule moyenne ;
+- deux mesures complémentaires : le **taux d'erreur de mots** (WER), qui compte les substitutions, les suppressions et les insertions et le **taux d'erreur de caractères**, plus sensible aux tons, qui se jouent souvent sur un seul signe ;
+- la distinction entre les erreurs qui portent sur les tons et celles qui portent sur le reste du mot ;
+- des jeux de test tenus strictement à l'écart de l'entraînement. Comme le corpus réemploie dans des phrases des mots déjà enregistrés isolément, ce découpage doit être fait avec soin pour ne pas surestimer la qualité des modèles. Ce que nous veillons dessus.
+
+### Traduction automatique : un corpus parallèle prêt
+
+Les 72 314 lignes forment un corpus parallèle dans les deux sens : français et anglais vers chaque langue sara et l'inverse. Du mbay (14 654 lignes) au daba (1 950), toutes les langues en ont ; leur volume suit d'assez près celui de la parole. Faute de langue sara dans NLLB-200, le point de départ envisagé est l'affinage de ce modèle sur nos données. L'évaluation automatique s'appuiera sur des mesures fondées sur les caractères, comme chrF, mieux adaptées que les mesures par mots aux langues riches en diacritiques et sera complétée par une relecture de locuteurs.
+
+### Synthèse vocale : la question des voix
+
+La synthèse vocale est prévue sur le même corpus, d'abord pour rendre des contenus accessibles aux personnes qui ne lisent pas. Elle pose des questions différentes de la reconnaissance : une voix de synthèse s'apprend mieux sur des heures d'un même locuteur, enregistrées dans de bonnes conditions, que sur des milliers de segments courts de voix variées. Nous n'avons pas encore établi quelle part du corpus s'y prête.
+
+### Aucun modèle n'est publié
+
+Aucun résultat n'est encore annoncé. Les premiers modèles et leurs résultats seront publiés une fois évalués selon le protocole ci-dessus, langue par langue, avec leurs limites. Nous préférons publier tard des chiffres vérifiables que tôt des chiffres flatteurs.
+
+## Ce que le corpus ne contient pas encore
+
+Un état des lieux honnête dit aussi ce qui manque :
+
+- **Un jeu de test de référence**, constitué et validé avec des locuteurs, qui permettrait de comparer des systèmes entre eux.
+- **Les autres langues du Tchad.** Les seize langues sara ne sont qu'un début. 6 autres sont désignées et la collecte se passe en parallèle. Au fur et à mesure, nous introduirons les langues manquantes.
+
+## Ce qui a changé depuis 2025
+
+L'[étude des langues sara](langues_sara.qmd) de mars 2025 publiait un corpus de 37 392 segments et 1 142,4 minutes sur douze langues. Le décompte de novembre 2026 couvre les seize langues décrites par l'étude : le bagirmi, le kulfa, le mbay et le nangnda y figurent désormais, et le mbay est devenu la langue la mieux dotée. Pour cinq langues (gulay, kaba, kabana, ngam, sar), la durée diffère de celle publiée en 2025, pour un nombre de segments inchangé ; les nouvelles valeurs sont celles du décompte. L'ancien tableau reste lisible, replié, dans l'article d'origine : nous ne réécrivons pas l'histoire de nos propres chiffres.
+
+## Vérifier les chiffres
+
+Tous les nombres de cet article viennent du fichier `langues_tchad.csv`, [publié avec le site](../corpus.qmd#catalogue) (colonnes `nb_audios`, `duree_min`, `lignes_traduction`). Quelques lignes suffisent pour les retrouver :
+
+```python
+import csv
+
+langues = [l for l in csv.DictReader(open("langues_tchad.csv", encoding="utf-8"))
+           if l["corpus_audio"] == "oui"]
+
+segments = sum(int(l["nb_audios"]) for l in langues)          # 58 647
+minutes  = sum(float(l["duree_min"]) for l in langues)        # 2 117,45
+lignes   = sum(int(l["lignes_traduction"]) for l in langues)  # 72 314
+
+for l in sorted(langues, key=lambda l: -int(l["nb_audios"])):
+    duree = float(l["duree_min"]) * 60 / int(l["nb_audios"])
+    print(f'{l["nom"]:<20} {duree:5.1f} s par segment')
+```
+
+Le détail par langue est aussi sur la page [Ressources](../corpus.qmd#audio), et chaque langue a sa fiche dans le [catalogue](../langues.qmd).
+
+## Références
+
+- Baevski, Alexei, Yuhao Zhou, Abdelrahman Mohamed & Michael Auli. 2020. « wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations ». *Advances in Neural Information Processing Systems* 33 (NeurIPS 2020). [arXiv:2006.11477](https://arxiv.org/abs/2006.11477)
+- Boyeldieu, Pascal, Pierre Nougayrol & Pierre Palayer. 2006. *Lexique comparatif historique des langues sara-bongo-baguirmiennes*. LLACAN. [llacan.cnrs.fr/SBB](https://llacan.cnrs.fr/SBB/)
+- Conneau, Alexis, Min Ma, Simran Khanuja, Yu Zhang, Vera Axelrod, Siddharth Dalmia, Jason Riesa, Clara Rivera & Ankur Bapna. 2022. « FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech ». *IEEE Spoken Language Technology Workshop (SLT)*. [arXiv:2205.12446](https://arxiv.org/abs/2205.12446)
+- Keegan, John M. 2016. « The Use of Tone in the Verbal Morphology of the Sara-Bagirmi Languages ». 22ᵉ Afrikanistentag, Berlin. [PDF](https://www.iaaw.hu-berlin.de/de/region/afrika/aktuell/archiv/22-afrikanistentag-juni-2016/keegan_toneinsarabagirmi.pdf)
+- Nekoto, Wilhelmina, et al. (communauté Masakhane). 2020. « Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages ». *Findings of EMNLP 2020*, 2144–2160. [ACL Anthology](https://aclanthology.org/2020.findings-emnlp.195)
+- NLLB Team. 2024. « Scaling neural machine translation to 200 languages ». *Nature* 630 : 841–846. [doi:10.1038/s41586-024-07335-x](https://doi.org/10.1038/s41586-024-07335-x)
+- Omnilingual ASR team (Meta FAIR). 2025. « Omnilingual ASR: Open-Source Multilingual Speech Recognition for 1600+ Languages ». [arXiv:2511.09690](https://arxiv.org/abs/2511.09690)
+- Popović, Maja. 2015. « chrF: character n-gram F-score for automatic MT evaluation ». *Proceedings of the Tenth Workshop on Statistical Machine Translation*, 392–395. [ACL Anthology](https://aclanthology.org/W15-3049/)
+- Pratap, Vineel, et al. 2024. « Scaling Speech Technology to 1,000+ Languages ». *Journal of Machine Learning Research* 25 (97) : 1–52. [jmlr.org](https://www.jmlr.org/papers/v25/23-1318.html)
+- Radford, Alec, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey & Ilya Sutskever. 2023. « Robust Speech Recognition via Large-Scale Weak Supervision ». *Proceedings of the 40th International Conference on Machine Learning*, PMLR 202 : 28492–28518. [PMLR](https://proceedings.mlr.press/v202/radford23a.html)
+- Unicode Consortium. *Unicode Standard Annex #15 : Unicode Normalization Forms*. [unicode.org/reports/tr15](https://unicode.org/reports/tr15/)
+- Harane, Abdelaziz. 2025. « [Étude des langues sara du Tchad](langues_sara.qmd) ». Kalam-na.
+- FLORES-200, liste des langues : [dépôt GitHub](https://github.com/facebookresearch/flores/blob/main/flores200/README.md)

@@ -1,0 +1,106 @@
+---
+title: "Sar"
+pagetitle: "Sar — langue documentée par Kalam-na"
+description-meta: "Sar : famille, classification, vitalité, corpus et ressources réunis par le programme Kalam-na sur les langues du Tchad."
+toc: true
+toc-title: "Sur cette page"
+body-classes: kn-page-langue
+---
+
+
+```{=html}
+<div class="kn-lfiche kn-lfiche--page">
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">mwm</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">sarr1246</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">83 000</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Province</dt><dd>Moyen-Chari</dd></div></dl>
+  <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Central</li><li>Sara Central Chari</li></ol></section>
+  <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">3 488</span> segments, 3 h 53 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">8 037</span> lignes, français et anglais</span></li><li><b>Alphabet</b><span>relevé, ci-dessous</span></li><li><b>Échantillon sonore</b><span>en écoute ci-dessous</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
+</div>
+```
+
+
+## Corpus audio
+
+**3 488 segments audio**, soit 233,30 minutes de parole — 5,9&nbsp;% du corpus sara, qui couvre seize langues. Enregistrements convertis du MP3 vers le WAV, un seul canal, 16&nbsp;bits. Décompte du corpus Kalam-na, novembre 2026 ; détail des seize langues sur la page [Ressources](../corpus.qmd#audio).
+
+
+## Corpus de traduction
+
+**8 037 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
+
+
+## Échantillon sonore
+
+```{=html}
+<div class="kn-specimens" style="border-block-start:0">
+  <div class="kn-specimen">
+    <div><span class="kn-specimen__lang ling" translate="no">Sar</span><span class="kn-specimen__meta">corpus Kalam-na</span></div>
+    <div>
+      <span class="kn-specimen__wave kn-wave-img" style="-webkit-mask-image:url(../assets/img/onde-sar.svg);mask-image:url(../assets/img/onde-sar.svg)" role="img" aria-label="Onde de l'échantillon sar"></span>
+      <p class="kn-specimen__text ling" translate="no">à rèē bíᶉí.</p>
+    </div>
+    <audio controls preload="none" src="../images/Sar595SS01.wav" aria-label="Écouter l'échantillon sar"></audio>
+  </div>
+</div>
+```
+
+
+## Alphabet
+
+Relevé dans l'étude de mars 2025. Les digrammes *mb*, *nd*, *ng*, *nj* sont des unités distinctes du système.
+
+
+```{=html}
+<ul class="kn-alphabet" translate="no" aria-label="Alphabet du sar">
+  <li>a</li>
+  <li>a̰</li>
+  <li>b</li>
+  <li>ɓ</li>
+  <li>d</li>
+  <li>e</li>
+  <li>ḛ</li>
+  <li>g</li>
+  <li>h</li>
+  <li>i</li>
+  <li>ḭ</li>
+  <li>ɨ</li>
+  <li>j</li>
+  <li>k</li>
+  <li>l</li>
+  <li>m</li>
+  <li>mb</li>
+  <li>n</li>
+  <li>nd</li>
+  <li>ng</li>
+  <li>nj</li>
+  <li>o</li>
+  <li>o̰</li>
+  <li>ↄ</li>
+  <li>p</li>
+  <li>r</li>
+  <li>ᶉ</li>
+  <li>ɗ</li>
+  <li>s</li>
+  <li>t</li>
+  <li>u</li>
+  <li>ṵ</li>
+  <li>w</li>
+  <li>y</li>
+</ul>
+```
+
+
+::: {.kn-note .kn-note--warn}
+<span class="kn-note__label">À vérifier</span>
+L'étude annonce **32 caractères**, la liste publiée en compte **34**. Le caractère *ↄ* y est le point de code U+2184, là où la notation phonétique emploie *ɔ* (U+0254).
+:::
+
+
+## Compléments
+
+```{=html}
+<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Sarh, Kyabe</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Sara centrale</dd></div><div class="kn-lfiche__fait"><dt>À vérifier</dt><dd>L&#x27;article Sara (2025) associait « Sar » au code [bjv] ; l&#x27;inventaire donne Sar [mwm] et attribue [bjv] au bedjond, que le projet collecte sous les noms Nangnda et Bediondo (novembre 2026).</dd></div></dl>
+```
+
+
+[← Revenir au catalogue des langues](../langues.qmd#mwm)
+

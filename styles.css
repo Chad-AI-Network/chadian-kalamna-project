@@ -1,0 +1,63 @@
+/* ===========================================================================
+    FEUILLE DE STYLES
+   ---------------------------------------------------------------------------
+   styles sont répartis entre :
+     theme/kalam-na.scss        jetons et variables du thème clair
+     theme/kalam-na-dark.scss   thème sombre
+     assets/css/kalam-na.css    système de composants
+     assets/css/fonts.css       polices auto-hébergées
+
+   Ce fichier n'est plus référencé dans _quarto.yml. Il est conservé pour
+   mémoire ; vous pouvez le supprimer sans effet sur le site.
+   =========================================================================== */
+
+/* css styles */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Pacifico&display=swap');
+
+h1.title {
+  font-family: 'Noto Serif', serif;
+  font-size: 60px;
+}
+
+
+
+h1, h2, h3, h4{
+  color: ;
+}
+
+.navbar *{
+  display: flex;
+  align-items: center;
+}
+.navbar-title {
+  font-size: 1.5em; /* la taille du titre du blog */
+}
+/* Style de la barre de navigation */
+.navbar-list {
+  display: flex;
+  list-style-type: none;
+  margin-left: auto;
+}
+/* Style des liens de la barre de navigation */
+.navbar-link {
+  text-decoration: none;
+  color: black;
+  margin-left: 20px;
+}
+/* Style des liens de la barre de navigation au survol */
+.navbar-link:hover {
+  color: #f1356d;
+}
+/* Style des articles */
+.article {
+  margin: 20px 0;
+  padding: 10px;
+  border-radius: 5px;
+  background: #f9f;
+}
+/* Style des articles au survol */
+.article:hover {
+  background: #f0f0f0;
+}

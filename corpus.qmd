@@ -1,0 +1,259 @@
+---
+pagetitle: "Ressources et corpus — Kalam-na"
+description-meta: >-
+  Corpus audio et textuels des langues tchadiennes constitués par Kalam-na :
+  volumes, formats, provenance, conditions de réutilisation et état de
+  publication.
+page-layout: custom
+toc: false
+anchor-sections: false
+include-after-body: _includes/footer.html
+---
+
+```{=html}
+<!-- ======================================================================
+     1. OUVERTURE — le titre, puis les quatre chiffres
+     ====================================================================== -->
+<section class="kn-phero kn-phero--court kn-inv-hero" aria-labelledby="ressources-titre">
+  <canvas class="kn-phero__trame" aria-hidden="true" data-trame></canvas>
+  <div class="kn-wrap kn-phero__inner">
+    <div class="kn-phero__texte">
+      <p class="kn-phero__sur">Ressources</p>
+      <h1 class="kn-phero__titre" id="ressources-titre">Ce qui est constitué, et ce qui ne l'est pas</h1>
+      <p class="kn-phero__lede">Cette section réunit les corpus et les ressources constitués par le projet, et précise pour chacun son état&nbsp;: <strong>constitué</strong>, <strong>publié</strong>, ou <strong>en cours</strong>. Un corpus décrit dans un article n'est pas pour autant téléchargeable&nbsp;; la distinction est faite explicitement.</p>
+    </div>
+```
+
+{{< include _includes/_corpus_chiffres.qmd >}}
+
+```{=html}
+  </div>
+  <div class="kn-rscience__fondu" aria-hidden="true"></div>
+</section>
+
+<!-- ======================================================================
+     2. L'INVENTAIRE — six familles de ressources, leur état, un lien
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-inv-section" aria-labelledby="inventaire-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="inventaire-titre">L'inventaire</h2>
+      </div>
+      <p class="kn-chapo">Six familles de ressources. Pour chacune, ce qui existe aujourd'hui.</p>
+    </div>
+    <ul class="kn-inv" data-cascade>
+      <li class="kn-rev"><a class="kn-inv__tuile" href="#audio">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-onde.svg" alt="" width="36" height="36"></span>
+        <span class="kn-inv__etat kn-inv__etat--constitue">Constitué</span>
+        <span class="kn-inv__titre" role="heading" aria-level="3">Corpus audio sara</span>
+        <span class="kn-inv__texte">58&#8239;647 segments sur 16 langues. Non téléchargeable.</span>
+        <span class="kn-inv__fleche" aria-hidden="true">↓</span>
+      </a></li>
+      <li class="kn-rev"><a class="kn-inv__tuile" href="#texte">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-traduction.svg" alt="" width="36" height="36"></span>
+        <span class="kn-inv__etat kn-inv__etat--constitue">Constitué</span>
+        <span class="kn-inv__titre" role="heading" aria-level="3">Corpus de traduction</span>
+        <span class="kn-inv__texte">72&#8239;314 lignes, français et anglais, 16 langues ; arabe tchadien.</span>
+        <span class="kn-inv__fleche" aria-hidden="true">↓</span>
+      </a></li>
+      <li class="kn-rev"><a class="kn-inv__tuile" href="#echantillons">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-micro.svg" alt="" width="36" height="36"></span>
+        <span class="kn-inv__etat kn-inv__etat--publie">Publié</span>
+        <span class="kn-inv__titre" role="heading" aria-level="3">Échantillons sonores</span>
+        <span class="kn-inv__texte">Trois extraits à écouter, avec leur transcription.</span>
+        <span class="kn-inv__fleche" aria-hidden="true">↓</span>
+      </a></li>
+      <li class="kn-rev"><a class="kn-inv__tuile" href="#lexique">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-livre.svg" alt="" width="36" height="36"></span>
+        <span class="kn-inv__etat kn-inv__etat--publie">Publié</span>
+        <span class="kn-inv__titre" role="heading" aria-level="3">Lexique et alphabets</span>
+        <span class="kn-inv__texte">Deux alphabets relevés, un tokeniseur décrit.</span>
+        <span class="kn-inv__fleche" aria-hidden="true">↓</span>
+      </a></li>
+      <li class="kn-rev"><a class="kn-inv__tuile" href="#catalogue">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-donnees.svg" alt="" width="36" height="36"></span>
+        <span class="kn-inv__etat kn-inv__etat--publie">Publié</span>
+        <span class="kn-inv__titre" role="heading" aria-level="3">Données du catalogue</span>
+        <span class="kn-inv__texte">Trois fichiers CSV à télécharger.</span>
+        <span class="kn-inv__fleche" aria-hidden="true">↓</span>
+      </a></li>
+      <li class="kn-rev"><a class="kn-inv__tuile" href="#manquant">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-sablier.svg" alt="" width="36" height="36"></span>
+        <span class="kn-inv__etat kn-inv__etat--attente">Pas encore</span>
+        <span class="kn-inv__titre" role="heading" aria-level="3">Ce qui n'est pas disponible</span>
+        <span class="kn-inv__texte">Téléchargements, modèles, dictionnaires, plateforme.</span>
+        <span class="kn-inv__fleche" aria-hidden="true">↓</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     3. CORPUS AUDIO SARA
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="audio" aria-labelledby="audio-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <p class="kn-inv__etat kn-inv__etat--constitue">Constitué</p>
+        <h2 class="kn-titre" id="audio-titre">Corpus audio sara</h2>
+      </div>
+      <p class="kn-chapo">Corpus de parole de la famille <strong>sara-baguirmi</strong>.</p>
+    </div>
+```
+
+{{< include _includes/_corpus_audio.qmd >}}
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     4. CORPUS TEXTUEL
+     ====================================================================== -->
+<section class="kn-section kn-section--nue" id="texte" aria-labelledby="texte-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <p class="kn-inv__etat kn-inv__etat--constitue">Constitué</p>
+        <h2 class="kn-titre" id="texte-titre">Corpus de traduction</h2>
+      </div>
+      <p class="kn-chapo">Le corpus parallèle de la traduction automatique&nbsp;: des lignes de texte en <strong>français</strong> et en <strong>anglais</strong>, traduites dans chacune des seize langues sara.</p>
+    </div>
+```
+
+{{< include _includes/_corpus_traduction.qmd >}}
+
+```{=html}
+    <ul class="kn-inv-duo kn-inv-duo--seul" data-cascade>
+      <li class="kn-rev">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-jetons.svg" alt="" width="36" height="36"></span>
+        <h3>Arabe tchadien</h3>
+        <p>Un travail de collecte et de structuration a par ailleurs été mené sur l'<strong>arabe tchadien</strong> (<em>shu</em>) à partir de sources hétérogènes (textes religieux, proverbes, vocabulaires, grammaires, entre autres) avec R et Python.</p>
+        <a class="kn-lien-fleche" href="posts/data_collecte.html">Collecte des données sur les langues tchadiennes</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     5. ÉCHANTILLONS SONORES
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="echantillons" aria-labelledby="echantillons-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <p class="kn-inv__etat kn-inv__etat--publie">Publié</p>
+        <h2 class="kn-titre" id="echantillons-titre">Échantillons sonores</h2>
+      </div>
+      <p class="kn-chapo">Trois extraits du corpus à jouer directement, avec leur onde et leur transcription.</p>
+    </div>
+```
+
+{{< include _includes/_ecoute.qmd >}}
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     6. LEXIQUE ET ALPHABETS
+     ====================================================================== -->
+<section class="kn-section kn-section--nue" id="lexique" aria-labelledby="lexique-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="lexique-titre">Ressources lexicales et alphabets</h2>
+      </div>
+    </div>
+    <ul class="kn-inv-trio" data-cascade>
+      <li class="kn-rev">
+        <p class="kn-inv__etat kn-inv__etat--publie">Publié</p>
+        <h3><i class="bi bi-type" aria-hidden="true"></i>Alphabets relevés</h3>
+        <p><a href="langues/ngambay.html">Ngambay</a> et <a href="langues/sar.html">sar</a>, digrammes et diacritiques compris. La notation exige une police Unicode de linguistique&nbsp;: <strong>Charis SIL</strong> ou <strong>Doulos SIL</strong>.</p>
+      </li>
+      <li class="kn-rev">
+        <p class="kn-inv__etat kn-inv__etat--constitue">Décrit dans un article</p>
+        <h3><i class="bi bi-braces" aria-hidden="true"></i>Tokeniseur de l'arabe tchadien</h3>
+        <p>Construit sur le vocabulaire de <em>shu</em> après comparaison de trois algorithmes.</p>
+        <a class="kn-lien-fleche" href="posts/tokenization.html">Tokenization des langues tchadiennes</a>
+      </li>
+      <li class="kn-rev">
+        <p class="kn-inv__etat kn-inv__etat--attente">Non publié</p>
+        <h3><i class="bi bi-book" aria-hidden="true"></i>Dictionnaires électroniques</h3>
+        <p>Figurent parmi les objectifs du projet&nbsp;; <strong>d'ici la fin de l'année</strong>, ils seront disponibles.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     7. JEU DE DONNÉES DU CATALOGUE
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="catalogue" aria-labelledby="catalogue-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <p class="kn-inv__etat kn-inv__etat--publie">Publié</p>
+        <h2 class="kn-titre" id="catalogue-titre">Jeu de données du catalogue</h2>
+      </div>
+      <p class="kn-chapo">Le <a href="langues.html">catalogue des langues</a> repose sur trois fichiers CSV publiés ici.</p>
+    </div>
+    <ul class="kn-inv-fichiers" data-cascade>
+      <li class="kn-rev"><a href="data/langues_tchad.csv" download>
+        <span class="kn-inv-fichiers__type">CSV</span>
+        <code>langues_tchad.csv</code>
+        <span class="kn-inv-fichiers__texte">Jeu de travail complet, 138 entrées, dont les 127 du catalogue</span>
+        <span class="kn-inv-fichiers__action"><i class="bi bi-download" aria-hidden="true"></i> Télécharger</span>
+      </a></li>
+      <li class="kn-rev"><a href="data/ethnologue_tchad.csv" download>
+        <span class="kn-inv-fichiers__type">CSV</span>
+        <code>ethnologue_tchad.csv</code>
+        <span class="kn-inv-fichiers__texte">Inventaire des 127 langues&nbsp;: il décide de l'appartenance au catalogue</span>
+        <span class="kn-inv-fichiers__action"><i class="bi bi-download" aria-hidden="true"></i> Télécharger</span>
+      </a></li>
+      <li class="kn-rev"><a href="data/glottolog_sous_ensemble.csv" download>
+        <span class="kn-inv-fichiers__type">CSV</span>
+        <code>glottolog_sous_ensemble.csv</code>
+        <span class="kn-inv-fichiers__texte">Extrait de Glottolog 5.2 pour les codes cités</span>
+        <span class="kn-inv-fichiers__action"><i class="bi bi-download" aria-hidden="true"></i> Télécharger</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     8. CE QUI N'EST PAS ENCORE DISPONIBLE
+     ====================================================================== -->
+<section class="kn-bande kn-inv-manque" id="manquant" aria-labelledby="manquant-titre">
+  <div class="kn-wrap">
+    <div class="kn-bande__tete">
+      <h2 class="kn-bande__titre kn-bande__titre--grand" id="manquant-titre">Ce qui n'est pas encore disponible</h2>
+    </div>
+    <ul class="kn-inv-attente" data-cascade>
+      <li class="kn-rev"><i class="bi bi-download" aria-hidden="true"></i><h3>Téléchargement des corpus audio et textuels</h3><p>Seule la documentation est publique actuellement.</p></li>
+      <li class="kn-rev"><i class="bi bi-cpu" aria-hidden="true"></i><h3>Modèles ASR, TTS et de traduction</h3><p>Deux modèles seront publiés d'ici la fin de l'année.</p></li>
+      <li class="kn-rev"><i class="bi bi-book" aria-hidden="true"></i><h3>Dictionnaires électroniques et API</h3><p>Objectifs du projet,en cours de réalisation.</p></li>
+      <li class="kn-rev"><i class="bi bi-people" aria-hidden="true"></i><h3>Plateforme de collecte participative <em class="ling" translate="no">Kalam-na Voice</em></h3><p>Décrite dans la méthodologie, sera ouverte à la fin de l'année.</p></li>
+      <li class="kn-rev"><i class="bi bi-hdd-stack" aria-hidden="true"></i><h3>Dépôts Hugging Face, Zenodo ou équivalents</h3><p>Bientôt un identifiant pérenne (DOI) sera associé aux ressources pour l'instant.</p></li>
+    </ul>
+    <p class="kn-inv-manque__suite">L'enrichissement de ces ressources est un processus continu&nbsp;: cette section sera mise à jour au fur et à mesure que nous évoluons.</p>
+  </div>
+</section>
+
+<!-- ======================================================================
+     9. CONTRIBUER UNE RESSOURCE
+     ====================================================================== -->
+<section class="kn-rjoindre" id="contribuer-une-ressource" aria-labelledby="contribuer-titre">
+  <div class="kn-wrap kn-rjoindre__inner">
+    <div>
+      <h2 class="kn-rjoindre__label" id="contribuer-titre">Contribuer une ressource</h2>
+      <p class="kn-rjoindre__appel kn-rjoindre__appel--long">Si vous disposez de documents, d'enregistrements ou de travaux sur une langue tchadienne, la page Communauté décrit les modalités de contribution.</p>
+    </div>
+    <div class="kn-rjoindre__actions">
+      <a class="kn-btn kn-btn--encre" href="communaute.html">Communauté <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+```

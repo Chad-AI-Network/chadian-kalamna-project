@@ -1,0 +1,105 @@
+/*-- scss:defaults --*/
+// ===========================================================================
+// Kalam-na — thème clair (« Papier »)
+// Identité : encre bleu nuit, papier neutre, indigo et or tirés du drapeau
+// tchadien. Les trois couleurs du drapeau ne servent en aplat que sur la
+// carte de l'accueil et le filet de marque ; partout ailleurs, l'indigo
+// porte l'interaction et l'or signale, avec parcimonie.
+// ===========================================================================
+
+$kn-paper:        #f8f8fa;
+$kn-paper-2:      #ececf1;
+$kn-surface:      #ffffff;
+$kn-ink:          #211f1e;
+$kn-ink-2:        #45413f;
+$kn-ink-3:        #636060;
+$kn-rule:         #d5d6df;
+$kn-rule-2:       #e6e7ed;
+$kn-accent:       #0a7446;
+$kn-accent-hover: #075a36;
+$kn-accent-soft:  #e2f5ec;
+$kn-signal:       #96560f;
+$kn-signal-soft:  #fdf0e0;
+
+// --- variables Bootstrap pilotées par la palette -------------------------
+$body-bg:           $kn-paper;
+$body-color:        $kn-ink-2;
+$primary:           $kn-accent;
+$secondary:         $kn-ink-3;
+$link-color:        $kn-accent;
+$link-hover-color:  $kn-accent-hover;
+$border-color:      $kn-rule;
+
+$font-family-sans-serif: "Inter", "Charis SIL", -apple-system, BlinkMacSystemFont,
+  "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace: "JetBrains Mono", "Charis SIL", ui-monospace, SFMono-Regular,
+  Menlo, Consolas, monospace;
+$headings-font-family: "Newsreader", "Charis SIL", Georgia, "Times New Roman", serif;
+$font-size-root: 16px;
+$font-size-base: 1.0625rem;
+$headings-font-weight: 500;
+$headings-color: $kn-ink;
+$line-height-base: 1.6;
+
+$border-radius:    2px;
+$border-radius-sm: 2px;
+$border-radius-lg: 3px;
+
+$navbar-padding-y: 0;
+$navbar-light-color:        $kn-ink-2;
+$navbar-light-hover-color:  $kn-ink;
+$navbar-light-active-color: $kn-ink;
+
+$code-color: $kn-signal;
+$code-bg: $kn-signal-soft;
+
+$table-border-color: $kn-rule;
+$table-striped-bg:   rgba(33, 31, 30, 0.025);
+$table-hover-bg:     rgba(33, 31, 30, 0.045);
+
+$toc-color: $kn-ink-3;
+$toc-active-border: $kn-accent;
+
+/*-- scss:rules --*/
+// Les jetons sont exposés en variables CSS : la feuille de composants
+// (assets/css/kalam-na.css) est unique et partagée par les deux thèmes.
+:root {
+  --kn-paper: #{$kn-paper};
+  --kn-paper-2: #{$kn-paper-2};
+  --kn-surface: #{$kn-surface};
+  --kn-ink: #{$kn-ink};
+  --kn-ink-2: #{$kn-ink-2};
+  --kn-ink-3: #{$kn-ink-3};
+  --kn-rule: #{$kn-rule};
+  --kn-rule-2: #{$kn-rule-2};
+  --kn-accent: #{$kn-accent};
+  --kn-accent-hover: #{$kn-accent-hover};
+  --kn-accent-soft: #{$kn-accent-soft};
+  --kn-signal: #{$kn-signal};
+  --kn-signal-soft: #{$kn-signal-soft};
+
+  --kn-wave: #{$kn-accent};
+  --kn-hero-bg: #{$kn-paper};
+  --kn-accent-on-ink: #0fb96f;
+  --kn-hover: rgba(12, 18, 34, 0.04);
+  --kn-nav-bg: rgba(248, 248, 250, 0.88);
+  --kn-nav-shadow: 0 1px 0 rgba(12, 18, 34, 0.06);
+  --kn-nav-shadow-scrolled: 0 1px 0 rgba(12, 18, 34, 0.06), 0 10px 30px rgba(12, 18, 34, 0.07);
+  --kn-shadow: 0 1px 2px rgba(12, 18, 34, 0.05), 0 12px 32px rgba(12, 18, 34, 0.07);
+  --kn-shadow-modale: 0 24px 80px rgba(12, 18, 34, 0.22), 0 2px 8px rgba(12, 18, 34, 0.08);
+
+  /* Couleurs du drapeau — jamais pour du texte courant. */
+  --kn-drapeau-bleu: #002664;
+  --kn-drapeau-or: #fecb00;
+  --kn-drapeau-rouge: #c60c30;
+  --kn-rouge: #b4122d;            /* rouge lisible (6,3:1) : alertes seulement */
+  --kn-or: #f8a959;
+  --kn-marine: #211f1e;           /* fond des bandes marine */
+  --kn-sur-marine: #ffffff;
+  --kn-sur-marine-2: #d5d6df;
+  --kn-vert: #0fb96f;             /* vert de marque : fonds et repères, jamais du texte sur clair */
+  --kn-vert-survol: #0da463;
+  --kn-orange: #f8a959;
+  --kn-filet-marine: rgba(255, 255, 255, 0.18);               /* or de marque, pour filets et repères */
+  --kn-scheme: light;
+}

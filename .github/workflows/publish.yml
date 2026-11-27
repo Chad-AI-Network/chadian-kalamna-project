@@ -1,0 +1,90 @@
+name: Publier le site
+
+# À chaque envoi sur « main » (ou à la demande, onglet Actions), le site est
+# reconstruit à partir des sources puis publié sur GitHub Pages.
+# Réglage à faire UNE fois dans le dépôt : Settings > Pages > Build and
+# deployment > Source : « GitHub Actions ».
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Une seule publication à la fois ; celle en cours va jusqu'au bout.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupération du dépôt
+        uses: actions/checkout@v5
+
+      - name: Installation de Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          # Version épinglée : le site est vérifié avec celle-ci. Quarto 1.7
+          # embarquait un script de table des matières défectueux en mode
+          # strict ; ne pas revenir en deçà de 1.11 sans revérifier.
+          version: 1.11.9
+
+      - name: Installation de Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      # Les fichiers dérivés sont versionnés, mais on les régénère ici pour
+      # garantir qu'ils correspondent aux sources (CSV, gabarits). Tous ces
+      # scripts n'utilisent que la bibliothèque standard de Python.
+      - name: Régénération des fichiers dérivés
+        run: |
+          python3 scripts/build_langues.py
+          python3 scripts/build_chiffres.py
+          python3 scripts/build_corpus.py
+          python3 scripts/build_equipe.py
+          python3 scripts/build_hero.py
+          python3 scripts/build_nuage.py
+          python3 scripts/build_ecoute.py
+          python3 scripts/build_voix_regions.py
+          python3 scripts/build_pages_langues.py
+          python3 scripts/build_includes.py
+
+      - name: Rendu du site
+        run: quarto render
+
+      - name: Préparation de GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Envoi du site rendu
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  publier:
+    needs: construire
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - name: Publication sur GitHub Pages
+        id: publication
+        uses: actions/deploy-pages@v5
+
+# Notes
+# - Le projet n'exécute aucun code R ni Python au rendu (aucun bloc de code
+#   exécutable dans les .qmd) : ni R ni renv ne sont nécessaires ici.
+# - Scripts à lancer à la main seulement, quand leur matière change (ils
+#   demandent numpy, scipy, Pillow ou ffmpeg et leurs résultats sont versionnés) :
+#   build_mosaique.py (portraits, panorama, couvertures, spectrogrammes),
+#   build_assets.py (ondes), build_sons_provisoires.py, build_partage.py.
+# - Nom de domaine : renseigné dans Settings > Pages > Custom domain ; aucun
+#   fichier CNAME n'est nécessaire avec ce mode de publication. Penser à
+#   reporter l'adresse dans _quarto.yml (site-url), puis relancer
+#   scripts/build_includes.py.

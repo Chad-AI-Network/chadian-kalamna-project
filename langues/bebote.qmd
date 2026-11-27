@@ -1,0 +1,54 @@
+---
+title: "Bebote"
+pagetitle: "Bebote — langue documentée par Kalam-na"
+description-meta: "Bebote : famille, classification, vitalité, corpus et ressources réunis par le programme Kalam-na sur les langues du Tchad."
+toc: true
+toc-title: "Sur cette page"
+body-classes: kn-page-langue
+---
+
+
+```{=html}
+<div class="kn-lfiche kn-lfiche--page">
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Sara-Baguirmi</span></dd></div><div class="kn-lfiche__fait"><dt>Province</dt><dd>Région de Doba (sud du Tchad)</dd></div></dl>
+  <section class="kn-lfiche__rubrique"><h3>Classification</h3><p class="kn-lfiche__texte">Ensemble <span translate="no">Sara-Baguirmi</span>, selon l'étude sara du projet.</p></section>
+  <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">2 153</span> segments, 1 h 08 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">2 075</span> lignes, français et anglais</span></li><li><b>Échantillon sonore</b><span>en écoute ci-dessous</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
+</div>
+```
+
+
+## Corpus audio
+
+**2 153 segments audio**, soit 67,82 minutes de parole — 3,7&nbsp;% du corpus sara, qui couvre seize langues. Enregistrements convertis du MP3 vers le WAV, un seul canal, 16&nbsp;bits. Décompte du corpus Kalam-na, novembre 2026 ; détail des seize langues sur la page [Ressources](../corpus.qmd#audio).
+
+
+## Corpus de traduction
+
+**2 075 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
+
+
+## Échantillon sonore
+
+```{=html}
+<div class="kn-specimens" style="border-block-start:0">
+  <div class="kn-specimen">
+    <div><span class="kn-specimen__lang ling" translate="no">Bebote</span><span class="kn-specimen__meta">corpus Kalam-na</span></div>
+    <div>
+      <span class="kn-specimen__wave kn-wave-img" style="-webkit-mask-image:url(../assets/img/onde-bebote.svg);mask-image:url(../assets/img/onde-bebote.svg)" role="img" aria-label="Onde de l'échantillon bebote"></span>
+      <p class="kn-specimen__text ling" translate="no">Kàndɨ̄ kāgɨ̄ kíǹ nə̀l̄ ndḛ́.</p>
+    </div>
+    <audio controls preload="none" src="../images/Beb1SS01.wav" aria-label="Écouter l'échantillon bebote"></audio>
+  </div>
+</div>
+```
+
+
+## Compléments
+
+```{=html}
+<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Inventaire</dt><dd>Absente de l&#x27;inventaire Ethnologue pour le Tchad et sans code ISO 639-3 : elle ne figure pas au catalogue, mais son corpus compte dans les volumes publiés.</dd></div></dl>
+```
+
+
+[← Revenir au catalogue des langues](../langues.qmd)
+

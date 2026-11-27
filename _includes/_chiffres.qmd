@@ -1,0 +1,28 @@
+```{=html}
+<ul class="kn-chiffres__cartes" data-cascade>
+  <li class="kn-chiffre kn-rev">
+    <p class="kn-chiffre__n"><b data-compte="127" translate="no">127</b></p>
+    <div class="kn-chiffre__cases kn-chiffre__cases--fin" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <h3>Langues répertoriées</h3>
+    <p>Nom et code ISO 639-3, inventaire Ethnologue.</p>
+  </li>
+  <li class="kn-chiffre kn-rev">
+    <p class="kn-chiffre__n"><b data-compte="20" translate="no">20</b></p>
+    <div class="kn-chiffre__cases" aria-hidden="true"><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i></div>
+    <h3>Documentées</h3>
+    <p>Corpus, alphabet, échantillon ou outil publié.</p>
+  </li>
+  <li class="kn-chiffre kn-rev">
+    <p class="kn-chiffre__n"><b data-compte="16" translate="no">16</b></p>
+    <div class="kn-chiffre__cases" aria-hidden="true"><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i><i class="audio"></i></div>
+    <h3>Langues sara au corpus</h3>
+    <p>58 647 segments, 35 h 17 min de parole ; 72 314 lignes pour la traduction.</p>
+  </li>
+  <li class="kn-chiffre kn-rev est-nul">
+    <p class="kn-chiffre__n"><b data-compte="0" translate="no">0</b></p>
+    <div class="kn-chiffre__cases" aria-hidden="true"><i class="attente"></i></div>
+    <h3>Modèle publié</h3>
+    <p>Affinage engagé, rien publié avant évaluation.</p>
+  </li>
+</ul>
+```

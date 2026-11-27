@@ -1,0 +1,24 @@
+```{=html}
+<!-- Généré par scripts/build_corpus.py — ne pas éditer à la main. -->
+<figure class="kn-mt kn-rev">
+  <figcaption><b translate="no">72 314</b> lignes de texte, en français et en anglais, traduites dans chacune des 16 langues sara. Nombre de lignes par langue.</figcaption>
+  <ol class="kn-mt__liste">
+    <li><span class="kn-mt__nom"><a href="langues/mbay.html"><span translate="no">Mbay</span></a></span><span class="kn-mt__barre" style="--part:100.0%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">14 654</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/sar.html"><span translate="no">Sar</span></a></span><span class="kn-mt__barre" style="--part:54.8%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">8 037</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/kabana.html"><span translate="no">KabaNa</span></a></span><span class="kn-mt__barre" style="--part:51.5%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">7 540</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/ngambay.html"><span translate="no">Ngambay</span></a></span><span class="kn-mt__barre" style="--part:35.8%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">5 251</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/bagirmi.html"><span translate="no">Bagirmi</span></a></span><span class="kn-mt__barre" style="--part:35.8%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">5 248</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/laka.html"><span translate="no">Laka</span></a></span><span class="kn-mt__barre" style="--part:27.1%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">3 972</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/nangnda.html"><span translate="no">Nangnda (Bediondo)</span></a></span><span class="kn-mt__barre" style="--part:25.8%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">3 778</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/gulay.html"><span translate="no">Gulay</span></a></span><span class="kn-mt__barre" style="--part:23.9%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">3 500</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/mango.html"><span translate="no">Mango</span></a></span><span class="kn-mt__barre" style="--part:23.2%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">3 402</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/nar.html"><span translate="no">Nar</span></a></span><span class="kn-mt__barre" style="--part:21.3%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">3 127</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/ngam.html"><span translate="no">Ngam</span></a></span><span class="kn-mt__barre" style="--part:19.2%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">2 811</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/gor.html"><span translate="no">Gor</span></a></span><span class="kn-mt__barre" style="--part:16.6%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">2 432</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/kulfa.html"><span translate="no">Kulfa</span></a></span><span class="kn-mt__barre" style="--part:16.5%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">2 421</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/kaba.html"><span translate="no">Kaba</span></a></span><span class="kn-mt__barre" style="--part:14.4%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">2 116</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/bebote.html"><span translate="no">Bebote</span></a></span><span class="kn-mt__barre" style="--part:14.2%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">2 075</span></li>
+    <li><span class="kn-mt__nom"><a href="langues/daba.html"><span translate="no">Daba</span></a></span><span class="kn-mt__barre" style="--part:13.3%" aria-hidden="true"></span><span class="kn-mt__n" translate="no">1 950</span></li>
+  </ol>
+</figure>
+```

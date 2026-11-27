@@ -1,0 +1,339 @@
+---
+title: "De la linguistique au traitement automatique : comment on apprend une langue à une machine"
+author: "Équipe Kalam-na"
+date: "2025-01-06"
+categories: [Méthodes, Linguistique, TAL]
+couverture: "assets/img/mosaique/couv-modelisation.svg"
+image: "../assets/img/partage/couv-modelisation.png"
+description: >-
+  Du ton qui change le sens d'un mot à l'évaluation d'un système, 
+  un parcours pas à pas de la linguistique au traitement automatique des langues, de ses méthodes, de ses
+  pièges et de ce que nous en appliquons dans le projet Kalam-na.
+---
+
+::: {.kn-bref}
+En bref
+
+- **Trois disciplines, un seul fil** : la linguistique décrit une langue, la linguistique computationnelle formalise cette description, le traitement automatique des langues (TAL) "fabrique" des outils.
+- **Une machine ne comprend pas, elle calcule.** Tout le travail consiste à transformer une langue en nombres sans perdre ce qui compte, par exemple sa tonalité.
+- **Trois familles de méthodes** : des règles, des statistiques, des réseaux de neurones. Elles ne se remplacent pas ; on choisit selon les données dont on dispose.
+- **Notre pari** : pour les langues "peu dotées" (moins de données), la qualité des données et de l'évaluation compte plus que la taille du modèle.
+- **Ce que nous faisons** : une chaîne complète, de la collecte à l'évaluation, sur seize langues sara.
+:::
+
+## Trois mots, une seule différence
+
+Dites [*là*]{.ling}, puis [*bā*]{.ling}, puis [*ká*]{.ling}. Trois mots d'une langue sara, trois sens (« être large », « rivière », « bruit ») et une seule différence : le ton, c'est-à-dire la hauteur de la voix (Keegan 2016). Un locuteur ne s'y trompe jamais.
+
+Une machine, elle, n'entend rien. Elle reçoit des nombres. Un message vocal de quinze secondes, mesuré 16 000 fois par seconde (une fréquence courante en reconnaissance de la parole), devient une liste de 240 000 nombres. Entre cette liste et le mot « rivière », il y a tout un chemin : décrire la langue, la noter, la découper, la représenter, apprendre à la reconnaître, mesurer si l'on y arrive.
+
+Cet article raconte ce chemin. Il s'adresse à celles et ceux qui n'ont jamais ouvert un manuel de traitement des langues : étudiants de linguistique ou d'informatique, enseignants, journalistes, membres des communautés dont nous enregistrons les langues. Il explique les idées avant les outils, donne quelques exemples calculés pour que l'on puisse les refaire et termine par ce que nous appliquons, concrètement, dans le projet Kalam-na.
+
+## Trois disciplines qui s'emboîtent
+
+Le même mot, « langue », sert à trois métiers différents. Les distinguer évite beaucoup de malentendus.
+
+| Discipline | La question | Ce qu'elle produit | Exemple |
+|:---|:---|:---|:---|
+| **Linguistique** | Comment cette langue fonctionne-t-elle ? | Descriptions, grammaires, dictionnaires | Les langues sara « centrales » sont les seules de leur groupe à avoir des voyelles nasales (Boyeldieu 2022) |
+| **Linguistique computationnelle** | Comment formaliser cette description pour qu'un ordinateur la manipule ? | Règles explicites, lexiques numériques, corpus annotés, analyseurs | Un transducteur à états finis qui découpe un mot en ses éléments (Beesley et Karttunen 2003) |
+| **Traitement automatique des langues (TAL)** | Comment créer un outil utilisable ? | Reconnaissance vocale, traduction, synthèse vocale, correcteurs | Transcrire un enregistrement en ngambay |
+
+: Les trois disciplines sont complémentaires. Un outil de TAL sans description linguistique est aveugle, une description sans outil reste difficile à utiliser à grande échelle.
+
+On confond aussi souvent trois tâches du TAL qui n'ont ni la même entrée ni la même sortie.
+
+| Tâche | Sigle courant | On donne | On obtient |
+|:---|:---:|:---|:---|
+| Reconnaissance de la parole | ASR | Un enregistrement | Un texte |
+| Synthèse vocale | TTS | Un texte | Une voix |
+| Traduction automatique | MT | Un texte dans une langue | Un texte dans une autre |
+
+: Trois tâches à ne pas confondre. La synthèse vocale ne « transcrit » rien : elle produit de la parole à partir d'un texte.
+
+## Étage 1 - La linguistique : ce que la machine ignore
+
+Une machine n'a aucune intuition de la langue. Tout ce qui nous paraît évident doit lui être appris, ou au moins respecté dans la manière dont on lui présente les données. Et d'ailleurs, c'est le rôle de la linguistique.
+
+| Niveau | Ce que l'on étudie | Exemple | Ce que cela impose à la machine |
+|:---|:---|:---|:---|
+| Phonétique et phonologie | Les sons, les tons | [*là*]{.ling}, [*bā*]{.ling}, [*ká*]{.ling} | Un alphabet qui note les tons ; un modèle sensible à la hauteur de la voix |
+| Écriture | Comment on note la langue | Les digrammes *mb, nd, ng, nj* comptent comme une seule lettre ; des lettres comme [*ɓ*, *ɗ*, *ɨ*, *ə*]{.ling} | Une normalisation du texte ; un découpage qui respecte ces unités |
+| Morphologie | Comment les mots se construisent | En français, *in-oubli-able-s* ; en sara, le ton intervient aussi dans le verbe (Keegan) | Découper en unités plus petites que le mot |
+| Syntaxe | Comment les mots s'ordonnent | L'ordre des mots dans la phrase | Des modèles qui tiennent compte de la séquence |
+| Sémantique et pragmatique | Le sens et le contexte | Un même mot, plusieurs sens selon la situation | Des modèles de contexte et une évaluation par des humains |
+
+: Les niveaux d'analyse d'une langue et leurs conséquences pour une machine.
+
+Deux enseignements pratiques en découlent.
+
+**Le ton n'est pas une fioriture d'orthographe.** Dans une langue tonale, il distingue des mots et porte de la grammaire. Les manuels de TAL le rappellent peu, parce que l'essentiel de leurs exemples vient de langues sans tons ; la référence en la matière reste le livre de Moira Yip (2002). Un système qui ignore le ton ne produit pas une transcription approximative : il produit souvent un autre mot.
+
+**Cette description existe.** Les langues sara ont été décrites avec soin par des linguistes : à LLACAN (CNRS) par Pascal Boyeldieu et ses collègues ainsi que M. Keegan. Un projet de TAL n'invente pas la langue : il s'appuie sur ce travail, et le cite. Pour un panorama des langues du pays, voir notre article sur [les langues du Tchad](langues_tchadiennes.qmd). Pour la manière de les écrire, voir [l'écriture des langues sara](ecrire_les_langues_sara.qmd).
+
+## Étage 2 - La linguistique computationnelle : rendre la description calculable
+
+La linguistique computationnelle prend une description et la rend manipulable par un ordinateur. Elle fournit les matériaux sans lesquels aucun outil ne se construit.
+
+**Un corpus.** C'est un ensemble de textes ou d'enregistrements, rassemblé avec méthode. Le nôtre compte 58 647 segments audio transcrits (35 h 17 min) et 72 314 lignes de traduction pour seize langues sara ; le détail est dans l'article [Corpus sara](etat_du_corpus_sara.qmd).
+
+**Une annotation.** Un enregistrement seul ne suffit pas : il faut sa transcription, avec une convention d'écriture et, pour la traduction, la phrase correspondante dans l'autre langue. Deux annotateurs qui n'écrivent pas de la même façon un même mot créent du bruit que la machine apprendra comme un fait.
+
+**Des règles.** Certaines choses se décrivent mieux par une règle que par des exemples. La plus simple est une règle d'écriture : choisir une seule manière de noter un caractère accentué. Malheuresement, tel n'est pas le cas pour toutes les langues. Simplement, si vous voyez l'arabe tchadien s'écrit des façons très variées (lorsqu'on n'écrit pas avec l'écriture d'arabe standard). 
+
+### Un exemple concret : le même texte, trois longueurs
+
+En Unicode, une lettre accentuée peut s'écrire d'un seul tenant ou comme une lettre suivie d'un accent combinant. Les deux s'affichent pareil, mais ce ne sont pas les mêmes caractères. Voici la phrase en bebote de notre échantillon, qui nous est parvenue en 29 caractères :
+
+```python
+import unicodedata
+
+phrase = "K\u00e0nd\u0268\u0304 k\u0101g\u0268\u0304 k\u00edn\u0300 n\u0259\u0300l\u0304 nd\u00e9\u0330."
+
+print(len(phrase))                                  # 29
+print(len(unicodedata.normalize("NFC", phrase)))    # 28
+print(len(unicodedata.normalize("NFD", phrase)))    # 33
+```
+
+Pour l'œil, c'est la même phrase : [*Kàndɨ̄ kāgɨ̄ kíǹ nə̀l̄ ndḛ́.*]{.ling}. Pour un programme, ce sont trois textes différents. Si l'apprentissage se fait sur une forme et l'évaluation sur une autre, un modèle "parfait" peut être compté faux. La règle est que: **une seule forme normalisée, partout et tout le temps** (Unicode Consortium, annexe 15).
+
+### Les règles ne sont pas « dépassées »
+
+Pendant longtemps, le TAL a surtout reposé sur des règles écrites à la main. Elles ont l'avantage de la transparence : on sait pourquoi le système a fait ce qu'il a fait. Pour une langue bien décrite et très peu dotée en données, un analyseur à règles peut faire mieux qu'un modèle appris sur trop peu d'exemples. En échange, il est long à écrire et ne couvre que ce que l'on a prévu. C'est pourquoi on combine souvent règles et apprentissage plutôt que de les opposer.
+
+## Étage 3 - Le TAL : de la donnée à l'outil
+
+Une fois les matériaux réunis, on crée l'outil. Quelle que soit la tâche, le parcours ressemble à ceci.
+
+| N° | Étape | Ce que l'on fait | Le piège |
+|---:|:---|:---|:---|
+| 1 | Collecte | Enregistrer des locuteurs natifs, réunir des textes, avec consentement | Des voix peu variées ; pas d'identifiant de locuteur |
+| 2 | Normalisation | Convertir les fichiers (ici MP3 → WAV, 16 bits, mono) et peut être le contraire ; fixer une forme d'écriture | Deux textes identiques à l'œil, différents pour la machine |
+| 3 | Transcription | Écrire ce qui est dit | Des conventions d'écriture qui varient d'une personne à l'autre |
+| 4 | Découpage des données | Séparer apprentissage, validation et test | Une « fuite » : le test ressemble trop à l'apprentissage |
+| 5 | Représentation | Texte : découper en unités (tokens). Parole : calculer un spectrogramme | Perdre le ton, perdre les digrammes |
+| 6 | Apprentissage | Ajuster le modèle pour qu'il se trompe de moins en moins | Apprendre par cœur au lieu de généraliser |
+| 7 | Décodage | Produire le texte, la traduction ou la voix | Un résultat fluide n'est pas forcément exact |
+| 8 | Évaluation | Mesurer l'erreur, langue par langue | Une moyenne qui cache les écarts |
+| 9 | Retour au terrain | Les erreurs mesurées réorientent la collecte | Oublier de boucler la boucle |
+
+: Le parcours d'un outil de langue, de l'enregistrement à l'évaluation.
+
+### De la voix au nombre : le spectrogramme
+
+Pour la parole, l'étape 5 est visuelle. On découpe le signal en tranches de quelques centièmes de seconde et l'on mesure, pour chaque tranche, l'énergie présente à chaque fréquence. L'image obtenue s'appelle un spectrogramme. Les harmoniques de la voix y forment des stries ; leur hauteur suit celle de la voix, donc le ton.
+
+```{=html}
+<figure class="kn-spectro">
+<img src="../assets/img/spectrogramme-ngambay.png" alt="Spectrogramme de l'échantillon ngambay : les harmoniques apparaissent en bas du spectre sous forme de stries ambrées">
+<figcaption>Spectrogramme de l'échantillon ngambay du corpus (0 à 8 kHz), dynamique de 72 dB. Les stries du bas sont la fréquence fondamentale et ses harmoniques.</figcaption>
+</figure>
+```
+
+C'est cette information, la hauteur de la voix, qu'un système de reconnaissance doit conserver pour distinguer [*bā*]{.ling} de [*bà*]{.ling}. Si elle disparaît à l'étape de représentation, aucune méthode, même la plus puissante, ne la retrouvera ensuite. Ou du moins, à l'état actuel.
+
+## Les méthodes, de la plus simple à la plus puissante
+
+| Méthode | De quoi elle a besoin | Ses forces | Ses limites |
+|:---|:---|:---|:---|
+| Règles et grammaires formelles | Peu de données, beaucoup d'expertise | Transparentes, précises sur ce qu'elles couvrent | Longues à écrire ; ne généralisent pas hors du prévu |
+| N-grammes | Un corpus de textes | Simples, rapides, faciles à expliquer | Oublient le contexte lointain ; butent sur les mots rares |
+| Réseaux de neurones appris de zéro | Beaucoup de données | Souples, puissants | Très gourmands en données |
+| Pré-entraînement puis affinage | Beaucoup de données brutes (ailleurs) et peu de données annotées (chez soi) | Tirent parti de ce qui existe déjà | Aucune garantie que ce qui a été appris ailleurs convienne aux tons d'une autre langue |
+
+: Quatre grandes familles de méthodes. On les choisit selon les données disponibles, pas selon la mode.
+
+### 1. Les n-grammes : compter pour prédire
+
+Un modèle n-gramme prédit le mot suivant d'après les mots précédents, en comptant. Prenons trois phrases d'un petit corpus, volontairement minuscule et en français (_juste un exemple_) :
+
+> *le marché ouvre tôt* · *le marché ferme tard* · *le puits est profond*
+
+Le mot « le » apparaît trois fois ; il est suivi de « marché » deux fois et de « puits » une fois. La probabilité que « marché » suive « le » est donc 2/3. De même, « ouvre » suit « marché » une fois sur deux. La probabilité de la séquence « le marché ouvre » est 2/3 × 1/2 = 1/3.
+
+Le défaut apparaît tout de suite : « le puits ouvre » obtient une probabilité de **zéro**, simplement parce que « puits » n'a jamais été vu devant « ouvre ». On corrige cela par des techniques de *lissage* (Jurafsky et Martin), mais la limite reste : avec peu de textes, la plupart des combinaisons possibles ne sont jamais observées. C'est exactement la situation des langues qui ont peu d'écrit.
+
+### 2. Découper les mots : les sous-mots
+
+Un ordinateur doit décider quelles sont ses « briques ». Les mots entiers sont trop nombreux et trop rares ; les lettres seules sont trop petites. La solution courante : des **sous-mots**. L'algorithme BPE (*byte pair encoding*), adapté de la compression de données à la segmentation du texte (Sennrich, Haddow et Birch 2016), part des caractères et fusionne, étape après étape, la paire de symboles la plus fréquente.
+
+Voici une exécution réelle sur six verbes français, avec leur fréquence : *chanter* (4), *chanteur* (3), *chantons* (2), *danser* (5), *danseur* (3), *dansons* (2). Le signe « _ » marque la fin d'un mot.
+
+| Étape | Paire fusionnée | Occurrences | Nouvelle brique |
+|---:|:---|---:|:---|
+| 1 | a + n | 19 | an |
+| 2 | r + _ | 15 | r_ |
+| 3 | d + an | 10 | dan |
+| 4 | dan + s | 10 | dans |
+| 5 | c + h | 9 | ch |
+| 6 | ch + an | 9 | chan |
+| 7 | chan + t | 9 | chant |
+| 8 | e + r_ | 9 | er_ |
+| 9 | e + u | 6 | eu |
+| 10 | eu + r_ | 6 | eur_ |
+
+: Dix fusions de BPE sur un mini-corpus. Résultat : *chanter* → chant + er_ ; *chanteur* → chant + eur_ ; *danser* → dans + er_ ; *danseur* → dans + eur_.
+
+Sans rien savoir du français, l'algorithme a retrouvé les radicaux *chant-* et *dans-* et les terminaisons *-er* et *-eur*. C'est ce qui le rend essentiel pour les langues à morphologie riche. Une autre méthode courante **SentencePiece**, travaille directement sur le texte brut, sans supposer que les mots sont séparés par des espaces (Kudo et Richardson 2018).
+
+Pour une langue tonale, un point demande de l'attention : un caractère accentué est un symbole à part entière. La manière de découper décide donc si le ton reste visible du modèle ou s'il se perd au milieu d'un découpage mal choisi. Nous consacrérons, bientôt, un article à **la tokenisation des langues tchadiennes**.
+
+### 3. Représenter le sens par des nombres
+
+Une fois découpé, chaque morceau doit devenir un nombre, ou plutôt une liste de nombres : un **vecteur**. Les *plongements lexicaux* (Mikolov et coll. 2013) apprennent ces vecteurs de telle sorte que deux mots employés dans des contextes semblables reçoivent des vecteurs proches.
+
+Imaginez un map: au lieu de villes, des mots ; au lieu de kilomètres, une distance de sens. « Marché » et « boutique » se retrouvent voisins, « puits » plus loin. Personne n'a écrit cette carte à la main ; elle résulte d'un grand nombre de phrases lues. La limite est la même que plus haut : il faut beaucoup de textes, et c'est précisément ce que beaucoup de langues n'ont pas.
+
+### 4. Les réseaux de neurones et l'attention
+
+Un réseau de neurones est une grande suite de petites opérations dont les réglages (les *poids*) s'ajustent progressivement pour que l'erreur diminue. Apprendre, c'est répéter : prédire, mesurer l'erreur, corriger les poids, recommencer.
+
+Les architectures de type **Transformer** (Vaswani et coll. 2017) ajoutent un mécanisme d'*attention* : pour traiter un mot, ou un instant du signal sonore, le modèle regarde toutes les autres positions de la séquence et pondère celles qui comptent. C'est ce qui lui permet de relier un mot à un autre éloigné, ce que le n-gramme ne sait pas faire. Par aillerus, ce **Transformer** est derrière plusieurs modèles LLMs (*large language models*) dont tout le monde parle aujourd'hui (depuis fin 2022).
+
+### 5. Pré-entraîner, puis affiner
+
+Entraîner un grand réseau de zéro demande des quantités de données énormes et chronophages que nos langues n'ont pas encore. Une stratégie courante est donc le **transfert** (Pan et Yang 2010) : on part d'un modèle déjà entraîné sur de très grandes quantités de données, parfois sans transcription pour la parole, puis on l'**affine** sur nos données annotées, beaucoup plus petites.
+
+C'est l'une des voies que nous suivons. Elle a un intérêt évident et une inconnue assumée : un modèle qui a beaucoup entendu d'autres langues n'a peut-être jamais rencontré des tons comme les nôtres. Que reste-t-il de ce qu'il sait, une fois affiné sur des langues tonales qu'il n'a pas entendues ? La question reste ouverte et c'est précisément l'une de celles que nous étudions.
+
+### 6. Traduire
+
+La traduction automatique apprend à partir de **corpus parallèles** : des phrases alignées dans deux langues. Notre corpus de traduction compte 72 314 lignes en français et en anglais, traduites dans les seize langues. Faute de langue sara dans les grands systèmes ouverts de traduction, le point de départ envisagé est l'affinage d'un système existant sur nos données.
+
+Pour mesurer ces traductions, on préfère aux mesures fondées sur les mots des mesures fondées sur les caractères, comme chrF (Popović 2015) : dans une langue riche en diacritiques, un mot presque juste n'est pas un mot faux, et une mesure par mots le compterait pourtant comme tel.
+
+### 7. Faire parler
+
+La synthèse vocale produit une voix à partir d'un texte. Elle pose d'autres questions que la reconnaissance : une voix de synthèse s'apprend mieux avec de nombreuses heures d'un même locuteur, enregistrées dans de bonnes conditions, qu'avec des milliers de segments courts de voix variées. Nous n'avons pas encore établi quelle part de notre corpus s'y prête.
+
+## Mesurer sans se mentir
+
+Un outil de langue vaut ce que vaut son évaluation. Trois idées suffisent pour commencer.
+
+### Le taux d'erreur de mots
+
+$$\text{WER} = \frac{S + D + I}{N}$$
+
+où **S** est le nombre de *substitutions* (un mot remplacé par un autre), **D** le nombre de *suppressions* (un mot de la référence absent de la prédiction), **I** le nombre d'*insertions* (un mot ajouté qui n'était pas dans la référence), et **N** le nombre de mots de la référence.
+
+Prenons la référence *le marché ouvre tôt* (N = 4).
+
+| Prédiction | S | D | I | WER |
+|:---|---:|---:|---:|---:|
+| *le marché ouvert tout* | 2 | 0 | 0 | 50 % |
+| *marché ouvre très tôt* | 0 | 1 | 1 | 50 % |
+
+: Deux prédictions fausses de façons différentes, avec le même taux d'erreur. Un WER peut même dépasser 100 % si la prédiction ajoute beaucoup de mots.
+
+### Le taux d'erreur de caractères, et le ton
+
+Le taux d'erreur de caractères (CER) fait le même calcul lettre par lettre. Il est plus fin pour les langues tonales, où une erreur ne porte souvent que sur un seul signe. Prenons la référence [*bā*]{.ling} et la prédiction [*bà*]{.ling}, qui ne diffèrent que par le ton :
+
+- **WER = 100 %** : un seul mot, et il est faux ;
+- **CER = 50 %** si l'on compte « ā » comme un seul caractère (forme composée, NFC) ;
+- **CER ≈ 33 %** si l'on compte la lettre et son accent séparément (forme décomposée, NFD).
+
+Même erreur, deux chiffres. C'est une raison de plus pour fixer, une fois pour toutes, la forme de normalisation avant de comparer quoi que ce soit. Et c'est pourquoi nous voulons **séparer les erreurs de ton** des autres erreurs : une moyenne unique les mélangerait.
+
+### Un jeu de test honnête
+
+Le test n'a de valeur que s'il est **_tenu strictement à l'écart de l'apprentissage_**. Notre corpus réemploie dans des phrases des mots déjà enregistrés isolément, et il ne porte pas d'identifiant de locuteur : le découpage doit donc être pensé avec soin, sans quoi l'on surestime la qualité des modèles. Autre règle : toujours comparer à une **base simple** (par exemple un modèle n-gramme) avant d'annoncer un progrès, et publier les résultats **langue par langue**, jamais seulement en moyenne.
+
+## Quelle méthode pour quelle situation ?
+
+| Situation | Démarche raisonnable | Pourquoi |
+|:---|:---|:---|
+| Langue bien décrite, presque aucune donnée | Lexique, règles, modèles simples | On ne peut pas entraîner un grand modèle sur trop peu d'exemples |
+| Quelques heures de parole transcrite | Affinage d'un modèle pré-entraîné, avec évaluation prudente | Le transfert tire parti de ce qui existe ailleurs |
+| Beaucoup de textes disponibles | Modèles de langue appris sur ces textes | La quantité permet d'apprendre le contexte |
+| Une langue sans écriture fixée | D'abord une convention d'écriture, avec la communauté | Sans référence commune, on ne peut ni apprendre ni évaluer |
+| Besoin de comprendre pourquoi le système se trompe | Règles ou modèles simples, en complément | La transparence aide à corriger |
+
+: Un guide, pas une recette. Dans chaque cas, on commence par la donnée.
+
+## Bon usage : dix réflexes
+
+Ces réflexes valent pour toute équipe qui travaille sur des langues avec peu de données disponibles.
+
+1. **Définir le besoin avant la méthode.** Pour qui, pour quoi faire, avec quelles langues ?
+2. **Commencer par une base moins complexe.** Elle sert de point de comparaison honnête.
+3. **Soigner la donnée plus que le modèle.** Quelques heures bien transcrites valent mieux que beaucoup d'heures douteuses.
+4. **La documenter.** Qui a parlé, dans quelles conditions, avec quelle convention d'écriture : c'est le rôle des fiches de données (Bender et Friedman 2018 ; Gebru et coll. 2021).
+5. **Fixer une seule forme d'écriture,** partout, avant d'apprendre comme avant d'évaluer.
+6. **Séparer proprement apprentissage et test,** par texte, par phrase, et si possible par locuteur.
+7. **Évaluer langue par langue,** et traiter le ton à part.
+8. **Regarder les erreurs, pas seulement le score.** Quels mots ? Quels tons ? Quelles langues ?
+9. **Se méfier de la fluidité.** Un texte qui se lit bien peut être faux ; c'est vrai de tout système qui génère du texte.
+10. **Respecter les gens avant les données.** Consentement, anonymisation, retour aux communautés : ils conditionnent tout le reste (Nekoto et coll. 2020).
+
+::: {.kn-note}
+<span class="kn-note__label">Gouvernance des données</span>
+Les principes CARE (bénéfice collectif, autorité de contrôle, responsabilité, éthique) ont été formulés pour les données des peuples autochtones (Carroll et coll. 2020). Ils ne s'appliquent pas tels quels au Tchad, mais ils posent les bonnes questions : à qui appartient la voix enregistrée, qui décide de son usage, qui en bénéficie ?
+:::
+
+::: {.kn-note}
+<span class="kn-note__label">Cinq questions à poser avant de croire à un outil de langue</span>
+1. Pour quelle langue, quelle variété, quels locuteurs a-t-il été testé ?
+2. Quel est son taux d'erreur, mesuré sur quel jeu de test, séparé de l'apprentissage ?
+3. Les tons, ou les accents, sont-ils conservés dans la sortie ?
+4. Les résultats sont-ils donnés langue par langue ?
+5. Les communautés ont-elles consenti et que deviennent leurs données ?
+:::
+
+## Ce que nous appliquons dans le projet
+
+Notre chaîne de traitement suit les neuf étapes décrites plus haut. Voici, étape par étape, ce que nous faisons mais ce n'est pas exhaustif.
+
+| Étape | Ce que nous faisons | Ce qui reste ouvert |
+|:---|:---|:---|
+| Collecte | Enregistrements auprès de locuteurs natifs, avec le consentement des communautés ; données anonymisées | Un jeu de test de référence à constituer |
+| Normalisation | MP3 → WAV, 16 bits, mono (vice versa) | - |
+| Transcription | Tons conservés dans les transcriptions | - |
+| Tokenisation | Étude de méthodes de sous-mots (BPE, SentencePiece, WordPiece) qui gardent tons et digrammes visibles | Le choix se fera à l'évaluation |
+| Apprentissage | Affinage de modèles pré-entraînés ouverts pour la reconnaissance de la parole ; hypothèse d'un système unique pour les seize langues | Un modèle par langue ou par sous-groupe peut faire mieux |
+| Évaluation | WER et CER, langue par langue ; erreurs de ton à part ; jeux de test tenus à l'écart | Protocole défini ; mesures à conduire |
+| Traduction | Corpus parallèle de 72 314 lignes ; affinage envisagé d'un système existant ; évaluation par mesures de caractères et relecture de locuteurs | - |
+| Synthèse vocale | Prévue sur le même corpus | - |
+
+: Ce que nous faisons
+
+Trois principes guident ces choix.
+
+**La donnée d'abord.** Avant d'entraîner quoi que ce soit, nous avons mesuré ce que contient le corpus et ce qui lui manque. C'est l'objet de l'article [Corpus sara](etat_du_corpus_sara.qmd), qui expose aussi ses déséquilibres : le mbay fournit un cinquième des segments, le nangnda moins de 2 % de la durée.
+
+**Le ton comme exigence** Il est conservé dans la transcription, donc dans l'alphabet du modèle, donc dans son évaluation.
+
+**La retenue.** Nous publierons les premiers modèles et leurs résultats une fois évalués selon le protocole ci-dessus, avec leurs limites.
+
+## Pourquoi cela compte
+
+Selon une étude de 2020, seule une très petite part des plus de 7 000 langues du monde est représentée dans les technologies de la langue et les systèmes dits « indépendants de la langue » ne le sont pas vraiment (Joshi et coll. 2020). Les langues du Tchad, nombreuses et peu décrites numériquement, sont du côté de celles que cette inégalité laisse de côté.
+
+Combler cet écart ne se fait pas en copiant les méthodes qui réussissent ailleurs. Il faut partir de la langue : de ses tons, de son écriture, de ses locuteurs. Une étudiante de l'Université de N'Djamena qui pose une question en ngambay à un moteur de recherche ne demande pas un miracle. Elle demande qu'on ait fait, dans le bon ordre, un travail ordinaire : décrire, noter, découper, représenter, apprendre, mesurer. C'est ce travail que cet article a essayé de rendre lisible.
+
+::: {.kn-suite}
+- [Corpus sara](etat_du_corpus_sara.qmd) - ce que contient le corpus, ce qu'il permet, ce qui manque.
+- [Les langues du Tchad](langues_tchadiennes.qmd) combien, qui les parle, que deviennent-elles.
+- [Recherche](../recherche.qmd#asr-sara) les projets qui appliquent ces méthodes.
+:::
+
+## Références
+
+- Beesley, Kenneth R. et Lauri Karttunen. 2003. *Finite State Morphology*. Stanford : CSLI Publications.
+- Bender, Emily M. 2013. *Linguistic Fundamentals for Natural Language Processing: 100 Essentials from Morphology and Syntax*. San Rafael : Morgan & Claypool.
+- Bender, Emily M. et Batya Friedman. 2018. « Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science ». *Transactions of the Association for Computational Linguistics* 6 : 587–604. [doi:10.1162/tacl_a_00041](https://doi.org/10.1162/tacl_a_00041)
+- Boyeldieu, Pascal. 2022. « De l'origine des voyelles nasales dans les langues sara "centrales" ». *Language in Africa* 3 (2) : 289–325. [HAL](https://shs.hal.science/halshs-03930452)
+- Carroll, Stephanie Russo, et coll. 2020. « The CARE Principles for Indigenous Data Governance ». *Data Science Journal* 19 (1) : 43. [doi:10.5334/dsj-2020-043](https://doi.org/10.5334/dsj-2020-043)
+- Gebru, Timnit, et coll. 2021. « Datasheets for Datasets ». *Communications of the ACM* 64 (12) : 86–92.
+- Joshi, Pratik, Sebastin Santy, Amar Budhiraja, Kalika Bali et Monojit Choudhury. 2020. « The State and Fate of Linguistic Diversity and Inclusion in the NLP World ». *Proceedings of the 58th Annual Meeting of the ACL*, 6282–6293. [ACL Anthology](https://aclanthology.org/2020.acl-main.560/)
+- Jurafsky, Dan et James H. Martin. *Speech and Language Processing*, 3ᵉ éd. (version préliminaire en ligne). [web.stanford.edu/~jurafsky/slp3](https://web.stanford.edu/~jurafsky/slp3/)
+- Keegan, John M. 2016. « The Use of Tone in the Verbal Morphology of the Sara-Bagirmi Languages ». 22ᵉ Afrikanistentag, Berlin. [PDF](https://www.iaaw.hu-berlin.de/de/region/afrika/aktuell/archiv/22-afrikanistentag-juni-2016/keegan_toneinsarabagirmi.pdf)
+- Kudo, Taku et John Richardson. 2018. « SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing ». *Proceedings of EMNLP 2018: System Demonstrations*, 66–71. [ACL Anthology](https://aclanthology.org/D18-2012/)
+- Mikolov, Tomas, Kai Chen, Greg Corrado et Jeffrey Dean. 2013. « Efficient Estimation of Word Representations in Vector Space ». [arXiv:1301.3781](https://arxiv.org/abs/1301.3781)
+- Nekoto, Wilhelmina, et coll. (communauté Masakhane). 2020. « Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages ». *Findings of EMNLP 2020*, 2144–2160. [ACL Anthology](https://aclanthology.org/2020.findings-emnlp.195)
+- Pan, Sinno Jialin et Qiang Yang. 2010. « A Survey on Transfer Learning ». *IEEE Transactions on Knowledge and Data Engineering* 22 (10) : 1345–1359.
+- Popović, Maja. 2015. « chrF: character n-gram F-score for automatic MT evaluation ». *Proceedings of the Tenth Workshop on Statistical Machine Translation*, 392–395. [ACL Anthology](https://aclanthology.org/W15-3049/)
+- Sennrich, Rico, Barry Haddow et Alexandra Birch. 2016. « Neural Machine Translation of Rare Words with Subword Units ». *Proceedings of the 54th Annual Meeting of the ACL*, 1715–1725. [ACL Anthology](https://aclanthology.org/P16-1162/)
+- Unicode Consortium. *Unicode Standard Annex #15 : Unicode Normalization Forms*. [unicode.org/reports/tr15](https://unicode.org/reports/tr15/)
+- Vaswani, Ashish, et coll. 2017. « Attention Is All You Need ». *Advances in Neural Information Processing Systems* 30. [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
+- Yip, Moira. 2002. *Tone*. Cambridge : Cambridge University Press.

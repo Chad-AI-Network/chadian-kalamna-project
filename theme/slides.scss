@@ -1,0 +1,99 @@
+/*-- scss:defaults --*/
+// Déclinaison de l'identité Kalam-na pour les diapositives.
+$body-bg: #f8f8fa;
+$body-color: #211f1e;
+$link-color: #0a7446;
+$selection-bg: #0a7446;
+
+$font-family-sans-serif: "Inter", "Charis SIL", system-ui, sans-serif;
+$presentation-font-size-root: 34px;
+$presentation-heading-font: "Newsreader", "Charis SIL", Georgia, serif;
+$presentation-heading-color: #211f1e;
+$presentation-heading-font-weight: 500;
+$presentation-h1-font-size: 2.3em;
+$presentation-h2-font-size: 1.5em;
+$presentation-h3-font-size: 1.15em;
+$presentation-line-height: 1.45;
+$code-block-font-size: 0.6em;
+
+/*-- scss:rules --*/
+.reveal .slides section {
+  text-align: start;
+}
+.reveal h1, .reveal h2, .reveal h3 {
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+.reveal .subtitle {
+  font-family: "Newsreader", Georgia, serif;
+  font-style: italic;
+  color: #636060;
+}
+.reveal .eyebrow {
+  font-family: "Inter", sans-serif;
+  font-size: 0.42em;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #636060;
+  margin-block-end: 0.6em;
+}
+.reveal .ling {
+  font-family: "Charis SIL", Georgia, serif;
+}
+.reveal .iso {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72em;
+  color: #636060;
+}
+.reveal .big {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 2.6em;
+  line-height: 1;
+  color: #211f1e;
+  font-variant-numeric: tabular-nums;
+}
+.reveal .muted { color: #636060; font-size: 0.72em; line-height: 1.45; }
+.reveal ul { margin-inline-start: 0.6em; }
+.reveal li { margin-block-end: 0.45em; }
+.reveal table { font-size: 0.62em; }
+.reveal table th {
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #636060;
+  border-block-end: 1px solid #e0dbd0;
+}
+.reveal table td { border-block-end: 1px solid #eeeae2; }
+.reveal blockquote {
+  border-inline-start: 2px solid #0a7446;
+  background: transparent;
+  box-shadow: none;
+  font-family: "Newsreader", Georgia, serif;
+  font-style: italic;
+  padding: 0.2em 0 0.2em 0.8em;
+}
+.reveal .slide-background { background: #f8f8fa; }
+.reveal .footer { color: #636060; font-size: 0.5em; }
+
+/* ==========================================================================
+   Mode sombre des diapositives
+   --------------------------------------------------------------------------
+   Reveal.js n'expose pas la bascule de thème de Quarto : les diapositives
+   suivent donc la préférence système, pour que l'ensemble du site — pages et
+   présentation — réponde au mode clair ou sombre.
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+  .reveal .slide-background,
+  .reveal-viewport { background: #0b0e13 !important; }
+  .reveal { color: #bcc3cd; }
+  .reveal h1, .reveal h2, .reveal h3, .reveal .big { color: #edeff3; }
+  .reveal a { color: #5cc3cc; }
+  .reveal .muted, .reveal .subtitle, .reveal .eyebrow { color: #8d96a3; }
+  .reveal table th { color: #8d96a3; border-block-end-color: #242c39; }
+  .reveal table td { border-block-end-color: #1a212c; }
+  .reveal blockquote { border-inline-start-color: #5cc3cc; color: #bcc3cd; }
+  .reveal .footer { color: #8d96a3; }
+  .reveal .progress { color: #5cc3cc; }
+  .reveal .controls { color: #8d96a3; }
+}

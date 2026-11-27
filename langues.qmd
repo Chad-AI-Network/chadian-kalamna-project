@@ -1,0 +1,25 @@
+---
+title: "Les langues du Tchad"
+pagetitle: "Langues du Tchad — catalogue Kalam-na"
+description-meta: >-
+  Catalogue des 127 langues autochtones du Tchad : famille, classification,
+  provinces, locuteurs, vitalité, et les corpus et ressources effectivement
+  constitués par Kalam-na pour chacune.
+page-layout: full
+toc: false
+include-after-body: _includes/footer.html
+---
+
+<!-- ::: {.kn-intro-page}
+Le catalogue suit l'inventaire des **127 langues autochtones** que la fiche pays d'**Ethnologue** recense pour le Tchad. Recherchez une langue par son nom, son code ISO 639-3 ou une autre graphie ; **cliquez sur une ligne** pour ouvrir sa fiche.
+:::
+--->
+
+```{=html}
+<div id="kn-explorateur" class="kn-explorer">
+  <p class="kn-empty">Chargement du catalogue…</p>
+</div>
+<noscript>
+  <p class="kn-note">L'intégralité des données reste consultable dans <a href="data/langues_tchad.csv"><code>data/langues_tchad.csv</code></a>.</p>
+</noscript>
+```

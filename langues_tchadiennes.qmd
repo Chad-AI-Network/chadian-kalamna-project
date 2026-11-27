@@ -1,0 +1,215 @@
+---
+title: "Les langues du Tchad : combien, qui les parle, que deviennent-elles ?"
+author: "Équipe Kalam-na"
+date: "2026-11-26"
+date-modified: "2026-11-26"
+categories: [Langues, Tchad, Sociolinguistique]
+couverture: "assets/img/mosaique/couv-langues-tchad.svg"
+image: "../assets/img/partage/couv-langues-tchad.png"
+description: >-
+  Entre 123 et 131 langues vivantes selon les sources, trois grandes familles,
+  deux langues officielles que presque personne ne parle chez soi et un arabe
+  tchadien qui sert de pont : un état des lieux sourcé des langues du Tchad,
+  de ce que l'on sait, de ce que l'on ignore et de ce qui s'éteint en silence.
+---
+
+::: {.kn-bref}
+En bref
+
+- **Entre 123 et 131 langues vivantes**, selon la source consultée. L'écart vient des critères de comptage, pas d'une erreur d'addition : nous expliquons lesquels.
+- **Trois grandes familles** : afro-asiatique (55 langues), nilo-saharienne (46) et niger-congo (23), plus un isolat (le laal), une langue des signes et une langue non classée (Ethnologue).
+- **Deux langues officielles**, l'arabe et le français. Aucune des deux n'est la langue maternelle des Tchadiens.
+- **Un pont** : l'arabe tchadien, première langue de 1,6 à 2,3 millions de personnes selon les éditions d'Ethnologue et langue seconde de beaucoup d'autres.
+- **Des chiffres anciens ou sans date** : à notre connaissance, il n'existe pas d'enquête linguistique nationale récente. Le laal, un isolat, compte environ 800 locuteurs, dans deux villages.
+- **Un chantier ouvert** : ce que ce paysage change pour un projet de langues et de technologies et tout ce qu'il reste à vérifier.
+:::
+
+## Une matinée au Grand Marché
+
+*Scène illustrative, composée à partir de pratiques que décrivent les sociolinguistes. Elle ne rapporte pas l'observation d'un jour précis.*
+
+Un jeudi matin au Grand Marché de N'Djamena. Une vendeuse de condiments marchande en arabe tchadien avec une cliente ; un mot de ngambay passe quand sa cousine, arrivée du Logone, vient s'asseoir à côté d'elle. Le jeune qui décharge les sacs répond en français au gérant de la boutique voisine, qui lui répond en arabe tchadien. Sur un étal, une radio lit les nouvelles en arabe standard.
+
+Personne, dans cette scène, ne fait d'effort particulier. Pourtant, ces langues n'ont ni le même statut ni la même histoire et celles que l'on n'entend pas ce matin-là sont de loin les plus nombreuses. L'une est enseignée à l'école et inscrite dans la Constitution ; une autre, parlée par des millions de personnes, ne s'écrit presque jamais ; une troisième, le laal, n'est connue que d'environ huit cents personnes dans deux villages des bords du Chari.
+
+De ce fait, trois questions reviennent: Combien de langues compte le Tchad ? Qui parle quoi, et quelle école, quelle radio, quel tribunal chacune peut-elle atteindre ? Que deviennent les plus petites ? Chaque réponse est sourcée. Quand les sources se contredisent, nous explicitons.
+
+## Combien de langues ?
+
+Plus de cent vingt, répondent la plupart des sources. Dès que l'on veut un chiffre précis, elles se séparent (_chacune cite une source différente_).
+
+| Source | Décompte annoncé | Ce que la source compte | Statut du chiffre |
+|:---|:---|:---|:---|
+| Ethnologue | 123 langues autochtones vivantes ; 4 éteintes ; 6 langues non autochtones établies | Population de référence : 16 426 000. Parmi les non autochtones : le français et l'arabe standard | Référence ; page lue par son résumé public |
+| Muturzikin, carte linguistique | 131 langues vivantes ; 2 disparues (horo, muskum) | Inclut le français, l'arabe standard, le sango et la langue des signes tchadienne | Carte non datée dans la page |
+| CIA World Factbook | plus de 120 langues et dialectes | Estimation générale | Estimation |
+| Leclerc, *L'aménagement linguistique dans le monde* (Laval) | plus de 130 ; SIL : environ 120 ; département des sciences du langage de l'université de N'Djamena (UNDJ) : 170 | Compilation de politique linguistique | Contradictoire, de l'aveu de l'auteur |
+| Question écrite à l'Assemblée nationale (France) | environ 140 langues nationales | Non détaillé | Estimation |
+| Entretien avec Nétonon Noël Ndjékéry (Global Voices) | 144 langues locales | Non détaillé | Témoignage |
+| Inventaire de travail de Kalam-na | 127 entrées | Part de la fiche pays d'Ethnologue ; classification Glottolog ; arbitrages code ISO par code ISO | En révision |
+
+: Combien de langues au Tchad ? Sept sources et reconsultées le 05 décembre 2025. {.striped}
+
+Aucune de ces sources n'a forcément tort. Elles ne comptent pas la même chose et elles ne le disent pas toujours.
+
+### Cinq raisons pour lesquelles les chiffres divergent
+
+1. **Où s'arrête une langue ?** Selon Leclerc, la Société internationale de linguistique (SIL), présente au Tchad depuis 1990, avance environ 120 langues, alors que le département des sciences du langage de l'Université de N'Djamena en retient 170 ; la direction ministérielle chargée des langues nationales s'en tient aux chiffres de la SIL. L'écart ne vient pas d'un désaccord sur les faits, mais sur la frontière entre langue et dialecte. Pascal Boyeldieu décrit par exemple les langues sara « centrales » comme un ensemble compact de langues nombreuses et peu différenciées (Boyeldieu 2022) : selon qu'on regroupe ou qu'on sépare, la liste change de plusieurs unités.
+2. **Que met-on dans la liste ?** Ethnologue distingue 123 langues autochtones vivantes, 6 langues non autochtones établies dans le pays (dont le français et l'arabe standard) et 4 langues éteintes. _Muturzikin_ mélange tout cela dans un seul décompte de 131 langues vivantes. Aucun des deux n'a tort ; leurs chiffres ne se comparent pas directement.
+3. **Les noms.** Une même langue circule sous plusieurs noms et un même nom désigne parfois plusieurs langues (voir ci-dessous).
+4. **Les dates.** Les évaluations sur lesquelles tout le monde s'appuie viennent d'enquêtes de terrain étalées sur trente ans, du recensement de 1993 aux estimations les plus récentes d'Ethnologue. Une liste qui additionne des langues décrites en 1995 et en 2020 compte des réalités différentes.
+5. **Nouveau recensement 2026**. Le recensement de 2026, dont les résultats sont attendus pour 2027, devrait permettre de mettre à jour les chiffres de population et de locuteurs. Nous mettrons ici à jour les informations une fois les résultats accessibles.
+6. **Qui est « éteinte » ?** Ethnologue recense quatre langues autochtones éteintes ; Muturzikin en liste deux, le horo et le muskum. Une langue éteinte pour l'un peut n'être que moribonde pour l'autre, et c'est précisément le genre de cas où il faut retourner voir sur le terrain.
+
+### Les noms : un casse-tête et un vrai sujet de recherche
+
+La page de Muturzikin liste, pour chaque langue, ses autres noms connus. Elle illustre bien le problème. En réalité, ce n'est pas un problème entant que tel, mais il s'agit des différentes appellations variant selon les communautés et aussi les linguistes ayant travaillé sur ces langues.
+
+**Une langue, beaucoup de noms.**
+
+- Le **zaghawa** est connu sous quatorze autres noms (beria, beri, kebadi, zagawa, zeghawa…)
+- Le **tedaga**, langue des Toubous, en compte onze (teda, tebu, toubou, tubu…)
+- Le **maba** en compte dix (mabang, wadai, ouaddaï…)
+- L'**arabe tchadien** en compte neuf (shuwa, choa, « l'arabe du Tchad »…)
+- Le **bedjond** en compte sept (bediondo, nangnda, mbay bediondo…)
+
+**Un nom, plusieurs langues.**
+
+- « **Sara** » désigne à la fois un groupe de langues, un groupe de populations et figure comme autre nom du ngambay, du sar (madjingay) et de plusieurs autres entrées. C'est un des mots les plus employés et les moins précis du paysage linguistique tchadien.
+- « **Laka** » est attribué à deux entrées distinctes : le laka (« Kabba Laka », une langue sara) et le karang (« Mbum de l'Est », niger-congo).
+- « **Kaba** » recouvre au moins quatre entrées (kaba, kaba démé, kaba náà, kabalay) et « kaba so » est un autre nom du kulfa.
+- « **Gula** » apparaît dans cinq entrées et « gula guera » est un nom partagé par deux d'entre elles (bon gula et zan gula).
+- « **Mbay** » est un préfixe commun à plusieurs entrées : le mbay lui-même, mais aussi « mbay doba » (le mango) et « mbay bediondo » (le bedjond).
+
+Ces homonymies ont des conséquences pratiques. Quand on enregistre, transcrit ou traduit une langue, il faut savoir exactement de laquelle on parle, sans quoi on mélange des communautés qui se distinguent clairement. C'est aussi la raison pour laquelle nous traitons les noms comme des données à part entière (non comme un petit détail d'étiquetage).
+
+### Notre position
+
+Nous ne tranchons pas la question du nombre. Notre [catalogue](catalogue_127_langues.qmd) part des 127 entrées de la fiche pays d'Ethnologue, rattache chacune à une classification (Glottolog) et conserve, code ISO par code ISO, la décision prise quand les sources divergent. Un nombre unique serait plus simple à citer ; une liste où l'on peut suivre chaque arbitrage est plus honnête.
+
+## Trois familles, une diversité
+
+Les langues autochtones du Tchad se répartissent entre trois grandes familles, auxquelles s'ajoutent trois cas à part.
+
+| Famille | Langues | Ce que l'on y trouve |
+|:---|---:|:---|
+| Afro-asiatique | 55 | 54 langues tchadiques (décompte relayé par Wikipédia) et l'arabe tchadien : kera, masa, musey, groupe kotoko, langues du Guéra comme le mubi, le dangaléat ou le migaama |
+| Nilo-saharienne | 46 | Langues sara et bagirmi ; langues sahariennes (kanuri, kanembu, tedaga, dazaga, zaghawa) ; langues maba (maba, masalit) ; fur |
+| Niger-congo | 23 | Groupe bua (dix langues vivantes), mundang, tupuri, fulfulde (peul) |
+| Isolat | 1 | Laal |
+| Langue des signes | 1 | La langue des signes tchadienne |
+| Non classée | 1 | |
+| **Total** | **127** | |
+
+: Les familles de langues du Tchad selon Ethnologue (fiche pays). {.striped}
+
+Deux remarques d'arithmétique, qui sont des inférences de notre part et non des affirmations de la source. D'abord, `55 + 46 + 23 + 1 + 1 + 1 = 127`, soit exactement 123 langues vivantes autochtones plus 4 éteintes. Ensuite, 54 langues tchadiques plus l'arabe tchadien font 55 : hors arabe, toutes les langues afro-asiatiques autochtones du pays seraient tchadiques.
+
+### Ce que ces familles veulent dire concrètement
+
+**L'afro-asiatique** est surtout tchadique. Les langues tchadiques se parlent autour du lac Tchad, dans le Mayo-Kebbi et dans le massif du Guéra, où vivent les Hadjaraï (Leclerc). Elles sont souvent petites : Wikipédia relève qu'Ethnologue en liste 54 au Tchad, pour beaucoup très petites. L'arabe tchadien appartient à la branche sémitique de la même famille, ce qui en fait un cousin très lointain de ces langues.
+
+**La nilo-saharienne** est la famille des langues sara. Le groupe sara-bongo-baguirmien compte une quarantaine de langues réparties entre le Soudan du Sud, le Soudan, le Tchad, la République centrafricaine et la République démocratique du Congo (_Boyeldieu 2016_). Les langues sara « centrales », celles du sud du Tchad et du nord de la Centrafrique, sont les seules de leur groupe à posséder des voyelles nasales (_Boyeldieu 2022_). Cette famille englobe aussi les langues sahariennes du nord et de l'ouest, des Toubous (teda et daza) aux Kanembu, ainsi que le maba et le masalit à l'est.
+
+**Le niger-congo** est, au Tchad, la famille la plus discrète par le nombre de locuteurs, mais l'une des plus intéressantes à décrire. Le groupe bua réunit dix langues vivantes, parlées par de très petites communautés entre le Chari, le Salamat et le Guéra ; _Florian Lionnet_ note qu'il est d'ordinaire rangé sous une étiquette « adamawa » dont l'unité n'est pas démontrée (Lionnet, résumé de communication ; Boyeldieu et al. 2018). Autrement dit, la classification elle-même reste un chantier.
+
+**Les trois cas à part** : Le laal est un possible isolat, sans parenté établie avec une autre langue. La langue des signes tchadienne est mal étudiée et considérée comme une variante de la langue des signes nigériane (Wikipédia) et sur laquelle nous portons notre attention. Quant à la langue non classée, il s'agit de kujarge.
+
+### Pourquoi le sud compte tant de monde
+
+La répartition des familles suit celle de la population. Leclerc rapporte que la zone saharienne, qui représente environ 47 % du territoire, n'abrite que 2 % de la population ; la zone sahélienne, 43 % du territoire, en concentre 48 % ; la zone soudanienne, environ 10 % des terres, accueille la moitié des habitants. Les densités vont de 0,2 habitant au kilomètre carré dans le nord à 52 dans le Logone occidental. Ces proportions viennent d'une compilation dont les données ne sont pas toutes récentes ; elles donnent un ordre de grandeur.
+
+Une conséquence directe : les langues du sud, nombreuses et très proches pour beaucoup d'entre elles, pèsent lourd en nombre de locuteurs. Celles du nord sont moins nombreuses mais couvrent des territoires immenses. Et les contacts entre familles sont anciens : dès 1978, Jean-Pierre Caprile relevait des « mots voyageurs » entre le barma (bagirmi), langue sara de l'ancien royaume du Baguirmi (reellement, lisez l'histoire de ce royaume), et le tumak, langue tchadique, dans l'espace compris entre le Bahr Erguig, le Chari et le Logone.
+
+## Qui parle quoi ?
+
+Les chiffres les plus souvent repris sur les langues les plus parlées viennent d'une synthèse de Leclerc (*L'aménagement linguistique dans le monde*, Université Laval). Ils sont utiles, mais il faut les lire avec leurs limites : la page ne précise ni la source ni l'année de ces pourcentages.
+
+| Rang | Langue | Part des locuteurs | Famille |
+|---:|:---|---:|:---|
+| 1 | Arabe tchadien | 10,3 % | Afro-asiatique |
+| 2 | Sara | 10,3 % | Nilo-saharienne |
+| 3 | Kanembu | 5,3 % | Nilo-saharienne |
+| 4 | Daza | 3,8 % | Nilo-saharienne |
+| 5 | Maba | 3,4 % | Nilo-saharienne |
+| 6 | Naba | 3,2 % | Nilo-saharienne |
+| 7 | Musey | 2,4 % | Afro-asiatique |
+| 8 | Mundang | 2,2 % | Niger-congo |
+| 9 | Peul | 1,7 % | Niger-congo |
+| 10 | Marba | 1,7 % | Afro-asiatique |
+| 11 | Masana | 1,5 % | Afro-asiatique |
+| 12 | Kanuri | 1,2 % | Nilo-saharienne |
+| 13 | Tupuri | 1,2 % | Niger-congo |
+| 14 | Zaghawa | 1,0 % | Nilo-saharienne |
+| 15 | Gor (bodo) | 1,0 % | Nilo-saharienne |
+| 16 | Nancere | 0,9 % | Afro-asiatique |
+| 17 | Masalit | 0,7 % | Nilo-saharienne |
+| 18 | Mango | 0,6 % | Nilo-saharienne |
+
+: Les dix-huit langues les plus parlées selon Leclerc (CEFAN). Source et année des pourcentages non précisées ; données à considérer comme anciennes (très). {.striped}
+
+Trois lectures s'imposent.
+
+**Aucune langue ne domine.** Les deux premières, l'arabe tchadien et le sara, ne dépassent pas 10,3 % chacune. Les dix-huit langues du tableau représentent ensemble 52,4 % des locuteurs (somme de nos calculs). Le reste de la population, soit 47,6 %, parle d'autres langues ou n'est pas ventilé dans ce tableau. Leclerc résume la situation d'une phrase : seules 18 langues sur environ 130 sont parlées par 50 000 personnes ou plus.
+
+**« Sara » n'est pas une langue.** La ligne « sara » du tableau agrège plusieurs langues, comme le ngambay, le mbay ou le sar. D'autres mesures montrent le même flou : les « Sara » comptent pour 27,7 % de la population au recensement de 1993 (Leclerc) et pour 30,5 % dans l'estimation de 2014-2015 du World Factbook, sous l'intitulé « Sara (Ngambaye/Sara/Madjingaye/Mbaye) ». Ces deux derniers chiffres mesurent l'appartenance déclarée à un groupe, non la langue parlée, et leurs dates et leurs méthodes diffèrent : on ne peut pas les superposer à la ligne du tableau. La langue la plus parlée comme langue maternelle est probablement le ngambay, avec environ plus de deux millions de locuteurs d'après _Wikipédia_.
+
+**Entre la plus grande et la plus petite, l'écart est colossal.** Quelques chiffres épars, tous anciens ou approximatifs, donnent la mesure.
+
+| Langue | Locuteurs | Source et année | Statut |
+|:---|---:|:---|:---|
+| Sara madjingay | 183 471 | Recensement de 1993 (via Wikipédia) | Ancien |
+| Bagirmi | 44 761 | Recensement de 1993 (via Wikipédia) | Ancien |
+| Kenga | environ 30 000 | SIL, 1993 (via Wikipédia) | Ancien |
+| Ba (bua) | 7 710 | Recensement de 1993 (Lionnet) | Ancien |
+| Kulaale (fania) | environ 1 100 | SIL, 1997 (Lionnet) | Ancien |
+| Laal | environ 750 à 800 | SIL, 2000 (Wikipédia) ; Lionnet ; DOBES | Estimation |
+| Korom | environ 300 (point d'interrogation dans la source) | Lionnet | Estimation |
+| Boor | environ 100 | Lionnet | Estimation |
+
+: Quelques ordres de grandeur. Du sara madjingay au boor, le rapport est de l'ordre de 1 800 contre 1. {.striped}
+
+### Une règle de lecture
+
+Les populations de référence ne sont pas non plus les mêmes : 11,1 millions d'habitants (estimation de 2009 citée par Leclerc), 16 426 000 pour Ethnologue. plus de 20 millions pour INSEED. Il serait donc faux de multiplier un pourcentage ancien par une population récente pour annoncer « tant de millions de locuteurs ». C'est pourtant ce que font beaucoup de pages en ligne. Nous ne le faisons pas : sans enquête linguistique récente, un chiffre de locuteurs reste un ordre de grandeur et nous contentons de l'écrire comme tel.
+
+Ce que nous recommandons, c'est d'attendre les resultats du dernier recensement 2026 mené par l'INSEED pour acceder à ces statistiques. Peut être aussi de conduire une enquête linguistique par ce même institut et mettre à la disposition les résultats des chercheurs tchadiens ou simplement ceux qui travaillent sur ces langues.
+
+## Les langues de l'État, de l'école et des ondes
+
+### Deux langues officielles
+
+L'article 9 de la Constitution du 31 mars 1996 (version révisée) et de celle du 4 mai 2018 dit la même chose : les langues officielles sont le français et l'arabe, et la loi fixe les conditions de promotion et de développement des langues nationales. Ce second alinéa est la seule mention des langues du pays dans le texte. À l'Université de N'Djamena, les panneaux sont rédigés en français et en arabe.
+
+## References
+- Alio, Khalil. 2008. « Conflict, mobility and language: the case of migrant Hadjaraye of Guéra to neighboring regions of Chari-Baguirmi and Salamat (Chad) ». *ASC Working Paper* 82. Leiden : African Studies Centre. [hdl.handle.net/1887/13268](https://hdl.handle.net/1887/13268)
+- Aziber, Aziber Adoum. 2024. « Communautarisme et altérité linguistique au Tchad ». *Akofena* 5 (14). [doi:10.48734/akofena.n014.vol.5.28.2024](https://doi.org/10.48734/akofena.n014.vol.5.28.2024)
+- Boyeldieu, Pascal. 2000. *Identité tonale et filiation des langues sara-bongo-baguirmiennes (Afrique centrale)*. Cologne : Rüdiger Köppe (SUGIA, Beiheft 10).
+- Boyeldieu, Pascal. 2016. « Stratigraphie lexicale et renouvellement du vocabulaire dans les langues SBB "occidentales" (Afrique centrale) ». *Faits de Langues* 47. [HAL](https://halshs.archives-ouvertes.fr/halshs-01487214)
+- Boyeldieu, Pascal. 2022. « De l'origine des voyelles nasales dans les langues sara "centrales" ». *Language in Africa* 3 (2) : 289–325. [HAL](https://shs.hal.science/halshs-03930452)
+- Boyeldieu, Pascal, Raimund Kastenholz, Ulrich Kleinewillinghöfer et Florian Lionnet. 2018. « The Bua Group languages (Chad, Adamawa 13): A comparative perspective ». Dans Raija Kramer et Roland Kießling (dir.), *Current Approaches to Adamawa and Gur Languages*, Afrika und Übersee Supplements 34. Cologne : Köppe, p. 53–126.
+- Boyeldieu, Pascal, Pierre Nougayrol et Pierre Palayer. 2006. *Lexique comparatif historique des langues sara-bongo-baguirmiennes*. Paris : CNRS-LLACAN. [llacan.cnrs.fr/SBB](https://llacan.cnrs.fr/SBB/)
+- Brenzinger, Matthias, et coll. (UNESCO Ad Hoc Expert Group on Endangered Languages). 2003. « Language Vitality and Endangerment ». Document CLT/CEI/DCE/ELP/PI/2003/1, Paris, 10–12 mars 2003. [ich.unesco.org](https://ich.unesco.org/doc/src/00120-EN.pdf)
+- Caïtucoli, Claude. 1983. *Lexique masa*. Paris : Agence de coopération culturelle et technique.
+- Caprile, Jean-Pierre. 1972. *Études et documents sara-bongo-baguirmiens*. Paris : Université René Descartes (Paris V), 2 vol.
+- Caprile, Jean-Pierre. 1975. *Lexique tumak-français (Tchad)*. Berlin : Dietrich Reimer.
+- Caprile, Jean-Pierre. 1978. « Les mots voyageurs dans l'interfluve Bahr-Erguig/Chari/Logone : comparaison lexicale entre le barma, langue sara de l'ancien royaume baguirmien, et le tumak, langue tchadique ». Dans Caprile et Jungraithmayr (dir.), 1978, p. 145–156.
+- CIA. *The World Factbook : Chad* (estimations 2014-2015 pour les groupes ethniques). [cia.gov](https://www.cia.gov/the-world-factbook/static/c4f33ab4b6fccc4bcfff1e71abf311cf/CD-Chad-atlas.pdf)
+- *Constitution de la République du Tchad du 31 mars 1996 révisée*, art. 9. [faolex.fao.org](https://faolex.fao.org/docs/pdf/cha117286.pdf)
+- *Constitution de la République du Tchad promulguée le 4 mai 2018*, art. 9. [extranet.who.int](https://extranet.who.int/cpcd/sites/default/files/public_file_repository/TCD_Chad_Constitution_2018.pdf)
+- Dariustone, Blaise. 2026. « Au Tchad, l'enseignement de l'arabe devient obligatoire ». *Deutsche Welle*, 23 avril 2026 (reprise par AllAfrica). [fr.allafrica.com](https://fr.allafrica.com/stories/202604240081.html)
+- Dickow, Helga. 2026. « Le Tchad met l'arabe sur un pied d'égalité avec le français dans les écoles : les enjeux politiques de cette décision ». *The Conversation Africa*, 15 juin 2026 (reprise par AllAfrica). [fr.allafrica.com](https://fr.allafrica.com/stories/202606160084.html)
+- DOBES. « Laal ». [dobes.mpi.nl](https://dobes.mpi.nl/projects/laal/language/)
+- Eberhard, David M., Gary F. Simons et Alison J. Robinson (dir.). 2026. *Ethnologue: Languages of the World*. SIL International.
+- Glottolog. « Chadian Arabic (chad1249) ». [glottolog.org](https://glottolog.org/resource/languoid/id/chad1249)
+- Journal du Cameroun. 2023. « Tchad : promulgation de la nouvelle Constitution, démission du gouvernement » (29 décembre 2023). [journalducameroun.com](https://fr.journalducameroun.com/tchad-promulgation-de-la-nouvelle-constitution-demission-du-gouvernement/)
+- Leclerc, Jacques. « Tchad ». *L'aménagement linguistique dans le monde*, Université Laval (CEFAN), mise à jour du 19 décembre 2023. [axl.cefan.ulaval.ca](https://axl.cefan.ulaval.ca/afrique/tchad.htm)
+- Lionnet, Florian. « Languages and cultures of southern Chad ». Page de présentation, Princeton. [princeton.edu](https://www.princeton.edu/~flionnet/chad.html)
+- Lionnet, Florian. « Areal alignment and the diversification of Bua languages (Chad) ». Résumé de communication, Diedrich Westermann Workshop, Berlin. [iaaw.hu-berlin.de](https://www.iaaw.hu-berlin.de/de/region/afrika/aktuell/archiv/4-6-11-diedrich-westermann-workshop/4-6-11-diedrich-westermann-workshop-abstracts/florian-lionnet-princeton-university.pdf)
+- Lüpke, Friederike. 2016. « Uncovering small-scale multilingualism ». *Critical Multilingualism Studies*.
+- Muturzikin. « Tchad – Carte linguistique ». [muturzikin.com](https://www.muturzikin.com/cartesafrique/27.htm)
+- Ndjékéry, Nétonon Noël. Entretien, *Global Voices* (édition française). [globalvoices.org](https://globalvoices.org/?p=808973)
+- Neukom, Lukas. 2010. *Description grammaticale du kenga (langue nilo-saharienne du Tchad)*. Cologne : Köppe (Nilo-Saharan 25).
+- Nougayrol, Pierre. 1999. *Les parlers gula (Centrafrique, Soudan, Tchad) : grammaire et lexique*. Paris : CNRS Éditions.
+- Question écrite n° 24921, 14ᵉ législature, Assemblée nationale (France). [questions.assemblee-nationale.fr](https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE24921.pdf)
+- Wikipédia. « Languages of Chad » [en.wikipedia.org](https://en.wikipedia.org/wiki/Languages_of_Chad) ; « Chadian Arabic » [en.wikipedia.org](https://en.wikipedia.org/wiki/Chadian_Arabic).

@@ -1,0 +1,99 @@
+/*-- scss:defaults --*/
+// ===========================================================================
+// sombre theme (« Encre »)
+// same jetons, valeurs inversees : nuit bleutee, indigo eclairci, or.
+// ===========================================================================
+
+$kn-paper:        #171514;
+$kn-paper-2:      #211f1e;
+$kn-surface:      #1c1a19;
+$kn-ink:          #f1f1f4;
+$kn-ink-2:        #c9cad3;
+$kn-ink-3:        #9c9da8;
+$kn-rule:         #383433;
+$kn-rule-2:       #2b2827;
+$kn-accent:       #25c781;
+$kn-accent-hover: #6fe3b1;
+$kn-accent-soft:  #12382a;
+$kn-signal:       #f8a959;
+$kn-signal-soft:  #3a2a17;
+
+$body-bg:           $kn-paper;
+$body-color:        $kn-ink-2;
+$primary:           $kn-accent;
+$secondary:         $kn-ink-3;
+$link-color:        $kn-accent;
+$link-hover-color:  $kn-accent-hover;
+$border-color:      $kn-rule;
+
+$font-family-sans-serif: "Inter", "Charis SIL", -apple-system, BlinkMacSystemFont,
+  "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace: "JetBrains Mono", "Charis SIL", ui-monospace, SFMono-Regular,
+  Menlo, Consolas, monospace;
+$headings-font-family: "Newsreader", "Charis SIL", Georgia, "Times New Roman", serif;
+$font-size-root: 16px;
+$font-size-base: 1.0625rem;
+$headings-font-weight: 500;
+$headings-color: $kn-ink;
+$line-height-base: 1.6;
+
+$border-radius:    2px;
+$border-radius-sm: 2px;
+$border-radius-lg: 3px;
+
+$navbar-padding-y: 0;
+$navbar-dark-color:        $kn-ink-2;
+$navbar-dark-hover-color:  $kn-ink;
+$navbar-dark-active-color: $kn-ink;
+
+$code-color: $kn-signal;
+$code-bg: $kn-signal-soft;
+
+$table-border-color: $kn-rule;
+$table-striped-bg:   rgba(241, 241, 244, 0.04);
+$table-hover-bg:     rgba(241, 241, 244, 0.07);
+
+$toc-color: $kn-ink-3;
+$toc-active-border: $kn-accent;
+
+/*-- scss:rules --*/
+:root {
+  --kn-paper: #{$kn-paper};
+  --kn-paper-2: #{$kn-paper-2};
+  --kn-surface: #{$kn-surface};
+  --kn-ink: #{$kn-ink};
+  --kn-ink-2: #{$kn-ink-2};
+  --kn-ink-3: #{$kn-ink-3};
+  --kn-rule: #{$kn-rule};
+  --kn-rule-2: #{$kn-rule-2};
+  --kn-accent: #{$kn-accent};
+  --kn-accent-hover: #{$kn-accent-hover};
+  --kn-accent-soft: #{$kn-accent-soft};
+  --kn-signal: #{$kn-signal};
+  --kn-signal-soft: #{$kn-signal-soft};
+
+  --kn-wave: #{$kn-accent};
+  --kn-hero-bg: #{$kn-paper};
+  --kn-accent-on-ink: #0a7446;
+  --kn-hover: rgba(236, 238, 243, 0.06);
+  --kn-nav-bg: rgba(23, 21, 20, 0.86);
+  --kn-nav-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --kn-nav-shadow-scrolled: 0 2px 6px rgba(0, 0, 0, 0.45), 0 14px 36px rgba(0, 0, 0, 0.4);
+  --kn-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 30px rgba(0, 0, 0, 0.35);
+  --kn-shadow-modale: 0 24px 80px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
+
+  /* Couleurs du drapeau, éclaircies : le bleu d'origine disparaît sur fond nuit. */
+  --kn-drapeau-bleu: #4a6fe0;
+  --kn-drapeau-or: #fecb00;
+  --kn-drapeau-rouge: #e0344f;
+  --kn-rouge: #ff6b7f;
+  --kn-or: #f8a959;
+  --kn-marine: #2a2726;
+  --kn-sur-marine: #ffffff;
+  --kn-sur-marine-2: #d5d6df;
+  --kn-vert: #0fb96f;
+  --kn-vert-survol: #25c781;
+  --kn-orange: #f8a959;
+  --kn-filet-marine: rgba(255, 255, 255, 0.16);
+  --kn-scheme: dark;
+}

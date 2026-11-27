@@ -1,0 +1,54 @@
+```{=html}
+<%
+/* Liste des articles de la page Blog.
+   Un fichier dans posts/ = une carte. Tout est écrit dans la page ; c'est
+   assets/js/sections.js qui ajoute la recherche, le filtre par catégorie et
+   la pagination (PAR_PAGE cartes par page, plus l'article mis en avant sur
+   la première). Sans JavaScript, toutes les cartes sont affichées.
+   Champs lus dans l'en-tête de chaque article : title, date, author,
+   description, categories, couverture (facultatif), reading-time. */
+const PAR_PAGE = 4;
+const DEFAUT = "assets/img/mosaique/couv-collecte.svg";
+const liste = items.filter(i => i.title);
+const cats = [];
+liste.forEach(i => (i.categories || []).forEach(c => { if (cats.indexOf(c) < 0) cats.push(c); }));
+cats.sort((a, b) => a.localeCompare(b, "fr"));
+const duree = i => (i["reading-time"] || "").toString().replace(/min.*/, "min");
+const auteurs = i => Array.isArray(i.author) ? i.author.join(", ") : (i.author || "");
+%>
+<div class="kn-boutils">
+  <form class="kn-brecherche" role="search" action="#" onsubmit="return false">
+    <label class="visually-hidden" for="kn-brecherche">Rechercher dans les articles</label>
+    <i class="bi bi-search" aria-hidden="true"></i>
+    <input type="search" id="kn-brecherche" data-brecherche placeholder="Rechercher un article, un mot, une langue…" autocomplete="off" spellcheck="false">
+  </form>
+  <a class="kn-bfiltres__rss" href="blog.xml"><i class="bi bi-rss" aria-hidden="true"></i> RSS</a>
+</div>
+<div class="kn-bfiltres" data-bfiltres role="group" aria-label="Filtrer les articles par catégorie">
+  <button type="button" class="kn-rpuce est-actif" data-cat="" aria-pressed="true">Tous <span><%= liste.length %></span></button>
+<% cats.forEach(c => { %>
+  <button type="button" class="kn-rpuce" data-cat="<%- c %>" aria-pressed="false"><%- c %></button>
+<% }) %>
+</div>
+<p class="kn-bcompte" data-bcompte aria-live="polite"></p>
+<ol class="kn-bcartes" data-bcartes data-par-page="<%= PAR_PAGE %>" data-cascade>
+<% liste.forEach((item, rang) => { %>
+  <li class="kn-bcarte kn-rev<%= rang === 0 ? ' kn-bcarte--une' : '' %>" data-cats="<%- (item.categories || []).join('|') %>">
+    <a class="kn-bcarte__lien" href="<%- item.path %>">
+      <span class="kn-bcarte__couv"><img src="<%- item.couverture || DEFAUT %>" alt="" width="640" height="360"<%= rang === 0 ? '' : ' loading="lazy"' %>></span>
+      <span class="kn-bcarte__corps">
+        <span class="kn-bcarte__meta"><b>Dernier article</b><time><%- item.date %></time><% if (duree(item)) { %><span><%- duree(item) %> de lecture</span><% } %></span>
+        <span class="kn-bcarte__titre" role="heading" aria-level="3"><%- item.title %></span>
+        <span class="kn-bcarte__resume"><%- item.description %></span>
+        <span class="kn-bcarte__pied">
+          <span class="kn-bcarte__cats"><% (item.categories || []).forEach(c => { %><span><%- c %></span><% }) %></span>
+          <span class="kn-bcarte__auteur" translate="no"><%- auteurs(item) %></span>
+        </span>
+      </span>
+    </a>
+  </li>
+<% }) %>
+</ol>
+<p class="kn-bvide" data-bvide hidden>Aucun article ne correspond. Essayez un autre mot, ou revenez à «&nbsp;Tous&nbsp;».</p>
+<nav class="kn-bpages" data-bpages aria-label="Pages des articles" hidden></nav>
+```

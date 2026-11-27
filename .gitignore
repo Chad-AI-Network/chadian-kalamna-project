@@ -1,0 +1,25 @@
+# website rendering 
+/docs/
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+/_freeze/
+
+# R / RStudio : website doesnt execute R code
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+/renv/
+renv.lock
+.Rprofile
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+
+# systems
+.DS_Store
+Thumbs.db
+desktop.ini

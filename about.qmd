@@ -1,0 +1,355 @@
+---
+pagetitle: "Le projet — Kalam-na"
+description-meta: >-
+  Contexte, justification, objectifs, méthodologie et valeurs du
+  projet Kalam-na, programme de documentation et de développement de
+  technologies du langage pour les langues du Tchad.
+page-layout: custom
+toc: false
+anchor-sections: false
+include-after-body: _includes/footer.html
+---
+
+```{=html}
+<!-- ======================================================================
+     1. OUVERTURE
+     ====================================================================== -->
+<section class="kn-phero" aria-labelledby="projet-titre">
+  <canvas class="kn-phero__trame" aria-hidden="true" data-trame></canvas>
+  <div class="kn-wrap kn-phero__inner">
+    <div class="kn-phero__texte">
+      <p class="kn-phero__sur">Project</p>
+      <h1 class="kn-phero__titre" id="projet-titre">Donner une voix numérique aux langues du&nbsp;Tchad</h1>
+      <p class="kn-phero__lede"><strong translate="no">Kalam-na</strong> vise à revitaliser, documenter et intégrer toutes les langues locales dans l'écosystème des technologies du langage et de l'intelligence artificielle.</p>
+      <div class="kn-actions">
+        <a class="kn-btn kn-btn--clair" href="#les-objectifs-du-projet">Les neuf objectifs</a>
+        <a class="kn-btn kn-btn--contour" href="equipe.html">L'équipe</a>
+      </div>
+    </div>
+    <div class="kn-phero__visuel">
+      <img src="assets/img/mosaique/drapeau.svg" alt="" width="428" height="232">
+    </div>
+  </div>
+  <div class="kn-rscience__fondu" aria-hidden="true"></div>
+</section>
+
+<!-- ======================================================================
+     2. LE CONSTAT ... et l'approche
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-pconstat" id="constat" aria-labelledby="constat-titre">
+  <div class="kn-wrap">
+    <h2 class="visually-hidden" id="constat-titre">Le constat</h2>
+    <div class="kn-pconstat__grille">
+      <div class="kn-pconstat__texte kn-rev">
+        <p class="kn-pconstat__grand">Le Tchad est un pays de richesse linguistique, avec 123 langues<sup><a href="#note-ethnologue" id="appel-ethnologue" aria-label="Note 1 : source du décompte">1</a></sup> parlées localement — dont <strong>31 en voie de disparition</strong> et <strong>4 déjà disparues</strong> — appartenant à trois grandes familles&nbsp;: <em>nilo-saharienne</em>, <em>afro-asiatique</em> et <em>niger-congo</em>.</p>
+        <p>Malgré cette diversité remarquable, la plupart de ces langues restent absentes des technologies numériques et risquent de disparaître face à la mondialisation.</p>
+      </div>
+      <ul class="kn-pconstat__chiffres" data-cascade>
+        <li class="kn-rev"><b data-compte="123" translate="no">123</b><span>langues parlées localement</span></li>
+        <li class="kn-rev"><b data-compte="31" translate="no">31</b><span>en voie de disparition</span></li>
+        <li class="kn-rev"><b data-compte="4" translate="no">4</b><span>déjà disparues</span></li>
+      </ul>
+    </div>
+    <p class="kn-pnote" id="note-ethnologue"><sup>1</sup> <a href="https://www.ethnologue.com/country/TD/" rel="noopener">Ethnologue de SIL</a>. La fiche pays d'Ethnologue, relevée pour ce site, en énumère 127&nbsp;: c'est l'inventaire que suit le <a href="langues.html">catalogue des langues</a>. <a href="#appel-ethnologue" aria-label="Retour au texte">&#8617;</a></p>
+
+    <div class="kn-papproche">
+      <p class="kn-papproche__texte kn-rev">Face à la menace de disparition qui pèse sur de nombreuses langues locales et à leur sous-représentation dans l'espace numérique, le projet propose une approche multidisciplinaire alliant <strong>linguistique computationnelle</strong>, <strong>développement informatique</strong> et <strong>participation communautaire</strong>.</p>
+      <div class="kn-papproche__schema kn-rev" aria-hidden="true">
+        <p class="kn-papproche__racine"><img class="kn-logo-clair" src="assets/img/logo-kalam-na-encre.svg" alt="" width="104" height="18"><img class="kn-logo-sombre" src="assets/img/logo-kalam-na-clair.svg" alt="" width="104" height="18"><span class="visually-hidden" translate="no">Kalam-na</span></p>
+        <ul>
+          <li><span class="kn-pix"><img src="assets/img/mosaique/picto-livre.svg" alt="" width="24" height="24"></span>Linguistique computationnelle</li>
+          <li><span class="kn-pix"><img src="assets/img/mosaique/picto-code.svg" alt="" width="24" height="24"></span>Développement informatique</li>
+          <li><span class="kn-pix"><img src="assets/img/mosaique/picto-personnes.svg" alt="" width="24" height="24"></span>Participation communautaire</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     3. CONTEXTE ET JUSTIFICATION — quatre défis
+     Sur grand écran, la case survolée (ou atteinte au clavier) révèle son
+     texte ; ailleurs, les quatre textes sont affichés.
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="contexte-et-justification" aria-labelledby="contexte-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="contexte-titre">Contexte et justification</h2>
+      </div>
+      <p class="kn-chapo">Les langues tchadiennes sont confrontées à plusieurs défis majeurs et restent pourtant mal protégées et très peu valorisées.</p>
+    </div>
+    <ul class="kn-pcases" data-cascade>
+      <li class="kn-pcase kn-rev" tabindex="0">
+        <p class="kn-pcase__tag">défi 01</p>
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-nuage.svg" alt="" width="36" height="36"></span>
+        <h3>Sous-représentation numérique</h3>
+        <p class="kn-pcase__texte">Absence quasi totale dans les technologies de l'information et les applications d'intelligence artificielle.</p>
+      </li>
+      <li class="kn-pcase kn-rev" tabindex="0">
+        <p class="kn-pcase__tag">défi 02</p>
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-boite.svg" alt="" width="36" height="36"></span>
+        <h3>Manque de ressources structurées</h3>
+        <p class="kn-pcase__texte">Peu de corpus numériques, de dictionnaires électroniques ou d'outils d'analyse.</p>
+      </li>
+      <li class="kn-pcase kn-rev" tabindex="0">
+        <p class="kn-pcase__tag">défi 03</p>
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-sablier.svg" alt="" width="36" height="36"></span>
+        <h3>Risque d'extinction</h3>
+        <p class="kn-pcase__texte">Diminution du nombre de locuteurs natifs et absence de transmission intergénérationnelle.</p>
+      </li>
+      <li class="kn-pcase kn-rev" tabindex="0">
+        <p class="kn-pcase__tag">défi 04</p>
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-ecran.svg" alt="" width="36" height="36"></span>
+        <h3>Exclusion technologique</h3>
+        <p class="kn-pcase__texte">Les populations monolingues dans ces langues sont exclues des avancées technologiques et des débats locaux&nbsp;; tout simplement, d'une contribution active au développement du Tchad.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     4. LES OBJECTIFS ... neuf cartes
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-pquadrille" id="les-objectifs-du-projet" aria-labelledby="objectifs-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="objectifs-titre">Les objectifs du projet</h2>
+      </div>
+      <p class="kn-chapo">Huit objectifs, du terrain jusqu'à la modelisation.</p>
+    </div>
+    <ol class="kn-pobjectifs" data-cascade>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-collection" aria-hidden="true"></i>Objectif 01</p>
+        <h3>Création et élargissement du corpus linguistique</h3>
+        <p>Développer une méthodologie d'acquisition de données comprenant une liste thématique de vocabulaire essentiel ( <strong>au moins 1&#8239;000 termes par langue</strong> ) notamment à travers la mise en place de «&nbsp;<em>marathons linguistiques</em>&nbsp;» dans les différentes régions du Tchad, où les locuteurs natifs contribuent directement à l'enrichissement des bases de données.</p>
+        <p>Recueillir pour chaque entrée lexicale un minimum de <strong>deux phrases contextuelles</strong> illustrant l'usage authentique. Documenter les variations dialectales et régionales au sein de chaque langue, tout en formant des «&nbsp;<em>ambassadeurs linguistiques</em>&nbsp;» dans chaque communauté, responsables de la qualité des données recueillies.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-archive" aria-hidden="true"></i>Objectif 02</p>
+        <h3>Consolidation des ressources linguistiques</h3>
+        <p>Centraliser l'ensemble des ressources linguistiques disponibles et collectées (dictionnaires, grammaires, vocabulaires, articles scientifiques, corpus de textes) dans une base de données unifiée et structurée.</p>
+        <p>Indexer ensuite les sources existantes selon des critères linguistiques (phonologie, morphologie, syntaxe) pour faciliter les recherches ultérieures.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-mic" aria-hidden="true"></i>Objectif 03</p>
+        <h3>Documentation sonore</h3>
+        <p>Constituer une base de données audio de haute qualité d'<strong>au moins 10 heures par langue</strong> avec des locuteurs natifs, hommes et femmes.</p>
+        <p>Enregistrer systématiquement le lexique, les phrases types et des échantillons de discours naturel (récits, conversations), à travers un protocole d'enregistrement normalisé (format WAV, absence de bruit de fond et avec bruit de fond) garantissant la qualité et la cohérence des données.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-globe" aria-hidden="true"></i>Objectif 04</p>
+        <h3>Accessibilité numérique</h3>
+        <p>Créer une plateforme en ligne permettant la consultation de ressources lexicographiques interactives, à partir des collectes de données antérieures.</p>
+        <p>Produire et publier des dictionnaires électroniques et visuels aux formats PDF et HTML, et développer une API permettant l'interrogation programmatique des ressources linguistiques.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-cpu" aria-hidden="true"></i>Objectif 05</p>
+        <h3>Développement d'outils NLP et de grands modèles de langue</h3>
+        <p>Créer des modèles de tokenisation adaptés aux particularités morphologiques de ces langues.</p>
+        <p>Développer des modèles de traitement automatique du langage naturel (<em>ASR, TTT, TTS…</em>) et des modèles de reconnaissance vocale pour <strong>au moins cinq langues tchadiennes majeures</strong>, ainsi que des systèmes de traduction automatique entre ces langues et les langues étrangères — anglais, français et arabe.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-map" aria-hidden="true"></i>Objectif 06</p>
+        <h3>Cartographie linguistique numérique du Tchad</h3>
+        <p>Établir une carte interactive des langues tchadiennes identifiant les zones géographiques, le nombre approximatif de locuteurs et leur statut de vitalité.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-mortarboard" aria-hidden="true"></i>Objectif 07</p>
+        <h3>Formation des linguistes et étudiants tchadiens</h3>
+        <p>Établir un programme de formation de jeunes informaticiens tchadiens aux techniques du NLP et organiser des ateliers pratiques sur le développement d'applications linguistiques.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>Objectif 08</p>
+        <h3>Mise en place d'un modèle économique pérenne</h3>
+        <p>Assurer la continuité du projet au-delà du financement initial.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================================================================
+     5. MÉTHODOLOGIE ... quatre étapes
+     ====================================================================== -->
+<section class="kn-bande kn-pmethode" id="méthodologie" aria-labelledby="methode-titre">
+  <div class="kn-wrap">
+    <div class="kn-bande__tete">
+      <h2 class="kn-bande__titre kn-bande__titre--grand" id="methode-titre">Méthodologie</h2>
+      <p class="kn-pmethode__chapo">Quatre étapes, de la collecte au déploiement.</p>
+    </div>
+    <ol class="kn-pphases" data-cascade>
+      <li class="kn-pphase kn-rev">
+        <p class="kn-pphase__num">Étape 01</p>
+        <span class="kn-pix kn-pix--grand kn-pix--clair"><img src="assets/img/mosaique/picto-micro-encre.svg" alt="" width="36" height="36"></span>
+        <h3>Collecte participative</h3>
+        <ul>
+          <li>Plateforme de collecte participative <em translate="no">Kalam-Na</em> pour les données linguistiques.</li>
+          <li>Ateliers d'enregistrement audio avec des locuteurs natifs de différentes générations.</li>
+          <li>Documentation des variations dialectales et sociolectales.</li>
+          <li>Plateforme <strong class="ling" translate="no">Kalam-na Voice</strong> pour une collecte interactive des données textuelles et audio.</li>
+        </ul>
+      </li>
+      <li class="kn-pphase kn-rev">
+        <p class="kn-pphase__num">Étape 02</p>
+        <span class="kn-pix kn-pix--grand kn-pix--clair"><img src="assets/img/mosaique/picto-jetons-encre.svg" alt="" width="36" height="36"></span>
+        <h3>Traitement et annotation</h3>
+        <ul>
+          <li>Schémas d'annotation spécifiques aux <strong>langues tonales</strong>.</li>
+          <li><strong>Apprentissage par transfert</strong> pour exploiter au mieux des données limitées.</li>
+          <li>Pipeline de validation linguistique associant experts et communautés.</li>
+        </ul>
+      </li>
+      <li class="kn-pphase kn-rev">
+        <p class="kn-pphase__num">Étape 03</p>
+        <span class="kn-pix kn-pix--grand kn-pix--clair"><img src="assets/img/mosaique/picto-onde-encre.svg" alt="" width="36" height="36"></span>
+        <h3>Modélisation adaptée</h3>
+        <ul>
+          <li>Architectures neuronales et affinage de modèles ouverts tenant compte des spécificités morphosyntaxiques et tonales.</li>
+          <li><strong>Augmentation de données</strong> pour les langues à ressources limitées.</li>
+          <li>Approches multimodales — texte, audio, visuel — pour renforcer les modèles.</li>
+        </ul>
+      </li>
+      <li class="kn-pphase kn-rev">
+        <p class="kn-pphase__num">Étape 04</p>
+        <span class="kn-pix kn-pix--grand kn-pix--clair"><img src="assets/img/mosaique/picto-partage-encre.svg" alt="" width="36" height="36"></span>
+        <h3>Déploiement communautaire</h3>
+        <ul>
+          <li>Interfaces adaptées aux contextes locaux&nbsp;: accessibilité, faible connectivité.</li>
+          <li>Formation de relais locaux pour l'appropriation et la diffusion des outils.</li>
+          <li>Évaluation continue et itérative avec les communautés de locuteurs et de scientifiques.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================================================================
+     6. IMPACT ET RÉSULTATS ATTENDUS
+     ====================================================================== -->
+<section class="kn-section kn-section--nue" id="impact-et-résultats-attendus" aria-labelledby="impact-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete kn-tete--large">
+      <div>
+        <h2 class="kn-titre" id="impact-titre">Impact et résultats attendus</h2>
+      </div>
+      <p class="kn-chapo">Ce projet transformera la place des langues tchadiennes dans l'écosystème numérique, renforcera l'identité culturelle des communautés et facilitera leur accès aux technologies de l'information. En préservant la richesse linguistique du Tchad tout en l'ancrant dans la modernité, il contribuera à un développement technologique véritablement inclusif et culturellement pertinent.</p>
+    </div>
+    <ul class="kn-pimpacts" data-cascade>
+      <li class="kn-pimpact kn-rev">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-livre.svg" alt="" width="36" height="36"></span>
+        <p class="kn-pimpact__tag">scientifique</p>
+        <h3>Faire avancer le NLP des langues peu dotées</h3>
+        <p>Avancement des connaissances en traitement du langage pour les langues peu dotées.</p>
+        <p>Publication de nouvelles méthodologies et de nouvelles ressources.</p>
+        <p class="kn-pimpact__pied">Création d'un référentiel scientifique sur les langues tchadiennes.</p>
+      </li>
+      <li class="kn-pimpact kn-rev">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-bulle.svg" alt="" width="36" height="36"></span>
+        <p class="kn-pimpact__tag">socioculturel</p>
+        <h3>Rendre leur place aux langues locales</h3>
+        <p>Revalorisation des langues locales auprès des jeunes générations.</p>
+        <p>Préservation numérique du patrimoine linguistique.</p>
+        <p class="kn-pimpact__pied">Réduction de la fracture numérique linguistique.</p>
+      </li>
+      <li class="kn-pimpact kn-rev">
+        <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-code.svg" alt="" width="36" height="36"></span>
+        <p class="kn-pimpact__tag">technologique</p>
+        <h3>Des outils libres et réutilisables</h3>
+        <p>Écosystème d'outils libres.</p>
+        <p>Intégration des langues locales dans les technologies grand public.</p>
+        <p class="kn-pimpact__pied">Applications centrées sur les besoins locaux.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     7. NOS VALEURS — onglets verticaux (assets/js/kalam-na.js, section 6)
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="valeurs" aria-labelledby="valeurs-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="valeurs-titre">Nos valeurs</h2>
+      </div>
+    </div>
+<div class="kn-valeurs">
+  <div class="kn-valeurs__choix">
+    <p class="kn-valeurs__intro">Quatre valeurs fondamentales. Chacune se vérifie sur une page de ce site.</p>
+    <div class="kn-valeurs__liste" role="tablist" aria-label="Nos valeurs" aria-orientation="vertical">
+      <button type="button" role="tab" id="val-onglet-1" aria-controls="val-panneau-1" aria-selected="true"><span class="kn-valeurs__num">01</span>Intégrité linguistique et scientifique</button>
+      <button type="button" role="tab" id="val-onglet-2" aria-controls="val-panneau-2" aria-selected="false"><span class="kn-valeurs__num">02</span>Les communautés au cœur du projet</button>
+      <button type="button" role="tab" id="val-onglet-3" aria-controls="val-panneau-3" aria-selected="false"><span class="kn-valeurs__num">03</span>Ouverture et partage des connaissances</button>
+      <button type="button" role="tab" id="val-onglet-4" aria-controls="val-panneau-4" aria-selected="false"><span class="kn-valeurs__num">04</span>Construire les technologies</button>
+    </div>
+  </div>
+
+  <noscript><style>
+    /* Sans JavaScript les onglets ne commutent rien : on affiche les quatre
+       textes à la suite plutôt que d'en masquer trois. */
+    .kn-valeurs__liste { display: none; }
+    .kn-valeurs__corps > [role="tabpanel"][hidden] { display: block !important; }
+    .kn-valeurs__corps > [role="tabpanel"] + [role="tabpanel"] { margin-block-start: 2.5rem; }
+  </style></noscript>
+
+  <div class="kn-valeurs__corps">
+    <section role="tabpanel" id="val-panneau-1" aria-labelledby="val-onglet-1" tabindex="0">
+      <p class="kn-valeurs__marque" aria-hidden="true">01</p>
+      <h3>Intégrité linguistique et scientifique</h3>
+      <p class="kn-valeurs__accroche">Rien sans preuve. Rien sans source.</p>
+      <p>Chaque ressource linguistique est documentée avec rigueur. Les particularités phonologiques, morphologiques, syntaxiques, tonales et dialectales sont respectées — jamais réduites à des approximations commodes pour les modèles.</p>
+      <p class="kn-valeurs__preuve"><a href="corpus.html#catalogue">Les fichiers de données</a></p>
+    </section>
+
+    <section role="tabpanel" id="val-panneau-2" aria-labelledby="val-onglet-2" tabindex="0" hidden>
+      <p class="kn-valeurs__marque" aria-hidden="true">02</p>
+      <h3>Les communautés au cœur du projet</h3>
+      <p class="kn-valeurs__accroche">Les langues appartiennent à ceux qui les parlent.</p>
+      <p>Locuteurs, communautés et spécialistes participent à la documentation, à la validation et aux décisions qui concernent leurs langues. Le consentement, la reconnaissance des contributions et le respect des droits des communautés sont des conditions du travail, pas des précautions ajoutées après coup.</p>
+      <p class="kn-valeurs__preuve"><a href="communaute.html">Le protocole et le consentement</a></p>
+    </section>
+
+    <section role="tabpanel" id="val-panneau-3" aria-labelledby="val-onglet-3" tabindex="0" hidden>
+      <p class="kn-valeurs__marque" aria-hidden="true">03</p>
+      <h3>Ouverture et partage des connaissances</h3>
+      <p class="kn-valeurs__accroche">Des ressources utiles, accessibles et réutilisables.</p>
+      <p>Nous produisons des données, des outils et des modèles destinés à faire progresser la recherche et les technologies linguistiques. L'ouverture est privilégiée chaque fois que les licences, le consentement et les droits attachés aux données le permettent.</p>
+      <p class="kn-valeurs__preuve"><a href="corpus.html">Ce qui est publié, et ce qui ne l'est pas</a></p>
+    </section>
+
+    <section role="tabpanel" id="val-panneau-4" aria-labelledby="val-onglet-4" tabindex="0" hidden>
+      <p class="kn-valeurs__marque" aria-hidden="true">04</p>
+      <h3>Construire les technologies</h3>
+      <p class="kn-valeurs__accroche">Documenter, développer et maîtriser nos propres technologies.</p>
+      <p>Renforcer les compétences scientifiques et techniques locales, construire des infrastructures durables, et permettre aux chercheurs et aux ingénieurs tchadiens de développer eux-mêmes les technologies dont leurs langues ont besoin.</p>
+      <p class="kn-valeurs__preuve"><a href="equipe.html">L'équipe</a></p>
+    </section>
+  </div>
+</div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     8. PERSPECTIVES — la conclusion
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-pfinal" id="perspectives" aria-labelledby="perspectives-titre">
+  <div class="kn-wrap">
+    <p class="kn-pfinal__pictos kn-rev" aria-hidden="true">
+      <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-donnees.svg" alt="" width="36" height="36"></span>
+      <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-onde.svg" alt="" width="36" height="36"></span>
+      <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-traduction.svg" alt="" width="36" height="36"></span>
+    </p>
+    <h2 class="kn-pfinal__titre kn-rev" id="perspectives-titre">Construire une infrastructure durable pour les langues tchadiennes</h2>
+    <div class="kn-pfinal__colonnes kn-rev">
+      <p>Kalam-na ambitionne de construire une infrastructure linguistique et technologique durable pour les langues tchadiennes&nbsp;: corpus documentés, ressources numériques, outils de traitement de la parole, traduction automatique et modèles de langage.</p>
+      <p>À long terme, il s'agit de permettre aux chercheurs, aux ingénieurs et aux communautés de disposer des données, des compétences et des technologies nécessaires pour documenter, développer et utiliser leurs langues dans l'écosystème numérique. La méthodologie développée au Tchad pourra être adaptée à d'autres langues africaines et à d'autres contextes confrontés à un manque de ressources.</p>
+    </div>
+    <p class="kn-pfinal__ambition kn-rev">L'ambition est de faire des langues tchadiennes des langues <strong>pleinement utilisables dans les technologies du XXI<sup>e</sup> siècle</strong> — non seulement documentées, mais capables d'être parlées, écrites, traduites et comprises par les systèmes numériques.</p>
+    <div class="kn-actions kn-rev">
+      <a class="kn-btn" href="recherche.html">Voir la recherche <span class="kn-btn__arrow" aria-hidden="true" translate="no">&rarr;</span></a>
+      <a class="kn-btn kn-btn--ghost" href="communaute.html">Contribuer</a>
+    </div>
+  </div>
+</section>
+```

@@ -1,0 +1,4 @@
+# Les fiches de langues sont un niveau sous la racine : elles utilisent
+# la variante du pied de page dont les liens sont préfixés par « ../ ».
+include-after-body: ../_includes/footer-sub.html
+page-layout: article

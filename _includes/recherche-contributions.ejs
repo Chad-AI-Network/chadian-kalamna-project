@@ -1,0 +1,43 @@
+```{=html}
+<%
+/* Au cœur des travaux — cartes des contributions, générées depuis
+   data/recherche.yml. Sans contribution, la section entière disparaît. */
+const typo = s => String(s || '')
+  .replace(/ ([:;?!»])/g, ' $1').replace(/« /g, '« ')
+  .replace(/(\d) (\d{3})\b/g, '$1 $2').replace(/(\d) (h|min|kHz|bits|langues|segments)\b/g, '$1 $2');
+const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+const dateFr = j => { const m = /^(\d{4})-(\d{2})/.exec(String(j || '')); return m ? MOIS[+m[2] - 1] + ' ' + m[1] : String(j || ''); };
+const contribs = items.filter(i => i.type === 'contribution')
+  .slice().sort((a, b) => String(b.jour || '').localeCompare(String(a.jour || '')));
+const texte = id => (items.find(i => i.type === 'texte' && i.id === id) || {}).texte || '';
+const externe = u => /^https?:/.test(u);
+if (!contribs.length) { %><div class="kn-rvide" hidden></div><% } else { %>
+<div class="kn-rcartes__tete">
+  <h2 class="kn-bande__titre kn-bande__titre--grand" id="contributions-titre">Au cœur des travaux.</h2>
+  <p class="kn-rcartes__chapo"><%- typo(texte('contributions-chapo')) %></p>
+</div>
+<div class="kn-rcartes__nav" data-rnav hidden>
+  <span class="kn-rcartes__points" data-rpoints aria-hidden="true"></span>
+  <span class="kn-rcartes__fleches">
+    <button type="button" data-rprec aria-label="Cartes précédentes"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+    <button type="button" data-rsuiv aria-label="Cartes suivantes"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+  </span>
+</div>
+<ol class="kn-rcartes" data-rcartes data-cascade>
+<% for (const c of contribs) { %>
+  <li class="kn-rcarte kn-rev" id="<%- c.id %>">
+    <a class="kn-rcarte__lien" href="<%- c.url %>"<% if (externe(c.url)) { %> rel="noopener"<% } %>>
+<% if (c.couverture) { %>      <span class="kn-rcarte__image"><img src="<%- c.couverture %>" alt="" width="480" height="270" loading="lazy"></span><% } %>
+      <span class="kn-rcarte__corps">
+        <span class="kn-rcarte__genre"><%- c.genre || 'Article' %></span>
+        <span class="kn-rcarte__titre"><%- typo(c.title) %></span>
+<% if (c.resume) { %>        <span class="kn-rcarte__resume"><%- typo(c.resume) %></span><% } %>
+<% if (c.mention) { %>        <span class="kn-rcarte__mention"><%- typo(c.mention) %></span><% } %>
+      </span>
+      <span class="kn-rcarte__pied"><time datetime="<%- c.jour %>"><%- dateFr(c.jour) %></time><span><%- c.auteurs || '' %></span><i class="bi bi-chevron-right" aria-hidden="true"></i></span>
+    </a>
+  </li>
+<% } %>
+</ol>
+<% } %>
+```

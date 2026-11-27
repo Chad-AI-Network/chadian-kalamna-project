@@ -1,0 +1,101 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/**
+    - data/**
+    - images/**
+    - "!images/originaux/**"
+    - "!data/recherche.yml"
+    # L'atlas....
+    - "!data/atlas_langues_tchad.csv"
+    - "!data/atlas_source_brut.csv"
+
+lang: fr
+
+website:
+  title: "Kalam-na"
+  # Adresse publique du site
+  site-url: "https://kalam-na.org"
+  repo-url: "https://github.com/Chad-AI-Network/Corpus-Chadian-Languages"
+  description: >-
+    Kalam-na documente les langues du Tchad, construit les corpus qui leur
+    manquent et développe les technologies de la parole et du langage qui les
+    rendront utilisables dans les outils numériques. Programme de recherche linguistique de Chad AI Network.
+  favicon: assets/img/favicon.svg
+  # Image d'aperçu par défaut...; chaque
+  # article a la sienne.
+  image: assets/img/partage/kalam-na.png
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
+    
+  search: false
+
+  navbar:
+    title: "Kalam-na"
+    collapse-below: lg
+    left:
+      - text: "Accueil"
+        href: index.qmd
+      - text: "À propos"
+        menu:
+          - text: "Project"
+            href: about.qmd
+          - text: "Team"
+            href: equipe.qmd
+      - text: "Langues"
+        href: langues.qmd
+        
+      - text: "Recherche"
+        href: recherche.qmd
+      - text: "Ressources"
+        href: corpus.qmd
+      - text: "Blog"
+        href: blog.qmd
+    right:
+      - icon: github
+        href: https://github.com/Chad-AI-Network/Corpus-Chadian-Languages
+        aria-label: "Dépôt GitHub du corpus"
+      - icon: linkedin
+        href: https://linkedin.com/company/chadainetwork
+        aria-label: "LinkedIn"
+      - icon: youtube
+        href: https://www.youtube.com/@chadainetwork
+        aria-label: "Chaîne YouTube de Chad AI Network"
+
+  page-navigation: true
+
+format:
+  html:
+    theme:
+      light: theme/kalam-na.scss
+      dark: theme/kalam-na-dark.scss
+    css:
+      - assets/css/fonts.css
+      - assets/css/kalam-na.css
+    include-in-header: _includes/head.html
+    toc: true
+    toc-depth: 3
+    toc-title: "Sur cette page"
+    anchor-sections: true
+    link-external-newwindow: true
+    link-external-icon: false
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
+    highlight-style: github
+    # MathML natif : rendu par le navigateur, sans MathJax ni polyfill
+    # chargés depuis un CDN : déterminant sur connexion lente.
+    html-math-method: mathml
+    fig-cap-location: bottom
+    tbl-cap-location: bottom
+    mainfont: "Newsreader"
+    email-obfuscation: javascript
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false
+
+editor: source

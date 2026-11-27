@@ -1,0 +1,32 @@
+```{=html}
+<!-- Généré par scripts/build_corpus.py — ne pas éditer à la main. -->
+<div class="kn-inv-table kn-rev">
+  <table>
+    <caption>Corpus audio par langue, du plus fourni au moins fourni. La durée totale de 2 117,45 minutes équivaut à <strong>35 h 17 min 27 s</strong>.</caption>
+    <thead>
+      <tr><th scope="col">Langue</th><th scope="col">Segments audio</th><th scope="col">Durée (minutes)</th><th scope="col">Part du corpus</th></tr>
+    </thead>
+    <tbody>
+          <tr><th scope="row"><a href="langues/mbay.html"><span translate="no">Mbay</span></a></th><td>11 645</td><td>333,78</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:100.0%" aria-hidden="true"></span>19,9&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/kabana.html"><span translate="no">KabaNa</span></a></th><td>5 692</td><td>239,92</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:48.9%" aria-hidden="true"></span>9,7&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/ngambay.html"><span translate="no">Ngambay</span></a></th><td>5 628</td><td>143,57</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:48.3%" aria-hidden="true"></span>9,6&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/bagirmi.html"><span translate="no">Bagirmi</span></a></th><td>5 521</td><td>207,82</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:47.4%" aria-hidden="true"></span>9,4&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/sar.html"><span translate="no">Sar</span></a></th><td>3 488</td><td>233,30</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:30.0%" aria-hidden="true"></span>5,9&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/gulay.html"><span translate="no">Gulay</span></a></th><td>3 446</td><td>120,80</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:29.6%" aria-hidden="true"></span>5,9&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/mango.html"><span translate="no">Mango</span></a></th><td>3 417</td><td>118,82</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:29.3%" aria-hidden="true"></span>5,8&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/nar.html"><span translate="no">Nar</span></a></th><td>3 302</td><td>96,51</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:28.4%" aria-hidden="true"></span>5,6&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/laka.html"><span translate="no">Laka</span></a></th><td>3 164</td><td>86,98</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:27.2%" aria-hidden="true"></span>5,4&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/gor.html"><span translate="no">Gor</span></a></th><td>2 622</td><td>92,95</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:22.5%" aria-hidden="true"></span>4,5&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/kulfa.html"><span translate="no">Kulfa</span></a></th><td>2 395</td><td>83,02</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:20.6%" aria-hidden="true"></span>4,1&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/bebote.html"><span translate="no">Bebote</span></a></th><td>2 153</td><td>67,82</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:18.5%" aria-hidden="true"></span>3,7&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/daba.html"><span translate="no">Daba</span></a></th><td>2 053</td><td>67,44</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:17.6%" aria-hidden="true"></span>3,5&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/kaba.html"><span translate="no">Kaba</span></a></th><td>1 817</td><td>83,57</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:15.6%" aria-hidden="true"></span>3,1&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/nangnda.html"><span translate="no">Nangnda (Bediondo)</span></a></th><td>1 694</td><td>37,80</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:14.5%" aria-hidden="true"></span>2,9&nbsp;%</td></tr>
+          <tr><th scope="row"><a href="langues/ngam.html"><span translate="no">Ngam</span></a></th><td>610</td><td>103,35</td><td class="kn-inv-table__part"><span class="kn-inv-table__barre" style="--part:5.2%" aria-hidden="true"></span>1,0&nbsp;%</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><th scope="row">Total — 16 langues</th><td>58 647</td><td>2 117,45</td><td class="kn-inv-table__part">100&nbsp;%</td></tr>
+    </tfoot>
+  </table>
+</div>
+```

@@ -1,0 +1,110 @@
+```{=html}
+<%
+/* Projets et travaux — généré depuis data/recherche.yml (voir ce fichier).
+   Chaque projet : à gauche l'essentiel, à droite un encadré de données réelles,
+   et le détail (objectif, approche, avancement, résultats, liens) à déplier. */
+const typo = s => String(s || '')
+  .replace(/ ([:;?!»])/g, ' $1').replace(/« /g, '« ')
+  .replace(/(\d) (\d{3})\b/g, '$1 $2').replace(/(\d) (h|min|kHz|bits|langues|segments)\b/g, '$1 $2');
+const milliers = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const axes = items.filter(i => i.type === 'axe');
+const projets = items.filter(i => i.type === 'projet');
+const texte = id => (items.find(i => i.type === 'texte' && i.id === id) || {}).texte || '';
+const ETATS = [
+  ['en-cours',        'En cours',             'travail engagé, aucun résultat mesuré'],
+  ['experimentation', 'Expérimentation',      'essai mené et décrit par le projet, non évalué par des tiers'],
+  ['realise',         'Ressource constituée', 'corpus ou jeu de données existant et documenté'],
+  ['valide',          'Résultat validé',      'évalué par des tiers']
+];
+const nomEtat = e => (ETATS.find(x => x[0] === e) || [e, e])[1];
+const nb = e => projets.filter(p => p.etat === e).length;
+const externe = u => /^https?:/.test(u);
+const pluriel = n => n + (n > 1 ? ' projets' : ' projet');
+if (!projets.length) { %><div class="kn-rvide" hidden></div><% } else { %>
+<div class="kn-tete">
+  <h2 class="kn-titre" id="travaux-titre">Projets et travaux.</h2>
+  <p class="kn-chapo"><%- typo(texte('projets-chapo')) %></p>
+</div>
+
+<div class="kn-rfiltres" data-rfiltres hidden>
+  <div class="kn-rfiltres__groupe" role="group" aria-label="Filtrer par axe">
+    <button type="button" class="kn-rpuce" data-axe="" aria-pressed="true">Tous les axes</button>
+<% for (const a of axes) { const n = projets.filter(p => (p.axes || []).includes(a.id)).length; if (!n) continue; %>
+    <button type="button" class="kn-rpuce" data-axe="<%- a.id %>" aria-pressed="false"><span class="kn-rpuce__num" aria-hidden="true"><%- a.num %></span><%- a.court || a.title %> <small><%- n %></small></button>
+<% } %>
+  </div>
+  <p class="kn-rfiltres__compte" role="status" data-rcompte data-total="<%- projets.length %>"><%- pluriel(projets.length) %></p>
+</div>
+
+<div class="kn-rprojets" data-rprojets>
+<% for (const p of projets) {
+     const mesAxes = axes.filter(a => (p.axes || []).includes(a.id));
+     const w = p.widget;
+     const max = w && w.barres ? Math.max.apply(null, w.barres.map(b => +b.valeur)) : 1;
+     const total = w && w.parts ? w.parts.reduce((s, x) => s + (+x.valeur), 0) : 1; %>
+  <article class="kn-rprojet kn-rev" id="<%- p.id %>" data-axes="<%- (p.axes || []).join(' ') %>" data-etat="<%- p.etat %>">
+    <div class="kn-rprojet__texte">
+      <p class="kn-rprojet__meta">
+        <span class="kn-retat kn-retat--<%- p.etat %>"><%- nomEtat(p.etat) %></span>
+<% for (const a of mesAxes) { %>        <span class="kn-rprojet__axe"><span aria-hidden="true"><%- a.num %></span> <%- a.court || a.title %></span>
+<% } %>      </p>
+      <h3 class="kn-rprojet__titre"><%- typo(p.title) %></h3>
+<% if (p.question) { %>      <p class="kn-rprojet__question"><%- typo(p.question) %></p><% } %>
+      <button type="button" class="kn-rprojet__bascule" aria-expanded="false" aria-controls="<%- p.id %>-detail" hidden><span data-ouvrir>Objectif, approche et résultats</span><span data-fermer hidden>Replier</span><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+    </div>
+<% if (w) { %>
+    <div class="kn-rwidget">
+      <p class="kn-rwidget__titre"><%- typo(w.titre) %></p>
+<% if (w.chiffre) { %>      <p class="kn-rwidget__chiffre"><b><%- typo(w.chiffre) %></b><% if (w.unite) { %> <span><%- typo(w.unite) %></span><% } %></p><% } %>
+<% if (w.barres) { %>
+      <ol class="kn-rbarres">
+<% for (const b of w.barres) { %>        <li style="--v:<%- (100 * b.valeur / max).toFixed(1) %>%"><span translate="no"><%- b.nom %></span><i aria-hidden="true"></i><b><%- milliers(b.valeur) %></b></li>
+<% } %>      </ol>
+<% } %>
+<% if (w.parts) { %>
+      <div class="kn-rparts" role="img" aria-label="<%- w.parts.map(x => x.nom + ' ' + x.valeur).join(', ') %>">
+<% w.parts.forEach((x, k) => { %>        <span class="kn-rparts__p kn-rparts__p--<%- k + 1 %>" style="--v:<%- (100 * x.valeur / total).toFixed(2) %>%"></span>
+<% }); %>      </div>
+      <ul class="kn-rparts__leg">
+<% w.parts.forEach((x, k) => { %>        <li class="kn-rparts__l kn-rparts__l--<%- k + 1 %>"><%- x.nom %> <b><%- x.valeur %></b></li>
+<% }); %>      </ul>
+<% } %>
+<% if (w.etapes) { %>
+      <ol class="kn-retapes">
+<% w.etapes.forEach((e, k) => { %>        <li><span aria-hidden="true">0<%- k + 1 %></span><%- typo(e) %></li>
+<% }); %>      </ol>
+<% } %>
+<% if (w.lignes) { %>
+      <dl class="kn-rlignes">
+<% for (const l of w.lignes) { %>        <div><dt><%- l.label %></dt><dd><% for (const x of l.puces) { %><span><%- typo(x) %></span><% } %></dd></div>
+<% } %>      </dl>
+<% } %>
+    </div>
+<% } %>
+    <div class="kn-rprojet__plus" id="<%- p.id %>-detail">
+      <div class="kn-rprojet__plus-in">
+        <dl class="kn-rprojet__dl">
+<% if (p.objectif) { %>          <div><dt>Objectif</dt><dd><%- typo(p.objectif) %></dd></div><% } %>
+<% if (p.avancement) { %>          <div><dt>État d'avancement</dt><dd><%- typo(p.avancement) %></dd></div><% } %>
+<% if (p.approche) { %>          <div><dt>Approche</dt><dd><%- typo(p.approche) %></dd></div><% } %>
+<% if (p.resultats) { %>          <div><dt>Résultats disponibles</dt><dd><%- typo(p.resultats) %></dd></div><% } %>
+<% if ((p.liens || []).length) { %>          <div class="est-large"><dt>Ressources et liens</dt><dd>
+            <ul class="kn-rliens">
+<% for (const l of p.liens) { %>              <li><a href="<%- l.url %>"<% if (externe(l.url)) { %> rel="noopener"<% } %>><span class="kn-rliens__genre"><%- l.genre %></span><span class="kn-rliens__texte"><%- typo(l.texte) %></span><span class="kn-rliens__fleche" aria-hidden="true" translate="no"><%- externe(l.url) ? '&#8599;' : '&rarr;' %></span></a></li>
+<% } %>            </ul>
+          </dd></div><% } %>
+        </dl>
+      </div>
+    </div>
+  </article>
+<% } %>
+  <p class="kn-rprojets__vide" data-rvide hidden>Aucun projet sur cet axe. <button type="button" class="kn-rlien-bouton" data-rreinit>Tout afficher</button></p>
+</div>
+
+<dl class="kn-rlegende" aria-label="Signification des états">
+<% for (const e of ETATS) { %>
+  <div<% if (!nb(e[0])) { %> class="est-absent"<% } %>><dt><span class="kn-retat kn-retat--<%- e[0] %>"><%- e[1] %></span></dt><dd><%- e[2] %><% if (!nb(e[0])) { %> — aucun à ce jour<% } %>.</dd></div>
+<% } %>
+</dl>
+<% } %>
+```

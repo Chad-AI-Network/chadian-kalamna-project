@@ -1,0 +1,42 @@
+---
+title: "Chadian Arabic"
+pagetitle: "Chadian Arabic — langue documentée par Kalam-na"
+description-meta: "Chadian Arabic : famille, classification, vitalité, corpus et ressources réunis par le programme Kalam-na sur les langues du Tchad."
+toc: true
+toc-title: "Sur cette page"
+body-classes: kn-page-langue
+---
+
+
+```{=html}
+<div class="kn-lfiche kn-lfiche--page">
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">shu</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">chad1249</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Arabe tchadien</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Afro-asiatique<span class="kn-lfiche__detail">Sémitique</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">1 200 000 +</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i></i><i></i><i></i><i></i></span> national <span class="kn-cat__code" translate="no">EGIDS 1</span><span class="kn-lfiche__detail">risque aucun</span></dd></div><div class="kn-lfiche__fait"><dt>Provinces</dt><dd>Barh El Gazel, Batha, Guéra, N&#x27;Djamena</dd></div></dl>
+  <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Afro-Asiatic</li><li>Semitic</li><li>West Semitic</li><li>Central Semitic</li><li>Arabian</li><li>Arabic</li><li>Egyptic Arabic</li><li>Egypto-Sudanic Arabic</li><li>Sudanese-Chadian Arabic</li></ol></section>
+  <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus textuel</b><span>paires langue ↔ français</span></li><li><b>Tokeniseur</b><span>construit sur le vocabulaire de la langue</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
+</div>
+```
+
+
+## Corpus textuel
+
+Un corpus textuel a été constitué ; son volume n'est pas chiffré dans le dossier.
+
+
+## Tokeniseur
+
+Construit sur le vocabulaire de la langue après comparaison de BPE, SentencePiece et WordPiece. 
+
+<!--
+Démarche détaillée dans [Tokenization des langues tchadiennes](../posts/tokenization.qmd).
+-->
+
+## Compléments
+
+```{=html}
+<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Moussoro</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Lingua franca nationale</dd></div></dl>
+```
+
+
+[← Revenir au catalogue des langues](../langues.qmd#shu)
+

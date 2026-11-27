@@ -1,0 +1,190 @@
+---
+pagetitle: "Recherche — Kalam-na"
+description-meta: >-
+  La recherche de Kalam-na : technologies de la parole, traduction
+  automatique, modèles de langue et ressources linguistiques pour les langues
+  du Tchad. Les 127 langues, les voix du corpus, les projets et les travaux.
+page-layout: custom
+toc: false
+anchor-sections: false
+aliases:
+  - projets.html
+  - resultats.html
+listing:
+  - id: rech-axes
+    contents: data/recherche.yml
+    template: _includes/recherche-axes.ejs
+    sort: false
+  - id: rech-projets
+    contents: data/recherche.yml
+    template: _includes/recherche-projets.ejs
+    sort: false
+  - id: rech-contributions
+    contents: data/recherche.yml
+    template: _includes/recherche-contributions.ejs
+    sort: false
+include-after-body: _includes/footer.html
+---
+
+```{=html}
+<script>document.documentElement.classList.add("kn-rjs");</script>
+
+<!-- ======================================================================
+     1. NOTRE SCIENCE ... le nuage des 127 langues
+     ====================================================================== -->
+<section class="kn-rscience" aria-labelledby="kn-rscience-titre">
+  <canvas class="kn-rscience__trame" aria-hidden="true" data-trame></canvas>
+  <div class="kn-wrap kn-rscience__inner">
+    <div class="kn-rscience__texte">
+      <h1 class="kn-rscience__titre" id="kn-rscience-titre">La science derrière les voix du&nbsp;Tchad.</h1>
+      <p class="kn-rscience__lede">Kalam-na est un projet de recherche et développement en langue tchadienne. Nous décrivons les langues du Tchad, constituons leurs corpus avec leurs locuteurs et construisons les modèles de parole et de langue qui leur manquent.</p>
+      <div class="kn-actions">
+        <a class="kn-btn kn-btn--clair" href="#travaux">Voir les projets</a>
+        <a class="kn-btn kn-btn--contour" href="#collaborer">Collaborer</a>
+      </div>
+    </div>
+```
+
+{{< include _includes/_nuage.qmd >}}
+
+```{=html}
+  </div>
+  <div class="kn-rscience__fondu" aria-hidden="true"></div>
+</section>
+
+<!-- ======================================================================
+     2. LES VOIX — trois extraits réels du corpus
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-rvoix" id="voix" aria-labelledby="voix-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <h2 class="kn-titre" id="voix-titre">Dans ces langues, le ton fait le&nbsp;mot.</h2>
+      <p class="kn-chapo">Dans les langues sara, le ton conditionne le sens des mots. Il se lit dans le signal (les stries du bas de chaque spectrogramme) et c'est ce qu'un modèle doit apprendre à ne pas perdre.</p>
+    </div>
+```
+
+{{< include _includes/_voix.qmd >}}
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     3. AUJOURD'HUI / AVEC KALAM-NA
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="demarche" aria-labelledby="demarche-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="demarche-titre">D'une langue sans données à une langue outillée.</h2>
+      </div>
+      <p class="kn-chapo">Pour une machine, une langue existe quand elle a un corpus, une écriture et un modèle. Nous les construisons dans cet ordre, et nous n'annonçons aucun résultat avant de l'avoir mesuré.</p>
+    </div>
+    <div class="kn-rdeux" data-cascade>
+      <div class="kn-rdeux__p kn-rev">
+        <p class="kn-rdeux__quand"><span aria-hidden="true"></span>Avant</p>
+        <h3>Ni corpus annoté, ni lexique numérique, ni modèle pré-entraîné.</h3>
+        <ul class="kn-rdeux__schema kn-rdeux__schema--vide">
+          <li><b>Corpus</b><span>aucun en amont</span></li>
+          <li><b>Lexique</b><span>aucun en ligne</span></li>
+          <li><b>Modèle</b><span>aucun publié</span></li>
+          <li><b>Jeu de test</b><span>aucun de référence</span></li>
+        </ul>
+        <p class="kn-rdeux__puces"><span>Très peu de données</span><span>Tons</span><span>Dialectes fragmentés</span><span>Orthographe non standardisée</span></p>
+      </div>
+      <div class="kn-rdeux__p kn-rdeux__p--avec kn-rev">
+        <p class="kn-rdeux__quand"><span aria-hidden="true"></span>Avec Kalam-na</p>
+        <h3>Seize langues documentées, deux modèles en cours d'affinage.</h3>
+        <ul class="kn-rdeux__schema">
+          <li><b>Corpus de parole</b><span class="kn-retat kn-retat--realise">58&#8239;647 segments, 16 langues</span></li>
+          <li><b>Corpus de traduction</b><span class="kn-retat kn-retat--realise">72&#8239;314 lignes, 16 langues</span></li>
+          <!-- <li><b>Alphabets</b><span class="kn-retat kn-retat--realise">ngambay, sar</span></li> 
+          <li><b>Tokeniseur</b><span class="kn-retat kn-retat--experimentation">arabe tchadien</span></li> -->
+          <li><b>Reconnaissance</b><span class="kn-retat kn-retat--en-cours">affinage en cours</span></li>
+          <li><b>Modèle de traduction</b><span class="kn-retat kn-retat--prevu">prévu janvier 2027</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     1. AXES DE RECHERCHE
+     ====================================================================== -->
+<section class="kn-bande kn-rbande" id="axes" aria-labelledby="axes-titre">
+  <div class="kn-wrap">
+    <h2 class="kn-bande__titre kn-bande__titre--grand" id="axes-titre">Axes de recherche</h2>
+```
+
+::: {#rech-axes}
+:::
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     5. PROJETS ET TRAVAUX
+     ====================================================================== -->
+<section class="kn-section kn-section--nue" id="travaux" aria-labelledby="travaux-titre">
+  <div class="kn-wrap">
+```
+
+::: {#rech-projets}
+:::
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     6. AU CŒUR DES TRAVAUX — n'apparaît que s'il y a des contributions
+     ====================================================================== -->
+<section class="kn-bande kn-rbande kn-rbande--cartes" id="contributions" aria-labelledby="contributions-titre">
+  <div class="kn-wrap">
+```
+
+::: {#rech-contributions}
+:::
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     7. DONNÉES OUVERTES
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-rouvert" id="donnees" aria-labelledby="donnees-titre">
+  <div class="kn-wrap">
+    <p class="kn-rouvert__pictos" aria-hidden="true">
+      <img src="assets/img/mosaique/picto-onde-encre.svg" alt="" width="36" height="36">
+      <img src="assets/img/mosaique/picto-livre-encre.svg" alt="" width="36" height="36">
+      <img src="assets/img/mosaique/picto-code-encre.svg" alt="" width="36" height="36">
+    </p>
+    <h2 class="kn-titre" id="donnees-titre">Réutilisez nos données ouvertes.</h2>
+    <p class="kn-rouvert__chapo">Téléchargez le catalogue, lisez la documentation du corpus, signalez une erreur.</p>
+    <ul class="kn-rouvert__liens">
+      <li><a href="https://github.com/Chad-AI-Network/Corpus-Chadian-Languages" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i><span>Kalam-na sur GitHub</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+      <li><a href="corpus.html#catalogue"><i class="bi bi-filetype-csv" aria-hidden="true"></i><span>Le catalogue des 127 langues en CSV</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================================================================
+     8. REJOIGNEZ-NOUS
+     ====================================================================== -->
+<section class="kn-rjoindre" id="collaborer" aria-labelledby="collab-titre">
+  <div class="kn-wrap kn-rjoindre__inner">
+    <div>
+      <h2 class="kn-rjoindre__label" id="collab-titre">Rejoignez-nous</h2>
+      <p class="kn-rjoindre__appel">Nous cherchons des linguistes, des chercheurs et des ingénieurs pour faire avancer les corpus, les modèles et les méthodes derrière Kalam-na.</p>
+      <p class="kn-rjoindre__publics"><span>Chercheurs et laboratoires</span><span>Institutions</span><span>Spécialistes des langues</span><span>Ingénieurs et étudiants</span></p>
+    </div>
+    <div class="kn-rjoindre__actions">
+      <a class="kn-btn kn-btn--encre" href="communaute.html">Proposer une collaboration <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+<script src="assets/js/voix.js" defer></script>
+<script src="assets/js/recherche.js" defer></script>
+```

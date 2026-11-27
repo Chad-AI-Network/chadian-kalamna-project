@@ -1,0 +1,26 @@
+```{=html}
+<%
+/* Axes de recherche — grille de cellules, générée depuis data/recherche.yml.
+   Les valeurs arrivent déjà échappées par Quarto : on les émet telles quelles. */
+const typo = s => String(s || '')
+  .replace(/ ([:;?!»])/g, ' $1').replace(/« /g, '« ')
+  .replace(/(\d) (\d{3})\b/g, '$1 $2').replace(/(\d) (h|min|kHz|bits|langues|segments)\b/g, '$1 $2');
+const axes = items.filter(i => i.type === 'axe');
+const projets = items.filter(i => i.type === 'projet');
+%>
+<ul class="kn-rdomaines" data-cascade>
+<% for (const a of axes) { const lies = projets.filter(p => (p.axes || []).includes(a.id)); %>
+  <li class="kn-rdomaine kn-rev" id="axe-<%- a.id %>">
+<% if (a.picto) { %>    <img class="kn-rdomaine__picto" src="assets/img/mosaique/picto-<%- a.picto %>.svg" alt="" width="40" height="40"><% } %>
+    <h3 class="kn-rdomaine__titre"><%- a.title %>.</h3>
+    <p class="kn-rdomaine__desc"><%- typo(a.description) %></p>
+<% if (a.a_venir) { %>    <p class="kn-rdomaine__avenir"><%- typo(a.a_venir) %><% if (a.note_url) { %> <a href="<%- a.note_url %>"><%- typo(a.note_texte) %></a><% } %></p><% } %>
+<% if (lies.length) { %>
+    <a class="kn-rdomaine__lien" href="#travaux" data-axe="<%- a.id %>"><b><%- lies.length %></b> <%- lies.length > 1 ? 'projets' : 'projet' %> <span aria-hidden="true" translate="no">&darr;</span></a>
+<% } else { %>
+    <span class="kn-rdomaine__lien kn-rdomaine__lien--vide">Aucun projet engagé</span>
+<% } %>
+  </li>
+<% } %>
+</ul>
+```

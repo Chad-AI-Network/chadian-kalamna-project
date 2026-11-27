@@ -1,0 +1,437 @@
+# ==========================================================================
+# Kalam-na — données de la page Recherche (recherche.qmd)
+# --------------------------------------------------------------------------
+# Ce fichier est la SEULE source des sections « Axes de recherche »,
+# « Projets et travaux » et « Publications et contributions ».
+# Ajouter un projet = ajouter un bloc « type: projet » ci-dessous, puis
+# relancer « quarto render ». La page, les compteurs des axes et les filtres
+# se mettent à jour d'eux-mêmes : il n'y a rien d'autre à modifier.
+#
+# Règles éditoriales (à respecter pour chaque ajout) :
+#   - texte brut uniquement (pas de HTML ni de Markdown dans les valeurs) ;
+#   - « resultats » ne contient que ce qui existe et se vérifie ;
+#   - un projet n'est jamais présenté comme un résultat publié ;
+#   - « etat: valide » est réservé à un résultat évalué par des tiers
+#     (article accepté, jeu de test indépendant…) — aucun à ce jour ;
+#   - une contribution n'entre ici que si le document existe réellement :
+#     pas de titre annoncé, pas de DOI ni de lien provisoire.
+#
+# États possibles d'un projet :
+#   en-cours         travail engagé, aucun résultat mesuré
+#   experimentation  essai mené et décrit par le projet, non évalué par des tiers
+#   realise          ressource constituée et documentée (corpus, jeu de données)
+#   valide           résultat évalué par des tiers
+#
+# Champs facultatifs :
+#   axe          picto        nom d'un pictogramme de assets/img/mosaique/
+#                             (micro, traduction, jetons, livre, onde, code, bulle)
+#   projet       widget       l'encadré de données à droite de la fiche :
+#                             titre, chiffre + unite, barres (nom, valeur),
+#                             parts (nom, valeur), etapes, lignes (label, puces).
+#                             N'y mettre que des valeurs réelles et vérifiables.
+#   contribution couverture   image de la carte (assets/img/mosaique/couv-*.svg)
+#
+# Les textes des en-têtes de section sont les blocs « type: texte ».
+# ==========================================================================
+
+# ------------------------------------------------------------------ textes
+- type: texte
+  id: projets-chapo
+  title: "Chapô de la section Projets"
+  texte: >-
+    Un projet n'est pas un résultat. Chaque fiche dit ce qui est fait, ce qui
+    est mesuré, et ce qui ne l'est pas encore.
+
+- type: texte
+  id: contributions-chapo
+  title: "Chapô de la section Contributions"
+  texte: >-
+    Les méthodes, les corpus et les choix d'ingénierie derrière nos travaux.
+    Aucun de ces articles n'a encore de DOI ni de version évaluée par les
+    pairs.
+
+# -------------------------------------------------------------------- axes
+- type: axe
+  id: parole
+  picto: micro
+  num: "01"
+  title: "Speech and Audio Intelligence"
+  court: "Speech and Audio"
+  description: >-
+    Reconnaissance automatique de la parole (ASR), synthèse vocale (TTS),
+    modélisation acoustique et apprentissage à partir de données audio.
+  a_venir: >-
+    Prévu : la synthèse vocale, sur le même corpus, pour rendre des contenus
+    accessibles aux personnes non lettrées.
+
+- type: axe
+  id: traduction
+  picto: traduction
+  num: "02"
+  title: "Machine Translation"
+  court: "Machine Translation"
+  description: >-
+    Traduction automatique, transfert interlinguistique et apprentissage
+    multilingue entre langues à faibles ressources.
+  a_venir: >-
+    Le corpus parallèle des seize langues sara est constitué (72 314 lignes,
+    français et anglais). Prévus : l'entraînement et l'évaluation de modèles
+    de traduction, puis l'arabe. Aucun modèle n'est publié à ce jour.
+
+- type: axe
+  id: nlp
+  picto: jetons
+  num: "03"
+  title: "Language Models and NLP"
+  court: "Language Models and NLP"
+  description: >-
+    Modélisation des langues, représentations linguistiques, tokenisation,
+    architectures et méthodes d'apprentissage adaptées aux langues peu
+    documentées.
+  a_venir: >-
+    Modèles de langue : un cadrage est rédigé — n-grammes, plongements
+    lexicaux, transformeurs. Traitement multimodal : prévu.
+  note_texte: "Lire la note de méthode"
+  note_url: "modelisation_language.html#modeles-de-langue"
+
+- type: axe
+  id: ressources
+  picto: livre
+  num: "04"
+  title: "Computational Linguistics and Language Resources"
+  court: "Language Resources"
+  description: >-
+    Documentation linguistique, phonologie, morphologie, systèmes d'écriture,
+    constitution et structuration de corpus.
+
+# ----------------------------------------------------------------- projets
+- type: projet
+  id: corpus-sara
+  title: "Corpus de parole des langues sara"
+  axes: [parole, ressources]
+  etat: realise
+  question: >-
+    Que coûte réellement la collecte de parole quand rien n'existe en amont —
+    ni corpus de référence, ni outillage, ni chaîne d'annotation ?
+  objectif: >-
+    Constituer un corpus de parole transcrit pour les seize langues de
+    l'ensemble sara-baguirmi, base commune de la reconnaissance et de la
+    synthèse vocales.
+  approche: >-
+    Collecte auprès de locuteurs natifs ; conversion du MP3 vers le WAV mono
+    16 bits ; transcription selon des schémas d'annotation propres aux langues
+    tonales ; validation associant experts et communautés. Un corpus de
+    traduction, en français et en anglais, accompagne les enregistrements
+    (projet suivant). En amont, une
+    description phonologique, morphologique, syntaxique et sémantique des
+    langues sara distingue les sons invariants des sons distinctifs, et traite
+    les digrammes (mb, nd, ng, nj) comme des unités de l'alphabet.
+  avancement: >-
+    Corpus constitué et documenté. Les fichiers ne sont pas encore
+    téléchargeables.
+  resultats: >-
+    58 647 segments transcrits, soit 35 h 17 min de parole sur les 16
+    langues.
+    Deux alphabets relevés, ngambay et sar, digrammes et diacritiques compris.
+    Des constats de terrain documentés sans les minimiser : ni dictionnaires
+    ni bases de données sur lesquels s'appuyer, accès difficile aux locuteurs
+    natifs, variabilité dialectale, limites techniques pour l'enregistrement
+    et l'entraînement des modèles, rareté des sources publiées.
+  widget:
+    titre: "Corpus de parole · segments par langue"
+    chiffre: "58 647"
+    unite: "segments · 35 h 17 min"
+    # Mêmes valeurs que data/langues_tchad.csv (colonne nb_audios).
+    barres:
+      - {nom: "Mbay", valeur: 11645}
+      - {nom: "KabaNa", valeur: 5692}
+      - {nom: "Ngambay", valeur: 5628}
+      - {nom: "Bagirmi", valeur: 5521}
+      - {nom: "Sar", valeur: 3488}
+      - {nom: "Gulay", valeur: 3446}
+      - {nom: "Mango", valeur: 3417}
+      - {nom: "Nar", valeur: 3302}
+      - {nom: "Laka", valeur: 3164}
+      - {nom: "Gor", valeur: 2622}
+      - {nom: "Kulfa", valeur: 2395}
+      - {nom: "Bebote", valeur: 2153}
+      - {nom: "Daba", valeur: 2053}
+      - {nom: "Kaba", valeur: 1817}
+      - {nom: "Nangnda", valeur: 1694}
+      - {nom: "Ngam", valeur: 610}
+  liens:
+    - genre: "Données"
+      texte: "Corpus audio, détail par langue"
+      url: "corpus.html#audio"
+    - genre: "Article"
+      texte: "Étude des langues Sara du Tchad"
+      url: "posts/langues_sara.html"
+    - genre: "Alphabet"
+      texte: "Ngambay"
+      url: "langues/ngambay.html"
+    - genre: "Alphabet"
+      texte: "Sar"
+      url: "langues/sar.html"
+    - genre: "Dépôt"
+      texte: "Corpus-Chadian-Languages sur GitHub"
+      url: "https://github.com/abdelazizharane/Corpus-Chadian-Languages/"
+
+- type: projet
+  id: corpus-traduction-sara
+  title: "Corpus de traduction des langues sara"
+  axes: [traduction, ressources]
+  etat: realise
+  question: >-
+    Peut-on réunir assez de texte aligné pour entraîner une traduction
+    automatique entre les langues sara et les langues de l'école et de
+    l'administration, quand aucune de ces langues n'a de corpus parallèle ?
+  objectif: >-
+    Constituer, pour chacune des seize langues sara, un corpus parallèle :
+    des lignes de texte en français et en anglais, traduites dans la langue.
+  approche: >-
+    Chaque ligne de texte, en français et en anglais, est traduite dans la
+    langue. Les seize langues ont aussi un corpus de parole : le même
+    ensemble de langues sert à la reconnaissance vocale et à la traduction.
+  avancement: >-
+    Corpus constitué pour les seize langues. Les fichiers ne sont pas encore
+    téléchargeables ; aucun modèle de traduction n'est publié.
+  resultats: >-
+    72 314 lignes de texte alignées, du mbay (14 654 lignes) au daba
+    (1 950).
+  widget:
+    titre: "Corpus de traduction · lignes par langue"
+    chiffre: "72 314"
+    unite: "lignes · français et anglais"
+    # Mêmes valeurs que data/langues_tchad.csv (colonne lignes_traduction).
+    barres:
+      - {nom: "Mbay", valeur: 14654}
+      - {nom: "Sar", valeur: 8037}
+      - {nom: "KabaNa", valeur: 7540}
+      - {nom: "Ngambay", valeur: 5251}
+      - {nom: "Bagirmi", valeur: 5248}
+      - {nom: "Laka", valeur: 3972}
+      - {nom: "Nangnda", valeur: 3778}
+      - {nom: "Gulay", valeur: 3500}
+      - {nom: "Mango", valeur: 3402}
+      - {nom: "Nar", valeur: 3127}
+      - {nom: "Ngam", valeur: 2811}
+      - {nom: "Gor", valeur: 2432}
+      - {nom: "Kulfa", valeur: 2421}
+      - {nom: "Kaba", valeur: 2116}
+      - {nom: "Bebote", valeur: 2075}
+      - {nom: "Daba", valeur: 1950}
+  liens:
+    - genre: "Données"
+      texte: "Corpus de traduction, détail par langue"
+      url: "corpus.html#texte"
+    - genre: "Données"
+      texte: "Corpus audio des mêmes langues"
+      url: "corpus.html#audio"
+
+- type: projet
+  id: asr-sara
+  title: "Reconnaissance automatique de la parole sara"
+  axes: [parole]
+  etat: en-cours
+  question: >-
+    Les architectures conçues pour les langues bien dotées restent-elles
+    robustes quand on les transpose à des langues à faibles ressources,
+    tonales et dialectalement fragmentées ?
+  objectif: >-
+    Obtenir un système de reconnaissance unique pour des langues de la même
+    famille, aux variations phonétiques et syntaxiques légères. Ce
+    regroupement est une hypothèse de travail, assumée comme telle.
+  approche: >-
+    Affinage de deux modèles pré-entraînés sur le corpus sara : Wav2Vec 2,
+    auto-supervisé, et Whisper, supervisé et nativement multilingue. Le ton
+    est conservé dans la transcription, donc dans le jeu de caractères et le
+    tokeniseur. Évaluation au taux d'erreur de mots (WER), puis sélection du
+    meilleur modèle en vue d'un déploiement ouvert. Le protocole d'évaluation
+    est lui-même un objet de recherche : il n'existe aucun jeu de test de
+    référence, et les locuteurs natifs mobilisables sont rares.
+  avancement: >-
+    Affinage engagé.
+  resultats: >-
+    Aucun à ce jour. Aucun taux d'erreur n'a été mesuré ; aucun modèle n'est
+    publié.
+  widget:
+    titre: "Chaîne d'évaluation"
+    etapes: ["Corpus sara", "Affinage", "Mesure du WER"]
+    lignes:
+      - label: "Modèles"
+        puces: ["Wav2Vec 2", "Whisper"]
+      - label: "À ce jour"
+        puces: ["WER non mesuré", "Aucun modèle publié"]
+  liens:
+    - genre: "Méthode"
+      texte: "Wav2Vec 2 et Whisper : deux approches"
+      url: "modelisation_language.html#asr"
+    - genre: "Méthode"
+      texte: "Le taux d'erreur de mots"
+      url: "modelisation_language.html#evaluation"
+    - genre: "Méthode"
+      texte: "Modéliser des langues tonales"
+      url: "modelisation_language.html#tons"
+    - genre: "Article"
+      texte: "Étude des langues Sara du Tchad"
+      url: "posts/langues_sara.html"
+
+- type: projet
+  id: tokeniseur-arabe-tchadien
+  title: "Tokeniseur de l'arabe tchadien"
+  axes: [nlp]
+  etat: experimentation
+  question: >-
+    Quel découpage en sous-mots convient à une langue à écriture attachée,
+    dont les mots s'allongent sous l'effet des préfixes et des suffixes ?
+  objectif: >-
+    Disposer d'un tokeniseur qui respecte la morphologie de l'arabe tchadien,
+    que les tokeniseurs génériques ignorent.
+  approche: >-
+    Comparaison de trois algorithmes — BPE, SentencePiece et WordPiece — puis
+    construction d'un tokeniseur propre au vocabulaire de la langue. La
+    méthode est transposable aux autres langues locales.
+  avancement: >-
+    Comparaison menée et tokeniseur construit, décrits dans un article de 2024.
+  resultats: >-
+    Une comparaison des trois algorithmes et un tokeniseur propre à l'arabe
+    tchadien, décrits par le projet lui-même. Ils n'ont pas été évalués par
+    des tiers.
+  widget:
+    titre: "Trois algorithmes comparés"
+    etapes: ["BPE", "SentencePiece", "WordPiece"]
+    lignes:
+      - label: "Exemple"
+        puces: ["Za", "hra", "inda", "ha", "kha", "lag", "as", "far"]
+      - label: "Issue"
+        puces: ["Tokeniseur propre à l'arabe tchadien"]
+  liens:
+    - genre: "Article"
+      texte: "Tokenization des langues tchadiennes"
+      url: "posts/tokenization.html"
+    - genre: "Langue"
+      texte: "Arabe tchadien"
+      url: "langues/chadian-arabic.html"
+
+- type: projet
+  id: collecte-textes
+  title: "Collecte et structuration de données textuelles"
+  axes: [ressources]
+  etat: en-cours
+  question: >-
+    Comment réunir des textes exploitables pour une langue qui n'a ni corpus
+    ni lexique numérique ?
+  objectif: >-
+    Réunir et structurer des textes en arabe tchadien à partir de sources
+    hétérogènes.
+  approche: >-
+    Extraction, transformation et structuration de textes religieux, de
+    vocabulaires et de grammaires, avec R et Python.
+  avancement: >-
+    Collecte menée sur l'arabe tchadien. Seul le cadrage est publié : le
+    détail pratique — scripts, formats intermédiaires, pièges rencontrés —
+    reste à rédiger.
+  resultats: >-
+    Aucun résultat chiffré à ce jour : le volume des textes réunis n'est pas
+    établi.
+  widget:
+    titre: "De sources éparses à des données structurées"
+    etapes: ["Extraction", "Transformation", "Structuration"]
+    lignes:
+      - label: "Sources"
+        puces: ["Textes religieux", "Vocabulaires", "Grammaires"]
+      - label: "Outils"
+        puces: ["R", "Python"]
+  liens:
+    - genre: "Article"
+      texte: "Collecte des données sur les langues tchadiennes"
+      url: "posts/data_collecte.html"
+    - genre: "Données"
+      texte: "Corpus textuel"
+      url: "corpus.html#texte"
+
+- type: projet
+  id: catalogue-langues
+  title: "Catalogue des langues du Tchad"
+  axes: [ressources]
+  etat: realise
+  question: >-
+    Que sait-on, langue par langue, des ressources disponibles pour les
+    langues du Tchad — et sur quelles sources ?
+  objectif: >-
+    Tenir un inventaire vérifiable des langues du Tchad et de l'état de leurs
+    ressources.
+  approche: >-
+    Inventaire des 127 langues de la fiche pays d'Ethnologue, classification
+    par Glottolog, rattachement de l'atlas reçu par le projet. Les divergences
+    entre sources sont arbitrées code ISO par code ISO, et la décision est
+    conservée.
+  avancement: >-
+    Catalogue en ligne ; jeu de données publié en CSV avec le site.
+  resultats: >-
+    127 langues répertoriées ; 17 langues documentées, dont 16 dotées d'un
+    corpus audio et d'un corpus de traduction.
+  widget:
+    titre: "Catalogue · langues par famille"
+    chiffre: "127"
+    unite: "langues répertoriées"
+    parts:
+      - {nom: "Afro-asiatique", valeur: 55}
+      - {nom: "Nilo-saharienne", valeur: 46}
+      - {nom: "Niger-Congo", valeur: 23}
+      - {nom: "Autres", valeur: 3}
+    lignes:
+      - label: "État"
+        puces: ["17 documentées", "16 avec corpus audio et de traduction"]
+  liens:
+    - genre: "Catalogue"
+      texte: "Les langues du Tchad"
+      url: "langues.html"
+    - genre: "Données"
+      texte: "Fichiers CSV du catalogue"
+      url: "corpus.html#catalogue"
+
+# ----------------------------------------------------------- contributions
+- type: contribution
+  id: etude-langues-sara
+  couverture: "assets/img/mosaique/couv-sara.svg"
+  title: "Étude des langues Sara du Tchad"
+  genre: "Article"
+  auteurs: "Abdel-aziz Harane Abounounou"
+  jour: "2025-03-10"
+  resume: >-
+    Phonologie, morphologie, syntaxe et sémantique des 16 langues
+    sara-baguirmi ; corpus de parole et corpus de traduction sur les seize
+    langues (chiffres mis à jour en novembre 2026) ; chaîne de traitement
+    et protocole d'évaluation au taux d'erreur de mots.
+  url: "posts/langues_sara.html"
+  projets: [corpus-sara, corpus-traduction-sara, asr-sara]
+
+- type: contribution
+  id: collecte-donnees
+  couverture: "assets/img/mosaique/couv-collecte.svg"
+  title: "Collecte des données sur les langues tchadiennes"
+  genre: "Article"
+  auteurs: "Abdel-aziz Harane Abounounou"
+  jour: "2025-02-12"
+  resume: >-
+    Extraction, transformation et structuration de données linguistiques
+    issues de sources hétérogènes — textes religieux, vocabulaires,
+    grammaires — avec R et Python, appliquées à l'arabe tchadien.
+  mention: "Rédaction en cours : seul le cadrage est publié."
+  url: "posts/data_collecte.html"
+  projets: [collecte-textes]
+
+- type: contribution
+  id: tokenization
+  couverture: "assets/img/mosaique/couv-jetons.svg"
+  title: "Tokenization des langues tchadiennes"
+  genre: "Article"
+  auteurs: "Abdel-aziz Harane"
+  jour: "2024-02-20"
+  resume: >-
+    Comparaison de trois algorithmes de tokenisation — BPE, SentencePiece,
+    WordPiece — et construction d'un tokeniseur propre au vocabulaire de
+    l'arabe tchadien.
+  url: "posts/tokenization.html"
+  projets: [tokeniseur-arabe-tchadien]

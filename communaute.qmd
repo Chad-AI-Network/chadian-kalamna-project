@@ -1,0 +1,77 @@
+---
+title: "Rien de tout cela ne se fait sans les locuteurs"
+pagetitle: "Communauté et contribution - Kalam-na"
+description-meta: >-
+  Comment contribuer au projet Kalam-na : collecte participative, ambassadeurs
+  linguistiques, formation aux technologies du langage, modalités de
+  contribution et état d'ouverture de la plateforme.
+toc: true
+toc-title: "Sur cette page"
+include-after-body: _includes/footer.html
+---
+
+Un corpus de langue n'existe que parce que des personnes acceptent d'enregistrer leur parole, de la transcrire et d'en discuter les variantes. La **participation communautaire** est l'un des trois piliers méthodologiques du projet, au même titre que la linguistique computationnelle et le développement informatique.
+
+## Qui contribue
+
+- **Locuteurs natifs** : enregistrements de lexique, de phrases types et de discours naturel : récits, poèmes traditionnels, conversations. Le protocole recherche des voix d'hommes et de femmes, de différentes générations.
+- **Ambassadeurs linguistiques** : le projet prévoit d'en former dans chaque communauté. Ils sont responsables de la **qualité des données recueillies** dans leur langue.
+- **Linguistes** : description phonologique, morphologique et syntaxique ; arbitrage des variantes dialectales et des choix orthographiques.
+- **Étudiants et ingénieurs tchadiens** : annotation, outillage, entraînement et évaluation des modèles. Un programme de formation aux techniques du traitement automatique du langage fait partie des objectifs, de même que la création d'un laboratoire permanent de recherche en technologies linguistiques à N'Djamena.
+- **Chercheurs extérieurs** : relecture, comparaison avec d'autres langues peu dotées, reproduction des résultats.
+
+## Comment contribuer aujourd'hui
+
+::: {.kn-note .kn-note--warn}
+<span class="kn-note__label">État de la plateforme</span>
+La plateforme de collecte participative [**Kalam-na-Voice**]{.ling} fait partie de la méthodologie du projet. **Elle n'est pas encore ouverte.** Elle serait d'ici peu ouverte (janvier 2027).
+:::
+
+```{=html}
+<ol class="kn-programme">
+    <li>
+      <span class="kn-programme__num">01</span>
+      <h3>Par le dépôt GitHub</h3>
+      <p>La documentation des données est tenue dans le dépôt <a href="https://github.com/abdelazizharane/Corpus-Chadian-Languages/">Corpus-Chadian-Languages</a>. Les signalements d'erreurs passent par le gestionnaire d'<em>issues</em>, les propositions de modification par des <em>pull requests</em>.</p>
+    </li>
+    <li>
+      <span class="kn-programme__num">02</span>
+      <h3>En proposant du matériel</h3>
+      <p>Pour proposer des enregistrements, des documents, une grammaire, un lexique ou un travail universitaire sur une langue tchadienne : ouvrez une <em>issue</em> dans le <a href="https://github.com/abdelazizharane/Corpus-Chadian-Languages/issues">dépôt du corpus</a>.</p>
+      <p>Précisez la langue, la provenance du matériel et les conditions auxquelles il peut être réutilisé. Un document dont la provenance est inconnue ne peut pas entrer dans un corpus ouvert.</p>
+    </li>
+    <li>
+      <span class="kn-programme__num">03</span>
+      <h3>En signalant une erreur de données</h3>
+      <p>Chaque fiche du <a href="langues.html">catalogue des langues</a> cite ses sources, et signale sous « À vérifier » les points encore ouverts. Si vous pouvez en trancher un — une attribution de code ISO, la graphie d'un nom de langue, le nombre exact de caractères d'un alphabet — ce sont les contributions les plus utiles qui existent.</p>
+    </li>
+</ol>
+```
+
+## Protocole d'enregistrement
+
+Pour que des enregistrements soient exploitables dans un corpus d'apprentissage, ils doivent respecter un protocole constant :
+
+- **Format mp3, WAV, FLAC, ...**, sans compression destructrice.
+- **Absence de bruit de fond** — le bruit ambiant dégrade directement la qualité des modèles entraînés.
+- **Locuteurs natifs**, hommes et femmes, de générations variées.
+- Enregistrement systématique du **lexique**, des **phrases types** et d'**échantillons de discours naturel**.
+
+Le corpus Sara existant a été ramené à un échantillonnage de 16 bits en mono, et converti du MP3 vers le WAV.
+
+
+## Consentement et provenance
+
+Une documentation linguistique engage les personnes enregistrées. Deux principes structurent le travail :
+
+- **Les données proviennent des communautés et leur reviennent.** Les modèles développés sont destinés à être publiés librement, accessibles à la communauté tchadienne comme à la communauté scientifique.
+- **L'évaluation se fait avec les locuteurs.** Le pipeline de validation linguistique associe experts et communautés et l'évaluation est décrite comme continue et itérative plutôt que ponctuelle.
+
+
+## Rester informé
+
+- [Chad AI Network Website](https://chadainetwork.org/)
+- [Email](mailto:contact@chadainetwork.org)
+- [LinkedIn](https://td.linkedin.com/company/chadainetwork)
+- [Chad AI Network YouTube Channel](https://www.youtube.com/@chadainetwork)
+- [Articles du projet](blog.qmd)

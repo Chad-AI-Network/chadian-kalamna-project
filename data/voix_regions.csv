@@ -1,0 +1,9 @@
+cle,langue,iso,province,region,portrait,audio,transcription,traduction
+tedaga,Tedaga,tuq,Tibesti,Nord,7,assets/audio/voix/tedaga.mp3,,
+zaghawa,Zaghawa,zag,Wadi Fira,Est,8,assets/audio/voix/zaghawa.mp3,,
+maba,Maba,mde,Ouaddaï,Est,9,assets/audio/voix/maba.mp3,,
+kanembu,Kanembu,kbl,Kanem,Ouest,12,assets/audio/voix/kanembu.mp3,,,
+buduma,Buduma,bdm,Lac,Ouest,11,assets/audio/voix/buduma.mp3,,
+arabe-tchadien,Arabe tchadien,shu,N'Djamena,Centre,13,assets/audio/voix/arabe-tchadien.mp3,,
+dangaleat,Dangaléat,daa,Guéra,Centre,10,assets/audio/voix/dangaleat.mp3,,
+masana,Masana,mcn,Mayo-Kebbi Est,Sud-Ouest,14,assets/audio/voix/masana.mp3,,

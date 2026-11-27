@@ -1,0 +1,158 @@
+---
+pagetitle: "Kalam-na — langues tchadiennes, corpus et technologies du langage"
+description-meta: >-
+  Kalam-na documente les langues du Tchad, construit les corpus qui leur
+  manquent et développe les technologies de la parole et du langage qui les
+  rendront utilisables dans les outils numériques.
+page-layout: custom
+toc: false
+anchor-sections: false
+include-after-body: _includes/footer.html
+---
+
+```{=html}
+<section class="kn-hero">
+  <!-- Gouttelettes : décoratives, dessinées par assets/js/gouttes.js -->
+  <canvas class="kn-hero__gouttes" aria-hidden="true"></canvas>
+  <div class="kn-hero__inner">
+    <div class="kn-hero__texte">
+      <h1 class="kn-hero__titre">Numériser les langues du Tchad et les intégrer à l'intelligence artificielle.</h1>
+      <p class="kn-hero__lede">Kalam-na documente les langues du Tchad, constitue leurs corpus de parole et de texte, développe des nouvelles architectures de modèles de reconnaissance vocale, de synthèse et de traduction qui leur manquent et adaptent ce qui existe déjà.</p>
+      <div class="kn-actions">
+        <a class="kn-btn" href="langues.html">Explorer les 127 langues <span class="kn-btn__arrow" aria-hidden="true" translate="no">&rarr;</span></a>
+        <a class="kn-btn kn-btn--ghost" href="corpus.html">Corpus et ressources</a>
+      </div>
+    </div>
+    <div class="kn-hero__carte">
+```
+
+{{< include _includes/_hero_carte.qmd >}}
+
+```{=html}
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     INDICATEURS — l'état des ressources
+     ====================================================================== -->
+<section class="kn-bande kn-chiffres" aria-labelledby="kn-ind-titre">
+  <div class="kn-wrap kn-chiffres__grille">
+    <div class="kn-chiffres__tete">
+      <h2 id="kn-ind-titre" class="kn-bande__titre">Répertoriée n'est pas documentée</h2>
+      <a class="kn-lien-fleche" href="langues.html">Ouvrir le catalogue</a>
+    </div>
+```
+
+{{< include _includes/_chiffres.qmd >}}
+
+```{=html}
+  </div>
+</section>
+
+<!-- ======================================================================
+     LES VOIX — trois extraits réels du corpus (même bande que sur Recherche)
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-rvoix" aria-labelledby="kn-voix-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="kn-voix-titre">Écoutez les langues du&nbsp;Tchad.</h2>
+      </div>
+      <p class="kn-chapo">Trois extraits du corpus : ngambay, sar, bebote. Seize langues Sara y sont disponibles.</p>
+    </div>
+```
+
+{{< include _includes/_voix.qmd >}}
+
+
+{{< include _includes/_voix_regions.qmd >}}
+
+```{=html}
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     NOTRE DÉMARCHE — quatre étapes, une ouverte à la fois, et le schéma
+     qui la suit. 
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" aria-labelledby="kn-ordre-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="kn-ordre-titre">Quatre étapes, dans cet ordre</h2>
+      </div>
+      <p class="kn-chapo">Décrire la langue avant d'en collecter les données, structurer avant d'entraîner, évaluer avant de publier.</p>
+    </div>
+    <div class="kn-ordre" data-ordre>
+      <ol class="kn-ordre__liste">
+        <li class="kn-ordre__etape est-actif" data-ordre-etape>
+          <h3><button type="button" aria-expanded="true" aria-controls="kn-ordre-1"><span class="kn-ordre__num" translate="no">01</span>Documenter</button></h3>
+          <div class="kn-ordre__corps" id="kn-ordre-1" data-ordre-corps><div>
+            <p>Étudier et décrire les langues.</p>
+            <p class="kn-ordre__fait">127 langues répertoriées; 20 documentées</p>
+            <a class="kn-lien-fleche" href="langues.html">Catalogue</a>
+          </div></div>
+        </li>
+        <li class="kn-ordre__etape" data-ordre-etape>
+          <h3><button type="button" aria-expanded="true" aria-controls="kn-ordre-2"><span class="kn-ordre__num" translate="no">02</span>Construire les données</button></h3>
+          <div class="kn-ordre__corps" id="kn-ordre-2" data-ordre-corps><div>
+            <p>Collecter, transcrire, annoter, structurer.</p>
+            <p class="kn-ordre__fait">58&#8239;647 segments transcrits · 72&#8239;314 lignes traduites; 16 langues</p>
+            <a class="kn-lien-fleche" href="corpus.html">Corpus</a>
+          </div></div>
+        </li>
+        <li class="kn-ordre__etape" data-ordre-etape>
+          <h3><button type="button" aria-expanded="true" aria-controls="kn-ordre-3"><span class="kn-ordre__num" translate="no">03</span>Développer les technologies</button></h3>
+          <div class="kn-ordre__corps" id="kn-ordre-3" data-ordre-corps><div>
+            <p>Concevoir et évaluer les outils NLP et Speech AI.</p>
+            <p class="kn-ordre__fait">Affinage en cours...</p>
+            <a class="kn-lien-fleche" href="recherche.html">Recherche</a>
+          </div></div>
+        </li>
+        <li class="kn-ordre__etape" data-ordre-etape>
+          <h3><button type="button" aria-expanded="true" aria-controls="kn-ordre-4"><span class="kn-ordre__num" translate="no">04</span>Publier et partager</button></h3>
+          <div class="kn-ordre__corps" id="kn-ordre-4" data-ordre-corps><div>
+            <p>Diffuser ressources, résultats et outils lorsque les conditions le permettent.</p>
+            <p class="kn-ordre__fait">Articles et fichiers de données publiés</p>
+            <a class="kn-lien-fleche" href="blog.html">Travaux</a>
+          </div></div>
+        </li>
+      </ol>
+
+      <!-- Le schéma répète la liste : il est masqué aux lecteurs d'écran. -->
+      <div class="kn-ordre__schema" aria-hidden="true">
+        <div class="kn-ordre__pile">
+          <div class="kn-ordre__niveau" data-ordre-niveau="3" style="--cases: 4"><span><b>04</b>Publier</span></div>
+          <div class="kn-ordre__niveau" data-ordre-niveau="2" style="--cases: 8"><span><b>03</b>Technologies</span></div>
+          <div class="kn-ordre__niveau" data-ordre-niveau="1" style="--cases: 12"><span><b>02</b>Données</span></div>
+          <div class="kn-ordre__niveau est-actif" data-ordre-niveau="0" style="--cases: 16"><span><b>01</b>Documentation</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     CONTRIBUER
+     ====================================================================== -->
+<section class="kn-bande kn-bande--appel" aria-labelledby="kn-contrib-titre">
+  <div class="kn-wrap kn-appel">
+    <div>
+      <h2 id="kn-contrib-titre" class="kn-bande__titre kn-bande__titre--grand">Une langue manque. Probablement la vôtre.</h2>
+      <p class="kn-appel__texte">Cent sept des cent vingt-sept langues répertoriées n'ont encore aucune ressource. Le travail se fait avec les locuteurs, pas à leur sujet.</p>
+      <a class="kn-btn kn-btn--clair" href="communaute.html">Contribuer</a>
+    </div>
+    <ul class="kn-appel__voies">
+      <li><a href="communaute.html"><i class="bi bi-mic" aria-hidden="true"></i><span><b>Locuteurs natifs</b>Enregistrer, relire une transcription, corriger un nom de langue.</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="communaute.html"><i class="bi bi-book" aria-hidden="true"></i><span><b>Linguistes</b>Alphabets, descriptions phonologiques, références bibliographiques.</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="communaute.html"><i class="bi bi-mortarboard" aria-hidden="true"></i><span><b>Chercheurs et étudiants</b>Annotation, évaluation, travaux sur le corpus.</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="communaute.html"><i class="bi bi-code-slash" aria-hidden="true"></i><span><b>Ingénieurs</b>Outillage, chaînes de traitement, entraînement et mesure.</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+    </ul>
+  </div>
+</section>
+<script src="assets/js/hero.js" defer></script>
+<script src="assets/js/gouttes.js" defer></script>
+<script src="assets/js/voix.js" defer></script>
+```

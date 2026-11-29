@@ -1,6 +1,5 @@
 ```{=html}
 <ul class="kn-team" data-cascade>
-  <!--
   <li class="kn-rev">
     <button type="button" class="kn-member" data-fiche="fiche-harane" aria-haspopup="dialog">
       <span class="kn-member__photo"><img src="images/AbdelazizHaraneprofil.jpg" alt="" width="339" height="394" loading="lazy"><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
@@ -17,7 +16,17 @@
       <span class="visually-hidden">- ouvrir la fiche</span>
     </button>
   </li>
-  -->
+  <li class="kn-rev">
+    <button type="button" class="kn-member" data-fiche="fiche-issa-karambal" aria-haspopup="dialog">
+      <span class="kn-member__photo"><span class="kn-member__initiales" aria-hidden="true">DI</span><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
+      <span class="kn-member__nom" translate="no">Dr Issa Karambal</span>
+      <span class="kn-member__role">Conseiller scientifique</span>
+      <span class="visually-hidden">- ouvrir la fiche</span>
+    </button>
+  </li>
+
+
+    <!--
   <li class="kn-rev">
     <button type="button" class="kn-member kn-member--a-venir" data-fiche="fiche-membre-3" aria-haspopup="dialog">
       <span class="kn-member__photo"><span class="kn-member__initiales kn-member__initiales--vide" aria-hidden="true"><i class="bi bi-person"></i></span><span class="kn-member__plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span></span>
@@ -26,11 +35,12 @@
       <span class="visually-hidden">- ouvrir la fiche</span>
     </button>
   </li>
+  -->
 </ul>
 <dialog id="fiche-harane" class="kn-fiche" aria-labelledby="titre-harane">
   <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
   <div class="kn-fiche__corps">
-    <div class="kn-fiche__photo"><img src="images/AbdelazizHaraneprofil.jpg" alt="Portrait de Abdel-aziz Harane Abounounou" width="339" height="394" loading="lazy"></div>
+    <div class="kn-fiche__photo"><img src="images/equipe/AbdelazizHaraneprofil.jpg" alt="Portrait de Abdel-aziz Harane Abounounou" width="339" height="394" loading="lazy"></div>
     <div>
       <p class="kn-fiche__groupe">Fondation</p>
       <h2 id="titre-harane" translate="no">Abdel-aziz Harane Abounounou</h2>
@@ -41,7 +51,6 @@
   </div>
 </dialog>
 
-<!--
 <dialog id="fiche-florian-lionnet" class="kn-fiche" aria-labelledby="titre-florian-lionnet">
   <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
   <div class="kn-fiche__corps">
@@ -55,6 +64,26 @@
     </div>
   </div>
 </dialog>
+
+<dialog id="fiche-issa-karambal" class="kn-fiche" aria-labelledby="titre-issa-karambal">
+  <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
+  <div class="kn-fiche__corps">
+    <div class="kn-fiche__photo"><img src="images/equipe/DrKarambal.png" alt="Portrait de Issa Karambal" width="339" height="394" loading="lazy"></div>
+
+    <div>
+      <p class="kn-fiche__groupe">Conseil scientifique</p>
+      <h2 id="titre-issa-karambal" translate="no">Dr Issa Karambal</h2>
+      <p class="kn-fiche__role">Conseiller scientifique</p>
+
+      <div class="kn-fiche__liens"><a href="https://www.semanticscholar.org/author/Issa-Karambal/6369097" rel="noopener"><i class="bi bi-journal-text" aria-hidden="true"></i>Semantic Scholar</a></div>
+      <div class="kn-fiche__bio"><p>Chercheur en science des données et en intelligence artificielle, titulaire de la chaire de recherche AIMS-Carnegie en Data Science à Quantum Leap Africa (QLA). Ses travaux portent sur le Machine Learning, les fondements théoriques des réseaux de neurones profonds et les applications de la science des données dans des domaines tels que la santé, l&#x27;éducation et l&#x27;agriculture.</p></div>
+    </div>
+  </div>
+</dialog>
+  
+
+  
+  <!--
 <dialog id="fiche-membre-3" class="kn-fiche" aria-labelledby="titre-membre-3">
   <button type="button" class="kn-fiche__fermer" data-fermer aria-label="Fermer la fiche">&times;</button>
   <div class="kn-fiche__corps">

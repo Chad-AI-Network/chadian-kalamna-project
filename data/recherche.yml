@@ -417,7 +417,7 @@
     issues de sources hétérogènes — textes religieux, vocabulaires,
     grammaires — avec R et Python, appliquées à l'arabe tchadien.
   mention: "Rédaction en cours : seul le cadrage est publié."
-  url: "posts/data_collecte.html"
+  url: "posts/catalogue_127_langues.html"
   projets: [collecte-textes]
 
 - type: contribution
@@ -431,5 +431,5 @@
     Comparaison de trois algorithmes de tokenisation — BPE, SentencePiece,
     WordPiece — et construction d'un tokeniseur propre au vocabulaire de
     l'arabe tchadien.
-  url: "posts/tokenization.html"
+  url: "posts/catalogue_127_langues.html"
   projets: [tokeniseur-arabe-tchadien]

@@ -285,7 +285,7 @@ for iso, nom in sorted(ETHNO.items(), key=lambda kv: kv[1]):
               'niveau_glottolog': c['niveau_glottolog'],
               'ethnologue': 'autochtone', 'nom_ethnologue': nom,
               'phylum': c['phylum'],
-              'source': 'Ethnologue (SIL), fiche Tchad ; famille : Glottolog 5.2'})
+              'source': 'Ethnologue ; famille : Glottolog 5.2'})
     base.append(n); ajouts += 1
 
 base.sort(key=lambda r: unicodedata.normalize('NFKD', r['nom'].lower()))

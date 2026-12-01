@@ -5,11 +5,8 @@ date: "2025-03-10"
 categories: [Article, Prétraitement, TAL]
 twitter-card: true
 open-graph: true
-draft: true
-
-# Vignette de la page Blog (chemin depuis la racine du site).
 couverture: "assets/img/mosaique/couv-sara.svg"
-# Image d'aperçu pour les réseaux sociaux (PNG rendu par scripts/build_partage.py).
+
 image: "../assets/img/partage/couv-sara.png"
 date-modified: "2026-11-24"
 description: >-
@@ -23,251 +20,155 @@ toc-title: "Sur cette page"
 
 *Sara-Baguirmi* est une famille composée de 16 langues tchadiennes et qui sont : Bebote, Bebiondo (Nangnda), Bagirmi\[bmi\], Daba\[dgk\], Gor\[gqr\], Gulay\[gvl\], KabaNa, Kaba\[ksp\], Laga\[lap\], Kulfa, Mango\[mge\], Nar, Ngambay\[sba\], Ngam\[nmc\], Mbay\[myb\] et Sar\[bjv\] parlées au Tchad et certaines dans le Nord de la République Centrafricaine (RCA) qui est un pays limitrophe du Tchad. Elles sont de la famille *Nilo-saharienne*.
 
-::: {.kn-note}
-<span class="kn-note__label">Mise à jour, novembre 2026</span>
-Le code \[bjv\] désigne le bedjond, que le projet collecte sous les noms **Nangnda** et **Bediondo** ; le sar a pour code \[mwm\]. Le laga \[lap\] figure dans le corpus sous le nom **Laka**. La liste ci-dessus est celle de la version de mars 2025.
-:::
-
-Dans la région de Doba, les variétés comme Bebote, Gor et Mango sont parlées.
-
-L’objectif de cette journée est d’obtenir une vue d’ensemble 1- des difficultés à collecter, traiter et gérer des données vocales à faibles ressources, 2- de la manière dont les architectures existantes sont robustes aux langues à faibles ressources 3- et du protocole d’évaluation lorsque les locuteurs natifs sont rares.
-
-::: {.callout-note appearance="minimal"}
-## Note {#note}
-
-Toutes ces variétés linguistiques commencent par le préfixe ***sara*** et sont très proches les unes des autres en termes de phonologie et de syntaxe.
-:::
-
-Dans cet article, nous abordons les points suivants :
-
--   [Les dialectes Sara du Tchad](#les-dialectes-sara-du-tchad)
--   [Les caractéristiques de ces langues](#les-caractéristiques-de-ces-langues)
-    -   [Phonologie](#phonologie)
-    -   [Morphologie](#morphologie)
-    -   [Syntaxe](#syntaxe)
-    -   [Sémantique](#sémantique)
--   [La collecte, le traitement, l'analyse et la création de corpus](#la-collecte-le-traitement-lanalyse-et-la-création-de-corpus)
--   [Les défis liés à cette analyse et rencontrés pendant la collecte](#les-défis-liés-à-cette-analyse-et-rencontrés-pendant-la-collecte)
-
-
-## Les dialectes Sara du Tchad {#les-dialectes-sara-du-tchad}
-
-Les dialectes Sara sont parlés principalement dans le sud du Tchad. Ils constituent un groupe linguistique riche avec des variations significatives selon les régions.
-
-## Les caractéristiques de ces langues
-
-L'étude des dialectes Sara passe par l'analyse de plusieurs niveaux linguistiques.
-
-### Phonologie {#phonologie}
-
-La prononciation des mots dans ces 16 langues Sara varie légèrement dans certains cas et de manière significative dans d'autres. Les linguistes distinguent deux types de sons :
-
-1.  **Sons invariants** : Ces sons conservent la même signification pour un mot donné et parfois, il n'y a pas de distinction entre ces sons dans certains de ces dialectes. Cela peut rendre la compréhension plus homogène, mais ce n'est pas universel à toutes les langues Sara.
-
-2.  **Sons distinctifs** : Ces sons, souvent représentés entre crochets \[ \], jouent un rôle crucial dans la différenciation des mots. Ils sont spécifiques à chaque langue et constituent des phonèmes essentiels. Par exemple, dans certains dialectes Sara, les mots *kāgɨ̄* et *kíǹ* peuvent s'écrire de manière similaire, mais leurs sons sont très différents, ce qui change complètement leur signification.
-
-Ces distinctions phonologiques sont fondamentales pour comprendre la richesse et la complexité des langues Sara. Cependant, nous n'avons pas une une étude (une documentation) de ces données sur les répresentations distinctives de sons.
-
-La phonologie des dialectes Sara présente une diversité de sons et de tons qui influencent la signification des mots. *Prenons un exemple d'audio de la langue **Bebote**, **Ngambay** et **Sar** et leur transcription pour bien comprendre.*
-
-[***Exemple :***]{.underline} un échantillon de la langue Bebote, Ngambay et Sar
-
-| Texte | Audio |
-|------------------------------------|------------------------------------|
-| Kàndɨ̄ kāgɨ̄ kíǹ nə̀l̄ ndḛ́. | <audio controls src="../images/Beb1SS01.wav"></audio> |
-| ùnd-á njîd-njîd. | <audio controls src="../images/Nga2190SS01.wav"></audio> |
-| à rèē bíᶉí. | <audio controls src="../images/Sar595SS01.wav"></audio> |
-
-::: {.kn-note}
-<span class="kn-note__label">Mise à jour, novembre 2026</span>
-La transcription bebote est ré-encodée en Unicode. La première version de l'article l'affichait dans un encodage hérité d'une police SIL : « Kànd¸ käg¸ k‡µ nÆ£ ndÏ. » ; de même, les mots cités plus haut s'y écrivaient *käg* et *k‡µ*.
-:::
-
-### Morphologie {#morphologie}
-
-Ces dialectes possèdent des structures morphologiques variées avec des affixes pour indiquer le temps, l'aspect et la modalité.
-
-### Syntaxe {#syntaxe}
-
-> La syntaxte est l'étude de la manière dont les langues expriment les relations (ordre cohérent et le morphème) entre les mots.
-
-[**Exemple**]{.underline} **:** Dans la phrase "`Mìnjì àndɨ̄ yā̰ wàlá nò̰`", la syntaxe permet d'examiner sa la structure et identifie "`Mìnjì`" comme sujet, "`àndɨ̄`" comme verbe et "`yā̰ wàlá nò̰`" comme complément circonstanciel de lieu.
-
-![Structure syntaxique relevée sur le ngambay.](../images/Syntaxe_Ngambay_Kalam-na.png){width="544" fig-alt="Schéma de la structure syntaxique d'une phrase ngambay, avec identification du sujet, du verbe et du complément circonstanciel de lieu."}
-
-La syntaxe des dialectes Sara suit ces structures spécifiques avec des règles grammaticales distinctes dont parfois on ne peut pas trouver `sujet + verbe + complément` dans toutes les phrases de Ngambay; l'ordre peut être inversé (*voir figure ci-dessus*). Nous avons le même principe pour les autres langues Sara.
-
-***Alphabet de Ngambay** et **Sar**:*
-
-L'alphabet de Ngambay contient 32 caractères, dont des lettres latines standard et plusieurs lettres avec des signes diacritiques et certaines avec des caractères spéciaux.
-
-::: panel-tabset
-## Alphabet Ngambay
-
-a, a̰, b, ɓ, d, e, ḛ, ə, g, h, i, ḭ, ɨ, j, k, l, m, mb, n, nd, ng, nj, o, o̰, ↄ, p, r, ɗ, s, t, u, ṵ, w, y
-
-## Alphabet Sar
-
-a, a̰, b, ɓ, d, e, ḛ, g, h, i, ḭ, ɨ, j, k, l, m, mb, n, nd, ng, nj, o, o̰, ↄ, p, r, ᶉ, ɗ, s, t, u, ṵ, w, y
-:::
-
-Dans ces deux types d'alphabet, trois idées centrales se dégagent :
-
--   Nous constatons que dans ces deux alphabets, il y'a des caractères latins et des caractères spécifiques, modifiés
-
--   Il existe des digrammes (mb, nd, ng, nj) qui sont traités comme des unités distinctes dans le système alphabétique
-
--   Les diartiques représentent différents sons et se trouvent tous dans les deux cas
-
-Pour pouvoir avoir ces caractères dans ces langues, on utilise une police unicode Charis SIL (Doulos SIL) qui sont spécialement conçues pour la linguistique.
-
 
 ---
+title: "Les langues sara du Tchad : ce que disent les travaux disponibles"
+author: "Équipe Kalam-na"
+date: "2026-11-27"
+date-modified: "2026-11-27"
+categories: [Langues, Sara, Linguistique]
+couverture: "assets/img/mosaique/couv-sara.svg"
+image: "../assets/img/partage/couv-sara.png"
+description: >-
+  Classification, géographie, sons et tons, grammaire, écriture, histoire des
+  recherches : une synthèse sourcée des langues sara du sud du Tchad, des
+  désaccords entre auteurs, et de la place de notre corpus dans ce paysage.
+toc: true
+toc-title: "Sur cette page"
+---
 
-### Sémantique
+::: {.kn-bref}
+En bref
 
-La sémantique de ces dialectes met en lumière des significations contextuelles variant selon l'intonation et le contexte d'utilisation.
-
-## La collecte, le traitement, l'analyse et la création de corpus
-
-L'élaboration d'un corpus pour les langues `Sara-Baguirmi` est primordiale pour développer des `modèles ASR (Automatic Speech Recognition - Reconnaissance automatique de la parole)` et `TTS (Text-to-Speech ou Texte en parole)`. Cependant, à ce jour, il existe très peu de données disponibles sur ces langues. Les sources existantes proviennent souvent de travaux académiques réalisés par des étudiants dans le cadre de leurs mémoires de fin d'études ou d'études menées par des organisations missionnaires (principalement à travers des missions réligieuses catholique). Il est souvent difficile de trouver des publications ou des références fiables sur ces travaux.
-Pour pallier ce manque de données, nous avons constitué un corpus de traduction (*lignes de texte en français et en anglais, traduites dans chaque dialecte sara*) et un corpus audio (la transcription) sur ces *16 langues*.
-
-**Analyse des données audio et textuelles**
-
-| Langue | Nombre d'audios | Durée totale (minutes) | Lignes de traduction |
-|:---|---:|---:|---:|
-| Bagirmi | 5 521 | 207,82 | 5 248 |
-| Bebote | 2 153 | 67,82 | 2 075 |
-| Daba | 2 053 | 67,44 | 1 950 |
-| Gor | 2 622 | 92,95 | 2 432 |
-| Gulay | 3 446 | 120,80 | 3 500 |
-| Kaba | 1 817 | 83,57 | 2 116 |
-| KabaNa | 5 692 | 239,92 | 7 540 |
-| Kulfa | 2 395 | 83,02 | 2 421 |
-| Laka | 3 164 | 86,98 | 3 972 |
-| Mango | 3 417 | 118,82 | 3 402 |
-| Mbay | 11 645 | 333,78 | 14 654 |
-| Nangnda (Bediondo) | 1 694 | 37,80 | 3 778 |
-| Nar | 3 302 | 96,51 | 3 127 |
-| Ngam | 610 | 103,35 | 2 811 |
-| Ngambay | 5 628 | 143,57 | 5 251 |
-| Sar | 3 488 | 233,30 | 8 037 |
-| **Total** | **58 647** | **2 117,45** | **72 314** |
-
-: Corpus sara, décompte de novembre 2026 : 16 langues. Total : 2 117,45 minutes, soit 35 h 17 min 27 s de parole, et 72 314 lignes de traduction. {.striped .hover}
-
-Nous avons au total **58 647 segments audio**, soit **2 117,45 minutes**, soit **35 h 17 min 27 s** d'audios enregistrées sur ces 16 langues, et **72 314 lignes de texte** en français et en anglais traduites dans ces mêmes langues pour la traduction automatique. Les audios ont été convertis de format **mp3** à **wav** et équilibrés tous sur une taille d'échantillonnage de **16 bits** et un seul canal (*mono*).
-
-::: {.callout-note collapse="true" appearance="minimal"}
-## Version de mars 2025 : 12 langues, 37 392 segments
-
-Ce tableau est celui de la première version de l'article. Le bagirmi, le kulfa, le mbay et le nangnda (bediondo) n'y figuraient pas encore ; les durées du gulay, du kaba, du kabana, du ngam et du sar diffèrent de celles du décompte de novembre 2026.
-
-| Langue    | Nombre d'audios | Durée totale (minutes) |
-|-----------|-----------------|------------------------|
-| Bebote    | 2153            | 67.82                  |
-| Daba      | 2053            | 67.44                  |
-| Gor       | 2622            | 92.95                  |
-| Gulay     | 3446            | 117.05                 |
-| Kaba      | 1817            | 70.99                  |
-| KabaNa    | 5692            | 146.11                 |
-| Laka      | 3164            | 86.98                  |
-| Mango     | 3417            | 118.82                 |
-| Nar       | 3302            | 96.51                  |
-| Ngambay   | 5628            | 143.57                 |
-| Ngam      | 610             | 24.18                  |
-| Sar       | 3488            | 109.98                 |
-| **Total** | **37392**       | **1142.4**             |
-
-: Version de mars 2025 : 12 langues. Total vérifié : 1 142,4 minutes, soit 19 h 02 min 24 s. {.striped .hover}
-
-Nous avions alors au total **37 392 segments audio**, soit **1 142,4 minutes**, soit **19 h 02 min 24 s** d'audios enregistrées sur ces 12 langues.
+- **Un ensemble compact et très documenté.** Les langues sara forment un groupe de parlers nombreux, tardivement diversifiés et peu différenciés, dans le sud du Tchad et le nord de la Centrafrique (Boyeldieu 2006). Elles sont les mieux documentées de leur famille.
+- **Une famille, un rattachement discuté.** Elles appartiennent au groupe sara-bongo-baguirmien (une quarantaine de langues, cinq pays), au sein du soudanique central, lui-même rattaché au nilo-saharien : un rattachement que les sources notent d'un point d'interrogation.
+- **Plusieurs classifications cohabitent.** Keegan distingue des sara occidentales, centrales et orientales ; Boyeldieu, un « sara central » et un « sara périphérique ». « Sara », « kaba » et « central » ne désignent pas les mêmes ensembles selon les auteurs.
+- **Le ton et la nasalité structurent ces langues.** Le ngambay a trois tons ; les langues sara « centrales » sont les seules de leur groupe à avoir des voyelles nasales (Boyeldieu 2022).
+- **Les chiffres divergent.** Pour le seul ngambay, les estimations de locuteurs vont de 750 000 à 1,38 million selon la source et la date.
+- **Notre corpus s'appuie sur ce travail.** Ses seize langues recouvrent les trois sous-groupes de Keegan, deux langues sara-kaba et le bagirmi.
 :::
 
-A travers ces 35 heures, nous pourrons d'ores et déjà, affiner (fine-tuning) les modèles pré entrainés [**Wav2vec**](https://arxiv.org/abs/1904.05862 "Article scientifique de Wav2vec") et [**Whisper**](https://cdn.openai.com/papers/whisper.pdf "Article Whisper for OpenAI"). Nous testons ces données sur ces deux modèles et d'en choisir, après évaluation, le meilleur pour un déploiement et ouverture à la communauté. Donc, nous nous sommes engagés dans le développement d'un seul système de reconnaissance automatique de la parole (ASR) et d'un système de synthèse vocale (TTS). Il est évident de combiner ces langues de la même famille, où il existe des legères variations phonétiques et syntaxiques, dans un seul gros système. Pour faire, **tout le travail de ce projet, dans ces cas d'applications, se base sur le pipeline suivant :**
+## Des dictionnaires écrits à N'Djaména, l'été
 
-::: {.kn-note .kn-note--warn}
-<span class="kn-note__label">Figure manquante</span>
-La figure originale du pipeline (`images/ASR - TTS - Kalam-na.jpg`) n'est pas présente dans le dépôt : le lien était rompu. Un schéma reconstitué d'après le texte est disponible sur la page [Méthodes et modèles](../modelisation_language.qmd#chaîne-de-traitement). Si le fichier original est retrouvé, il doit le remplacer ici.
-:::
+Une grande partie de ce que l'on sait aujourd'hui du vocabulaire des langues sara a été recueillie à N'Djaména, l'été, entre 2010 et 2015, à deux voix. Celle du linguiste John M. Keegan, et celle d'un locuteur. Gotengaye Constant pour le sar, plus de 3 050 mots. Kodé Koutou pour le na, plus de 3 180. Mahamat Idriss Djibrine pour le bagirmi, plus de 2 430. Ngaradoumbay Clément et Nadjirisengar Moïse pour le gulay. Yankingaye Djibaïngaye pour le ngam, au cours de l'été 2015 (Keegan, *Sara Bagirmi Languages Project*).
 
-[**Wav2Vec 2 et Whisper : deux approches**]{.underline} :
+Ces lexiques reposent eux-mêmes sur un travail plus ancien, mené à Sarh : celui du Centre d'Études Linguistiques du Collège Charles-Lwanga, qui a publié dès les années 1970 des lexiques ngambay, bedjond, kaba, sar. Et au-dessus d'eux, une couche comparative : celle du Lexique comparatif historique des langues sara-bongo-baguirmiennes de Pascal Boyeldieu, Pierre Nougayrol et Pierre Palayer (LLACAN, CNRS), mis en ligne en 2006.
 
-| **Caractéristique** | **Wav2Vec 2** | **Whisper** |
-|------------------------|------------------------|------------------------|
-| **Type d’apprentissage** | Auto-supervisé | Supervisé |
-| **Besoin de labels** | Non (*pré-entraînement*), Oui (f*ine-tuning*) | Oui |
-| **Architecture** | CNN + Transformer | CNN + Transformer encodeur-décodeur |
-| **Masquage du signal** | Oui | Non |
-| **Tâches** | Reconnaissance vocale (ASR) | ASR, traduction, détection de langue |
-| **Multilingue** | Possible avec fine-tuning | Oui (natif) |
+Cet article rassemble ces travaux. Il répond à quatre questions : de quoi parle-t-on quand on dit « langues sara » ? comment sont-elles classées, et où les auteurs divergent-ils ? que dit-on de leurs sons, de leurs tons et de leur grammaire ? et que contient, par rapport à ce paysage, le corpus que nous constituons ? Quand les sources se contredisent, nous le disons, avec le nom de l'auteur et la date.
 
-::: callout-tip
-Nous sommes persuadés que ceci permettra à la communauté de développer des solutions éducatives et répondre aux défis que notre pays fait face à travers notre modèle que nous envisageons d'ouvrir certains de ses caractéristiques en *open source*.
+## De quoi parle-t-on ?
 
-Nous comptons sur vous pour une meilleure contribution et amélioration.
-:::
+### Des poupées russes
 
-**Onde d'un audio Bebote**
+« Langues sara » est le nom d'un étage dans un empilement de groupes plus ou moins larges. Voici l'empilement tel que le décrivent les sources.
 
-![Onde d'un enregistrement bebote de 1,52 seconde.](../images/audio%20analyse%20visuelle%20onde.png){fig-alt="Représentation de l'amplitude d'un enregistrement bebote au cours du temps, sur 1,52 seconde."}
+| Niveau | Ce qu'il regroupe | Source |
+|:---|:---|:---|
+| Nilo-saharien (?) | Une grande famille proposée par Greenberg ; sa validité comme unité est discutée | Glottolog et Wikipédia la notent « Nilo-Saharan? » |
+| Soudanique central | Un ensemble cohérent identifié par Greenberg en 1963, dont les langues sara-bongo-baguirmiennes forment la branche de loin la plus ramifiée | Blench (2017), d'après Boyeldieu (2004) |
+| Sara-bongo-baguirmien (SBB) | Une quarantaine de langues réparties entre le Soudan du Sud, le Soudan, le Tchad, la RCA et la RDC | Boyeldieu (2016) |
+| Langues SBB « occidentales » | Toutes les langues SBB sauf le groupe modo-beli-baka et le bongo, caractérisées par l'apparition d'un troisième registre de ton | Boyeldieu (2006) |
+| Sara | Un ensemble de parlers nombreux, tardivement diversifiés et peu différenciés, dans les bassins du Chari et du Logone | Boyeldieu (2006) |
 
-Nous utilisons le pipeline suivant dans toutes nos applications de modèles ASR et TTS dans ce projet `Kalam-na`.
+: Les langues sara dans l'arbre des langues d'Afrique centrale. Le sens exact de « sara » varie selon les auteurs : voir ci-dessous.
 
+Boyeldieu précise que les langues SBB se situent dans la zone de contact des trois grandes familles de Greenberg (1963) : afro-asiatique, niger-congo et nilo-saharienne. Les groupes de l'ouest, dont les « Sara » du Tchad, sont pour la plupart nombreux et importants ; les communautés du Soudan, du nord-est de la RCA et des abords de l'Oubangui n'atteignent guère que quelques milliers de personnes (Boyeldieu 2006).
 
-**Taux d'erreur de mots (WER)**
+### Trois façons de dire « sara »
 
-Le WER est une mesure permettant d'évaluer les performances des modèles ASR. Il permet de mesurer la proximité d'une prédiction textuelle avec une référence textuelle. Sa formule de mesure est la suivante : $$
-\text{WER} = \frac{S + D + I}{N}
-$$
+Dans les sources, le mot « sara » recouvre au moins quatre réalités.
 
-où :
+| Usage | Ce que « sara » recouvre | Auteur |
+|:---|:---|:---|
+| Sens historique large | Le groupe *SARA de Boyeldieu : un « sara central » (sar, mbay, ngambay, bedjond, kaba de Paoua) et un « sara périphérique » (ndoka, wad, bagiro, na, tiye, kulfa, simé, dem). Les parlers du nord (bulala, beraku, kenga, barma) y occupent une position indécise | Boyeldieu (2006) |
+| « Sara proper » | Environ 18 langues et dialectes : daba, gor, gulay, horo (éteint), kaba, laka, mango, murum, mbay, nangnda (qui inclut le bebote, le bejonde, le maguer, le pen et le yom), nar, ngam, ngambay, sar | Keegan |
+| Sara-kaba | Cinq langues : kaba na, kaba deme, kulfa, sara dunjo, sara kaba. Ethnologue les range parmi les langues « sara proper » ; Keegan estime que c'est donner une fausse impression de proximité | Keegan |
+| Ethnonyme | Un groupe de populations, dont la part dans la population du Tchad varie selon la source | Leclerc ; CIA |
 
--   ( S ) : nombre d'erreurs de substitution
--   ( D ) : nombre d'erreurs de suppression
--   ( I ) : nombre d'erreurs d'insertion
--   ( N ) : nombre total de mots dans la référence
+: Quatre emplois de « sara ». Aucun n'est faux ; ils ne désignent pas la même chose.
 
-Il enregistre trois types d'erreurs :
+Les mots « sara » et « kaba » sont d'ailleurs génériques et souvent interchangeables, au point de ne pas correspondre aux branches arbitrairement nommées de la classification : le kabba et le kabba laka sont des langues sara, et plusieurs langues kaba portent aussi les noms « kaba », « sara » et « kaba sara » (Wikipédia, « Kaba languages »).
 
--   **Substitutions (S)** : une erreur de substitution est enregistrée lorsque la prédiction contient un mot différent du mot analogue de la référence. Par exemple, cela se produit lorsque la prédiction orthographie mal un mot de la référence
--   **Suppressions (D)** : une erreur de suppression est enregistrée lorsqu'un mot présent dans la référence est absent de la prédiction
--   **Insertions (I)** : une erreur d'insertion est enregistrée lorsque la prédiction contient un mot qui n'est pas présent dans la référence
+### Pièges de noms
 
-::: {.kn-note .kn-note--warn}
-<span class="kn-note__label">Correction</span>
-Les définitions de la suppression et de l'insertion étaient interverties dans la première version de cet article. Elles sont rétablies ci-dessus conformément à la définition standard du WER, cohérente avec la formule donnée.
-:::
+Quelques homonymies à connaître avant de lire n'importe quelle source.
 
+- **Na et Nar.** Le *na* (kaba na, sara kaba na) est une langue sara-kaba parlée autour de Kyabé ; le *nar* est une langue sara orientale parlée entre Koumra et Sar. Ce sont deux langues distinctes dans le *Sara Bagirmi Languages Project*, alors que « Kaba Nar » est parfois donné comme autre nom du kaba na (Wikipédia, « Kaba languages »).
+- **Sar et Sarh.** Le *sar* (sara madjingay) est la langue de la ville de Sarh ; le même mot « sar » ne désigne pas le groupe « sara » (Wikipédia, « Sara languages »). Notons que la page de Keegan imprime pour le sar le code [bjv], qui est celui du bedjond ; le code du sar est [mwm].
+- **Bebote, bejond, nangnda.** Ethnologue considère le bebote comme un dialecte du bedjond ; Keegan regroupe sous « nangnda » le bebote, le bejonde, le maguer, le pen et le yom.
+- **Gulay, gula, parlers gula.** Le *gulay* est une langue sara ; le *gula* [glu], à ne pas confondre, est classé par Keegan parmi les langues bagirmi (environ 10 000 locuteurs au sud-ouest du lac Iro) ; les *parlers gula* étudiés par Nougayrol (1999) forment une branche à part des langues SBB occidentales.
+- **Laka et laga.** Même langue, deux graphies : [lap] dans la base de Keegan comme dans notre corpus.
+- **Kaba.** Le *kaba* [ksp] (« kabba ») est une langue sara occidentale ; il ne faut pas le confondre avec les langues sara-kaba. Dans la classification de Boyeldieu, la langue illustrée est le « kaba de Paoua ».
+- **Mbay.** Le *mbay* et le *ngambay* sont deux langues différentes. Elles sont parfois confondues dans les sources, par exemple quand on parle de « sara mbay » à propos du ngambay.
 
-## Les défis liés à cette analyse et rencontrés pendant la collecte 
+Les noms sont de vraies données de recherche, et pas un détail d'étiquetage : une confusion entre deux de ces langues peut mélanger deux communautés dans un même corpus. Nous y revenons dans l'article sur [les langues du Tchad](langues_tchadiennes.qmd).
 
-Les défis liés à cette étude des dialectes Sara sont le **manque de ressources linguistiques** (dictionnaires, bases de données existantes); la **difficulté d'accès aux locuteurs natifs** pour une collecte représentative; la **variabilité des dialectes** qui rend l'analyse plus complexe et la **limitations techniques** pour l'enregistrement et l'entraimement des modèles.
+## Les classifications
 
-### Complexité de collecte
+### La position dans la famille
 
-Cette phase est la plus complexe dans cette étude : comment peut-on collecter des données au moment où on a des linguistes agueris, ni une accessibilité aux personnes ressources  et une bonne référence des articles publiés dans la linguistique. 
-Plusieurs interrogations se sont surgis lorsqu'on a débuté avec ce projet.
+Pour Greenberg (1966), toutes les variétés sara sont des dialectes d'une même langue sara. Pour Tucker et Bryan (1966), elles forment un ensemble de plusieurs langues. Ce débat n'est pas clos, et il se retrouve aujourd'hui sous une autre forme, comme on le verra plus loin pour les parlers de la région de Doba.
 
+Pascal Boyeldieu, qui a consacré l'essentiel de sa carrière à ces langues, tient pour « bien établie » l'unité historique des langues SBB : elle repose sur de nombreuses correspondances phoniques, morphologiques et lexicales (Boyeldieu 2016). Cette unité interne ne dit pas encore si le soudanique central est lui-même une branche du nilo-saharien : c'est le point d'interrogation que portent Glottolog et Wikipédia.
 
+### L'arbre de Boyeldieu
 
-------------------------------------------------------------------------
+Boyeldieu (2000, 2006) propose une classification historique fondée sur la comparaison des systèmes de tons. Elle est la plus détaillée disponible.
 
-**AUTEUR :**
+- **\*SBB**, langue commune de toutes les langues sara-bongo-baguirmiennes, se divise en trois branches : le groupe modo-beli-baka, le bongo (langue unique) et l'ensemble des autres langues dites « occidentales ».
+- **\*OCC**, commun aux langues occidentales et caractérisé par l'apparition d'un troisième registre de ton, se divise en cinq rameaux : le yulu (langue unique), le groupe fer-gula koto, les autres parlers gula, le groupe nduga-luto, et l'ensemble des parlers « sara ».
+- **\*SARA** se divise en un ensemble de parlers nombreux, tardivement diversifiés et peu différenciés. On y distingue un **sara central** (sar, mbay, ngambay, bedjond, kaba de Paoua) et un **sara périphérique** (ndoka, wad, bagiro, na, tiye, kulfa, simé, dem). Les parlers septentrionaux (bulala, beraku, kenga, barma) occupent une situation « indécise ou ambivalente ».
 
-```{=html}
-<div style="display: flex; justify-content: flex-start; margin-bottom: 30px; max-width: 100%;">
-  <div style="display: flex; align-items: center; background-color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1), 0 6px 20px rgba(0,0,0,0.05); flex-wrap: wrap;">
-    <img src="../images/AbdelazizHaraneprofil.png" alt="Abdel-aziz Harane" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-right: 15px; border: 2px solid #4682B4; flex-shrink: 0;">
-    <div style="min-width: 200px;">
-    <h3 style="margin: 0; color: #333;">Abdel-aziz Harane Abounounou</h3>
-    <p style="margin: 5px 0 0 0; color: #666; font-style: italic;">Ingénieur en IA<br>Fondateur et Coordonnateur général, Chad AI Network</p>
-    </div>
-  </div>
-</div>
-```
+Boyeldieu invite lui-même à la prudence : cette présentation est « extrêmement schématique et relative ». On ne sait pas si la partition initiale en trois branches est simultanée ou si elle a d'abord été une division en deux.
 
-------------------------------------------------------------------------
+Sur cette base, il situe le foyer d'origine des langues SBB dans la région du Bahr el Ghazal, au sud-ouest du Soudan. Les langues occidentales se sont déplacées vers le nord-ouest et se sont différenciées dans le nord de l'actuelle RCA. Les langues sara ont poursuivi vers l'ouest et colonisé, dans une dernière étape, les bassins du Chari et du Logone, avec des avancées jusqu'au lac Fitri au nord et jusqu'à l'Oubangui au sud (Boyeldieu 2006). Le foyer du proto-sara proprement dit se trouverait dans le centre-sud du Tchad, le long de la frontière avec le nord-ouest de la RCA.
 
-{{< include ../_includes/partage.qmd >}}
+Cette classification est appuyée par des chiffres. Le *Lexique* compte 1 313 séries comparatives (état de novembre 2005), dont 233 indices de niveau *SARA et 39 propres au seul « sara central ». Ces dernières, note Boyeldieu, ne représentent qu'un échantillon du lexique de langues « à la fois très proches et généralement très bien documentées » comme le sar, le mbay, le ngambay, le bedjond et le kaba de Paoua.
+
+### Le découpage de Keegan
+
+John M. Keegan propose un autre découpage (surtout un large vocabulaire), fondé sur des traits de phonologie, de morphologie et de lexique.
+
+| Trait | Occidental (kaba, laka, ngambay) | Central (bebote, bejondo, gor, gulay, mango) | Oriental (daba, mbay, nar, ngam, sar) |
+|:---|:---|:---|:---|
+| « feu » | pòr | pòr | hòr |
+| Occlusives sourdes entre deux voyelles | Deviennent sonores | Restent sourdes | Restent sourdes |
+| Schwa comme phonème | Oui | Oui | Non |
+| Distinction de longueur vocalique | Non | Non | Oui (sauf en daba) |
+| « pied » | Un autre mot | njà | njà |
+| Pluriel du nom | Marque *je* (ton moyen) | Autre marqueur | Autre marqueur |
+
+: Quelques critères de Keegan pour distinguer trois sous-groupes de langues sara.
+
+Keegan est le premier à reconnaître que ce découpage est « loin d'être parfait ». Il est, pour l'essentiel, de nature négative : un groupe se définit par ce qu'il ne partage pas avec les autres. Le gulay a de nombreux traits lexicaux communs avec les langues orientales, alors que le mango présente des traits morphologiques communs avec les langues occidentales. Wikipédia relève que le gulay est rangé avec les langues orientales sur la base de la comparaison lexicale, alors qu'il se comporte plutôt comme une langue centrale sur le plan phonologique et morphologique.
+
+### Langue ou dialecte ?
+
+Le débat de Greenberg et de Tucker et Bryan n'est pas un souvenir. Keegan le décrit comme un piège pour les linguistes : si l'on retient pour critère les mille mots les plus courants, il faudrait conclure que toutes les langues sara forment un seul groupe dialectal ; mais quand on compare des dictionnaires plus grands, comme celui du sar et celui du mbay, moins de 50 % des mots sont des cognats. Il ajoute que, depuis une vingtaine d'années, un phénomène de fusion des langues s'observe dans les grandes villes, où l'on abandonne un vocabulaire précis au profit de formes simplifiées, reconnues par des locuteurs d'autres variétés. Le parti pris du projet est de considérer chaque forme de parole comme une langue jusqu'à ce qu'on ait assez de données pour démontrer le contraire.
+
+Le cas de la région de Doba est exemplaire. Le bedjond, le gor et le mango sont traditionnellement comptés comme trois langues, parce que trois groupes ethniques aux identités distinctes les parlent. Une enquête sociolinguistique de la SIL a pourtant conclu à un haut degré d'intelligibilité mutuelle, de sorte que, selon ce critère, ils constitueraient une seule langue _(Isaac et Johnson 2007 ; version française : Johnson 2001, SIL Tchad, N'Djaména-Moursal)_. Où s'arrête la langue, où commence le dialecte ? La réponse dépend de ce qu'on veut en faire.
+
+### Où se placent nos seize langues ?
+
+Notre corpus compte seize langues. Voici comment la littérature les situe, avec un ordre de grandeur de leurs locuteurs.
+
+| Langue | Groupe (Keegan) | Boyeldieu | Locuteurs (ordre de grandeur) | Corpus (durée) |
+|:---|:---|:---|:---|:---|
+| Ngambay | Occidental | Sara central | environ 1 million (Keegan) | 2 h 24 |
+| Kaba | Occidental | Sara central (kaba de Paoua) | 72 000 en RCA et 11 000 au Tchad | 1 817 · 1 h 24 |
+| Laka | Occidental | — | environ 55 000 | 1 h 27 |
+| Bebote | Central | — | pas de chiffre séparé (dialecte du bedjond selon Ethnologue) | 1 h 08 |
+| Nangnda (bedjond) | Central | Sara central | 36 000 (1969, Caprile et Fédry) | 0 h 38 |
+| Gor | Central | Sara centrale (2022) | 87 000 (Lewis 2009, d'après Keegan) | 1 h 33 |
+| Gulay | Central (lexique oriental) | Sara centrale (2022) | 163 000 (1993) ; 250 000 (recensement de 2009) | 3 446 · 2 h 01 |
+| Mango | Central | Sara centrale (2022) | environ 52 000 (2006) | 1 h 59 |
+| Mbay | Oriental | Sara central | environ 80 000 au Tchad, 8 300 en RCA | 5 h 34 |
+| Sar | Oriental | Sara central | 183 000 (1993) | 3 h 53 |
+| Nar | Oriental | — | environ 32 000 (dialecte du sar selon Ethnologue) | 1 h 37 |
+| Ngam | Oriental | — | 43 000 au Tchad (1993), 18 000 en RCA | 1 h 43 |
+| Daba | Oriental | Sara centrale (2022) | environ 40 000, surtout en RCA | 1 h 07 |
+| Kaba na | Sara-kaba | Sara périphérique (na) | 35 000 (1993) | 4 h 00 |
+| Kulfa | Sara-kaba | Sara périphérique | 7 300 (1993) | 1 h 23 |
+| Bagirmi | Groupe bagirmi | Parler septentrional (barma) | 44 000 (1993) | 3 h 28 |
+
+: Les seize langues du corpus Kalam-na dans la littérature. « — » : la langue n'est pas traitée dans le *Lexique* de 2006 ni dans l'article de 2022. Les chiffres de locuteurs sont anciens, de dates et de sources variées : ce sont des ordres de grandeur, pas des mesures.

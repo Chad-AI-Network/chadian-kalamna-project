@@ -1,9 +1,10 @@
 # ==========================================================================
-# Kalam-na — données de la page Recherche (recherche.qmd)
+# Kalam-na ... données de la page Recherche (recherche.qmd)
 # --------------------------------------------------------------------------
 # Ce fichier est la SEULE source des sections « Axes de recherche »,
 # « Projets et travaux » et « Publications et contributions ».
 #
+# Pour chaque projet ou contribution, on ne met ici que ce qui existe et se vérifie.
 # Règles éditoriales (pour chaque ajout) :
 #   - texte brut uniquement (pas de HTML ni de Markdown dans les valeurs) ;
 #   - « resultats » ne contient que ce qui existe et se vérifie ;
@@ -31,7 +32,7 @@
 # Les textes des en-têtes de section sont les blocs « type: texte ».
 # ==========================================================================
 
-# ------------------------------------------------------------------ textes
+# -------- textes...
 - type: texte
   id: projets-chapo
   title: "Chapô de la section Projets"
@@ -47,7 +48,7 @@
     Aucun de ces articles n'a encore de DOI ni de version évaluée par les
     pairs.
 
-# -------------------------------------------------------------------- axes
+#---------------------- axes
 - type: axe
   id: parole
   picto: micro
@@ -101,7 +102,7 @@
     Documentation linguistique, phonologie, morphologie, systèmes d'écriture,
     constitution et structuration de corpus.
 
-# ----------------------------------------------------------------- projets
+#---------------- projets
 - type: projet
   id: corpus-sara
   title: "Corpus de parole des langues sara"
@@ -171,7 +172,7 @@
       url: "langues/sar.html"
     - genre: "Dépôt"
       texte: "Corpus-Chadian-Languages sur GitHub"
-      url: "https://github.com/abdelazizharane/Corpus-Chadian-Languages/"
+      url: "https://github.com/Chad-AI-Network/Corpus-Chadian-Languages"
 
 - type: projet
   id: corpus-traduction-sara
@@ -379,7 +380,7 @@
       - {nom: "Autres", valeur: 3}
     lignes:
       - label: "État"
-        puces: ["17 documentées", "16 avec corpus audio et de traduction"]
+        puces: ["20 documentées", "16 avec corpus audio et de traduction"]
   liens:
     - genre: "Catalogue"
       texte: "Les langues du Tchad"

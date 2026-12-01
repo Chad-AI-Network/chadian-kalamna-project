@@ -1,0 +1,236 @@
+---
+title: "Collecte des données sur les langues tchadiennes"
+subtitle: "Plateforme Kalam-na Voice, terrain, anonymisation et stockage"
+author: "Abdel-aziz Harane"
+date: "2025-02-12"
+date-modified: "2026-11-29"
+categories: [Données, Article]
+
+draft: true
+couverture: "assets/img/mosaique/couv-collecte.svg"
+image: "../assets/img/partage/couv-collecte.png"
+description: >-
+  Comment nous collectons la parole et les textes des langues tchadiennes :
+  par la plateforme Kalam-na Voice, sur place avec les communautés, et à partir
+  de sources écrites obtenues avec accord. Consentement, anonymisation, outils
+  ouverts (ELAN, FLEx, SayMore) et stockage d'abord en local.
+toc: true
+toc-title: "Sur cette page"
+# mise à true quand les fichiers existent (voir les sections Kalam-na Voice).
+kv_captures: false
+kv_video: false
+---
+
+::: {.kn-bref}
+En bref
+
+- **Trois voies, un même socle.** La plateforme Kalam-na Voice, la collecte sur place avec les communautés et les sources écrites obtenues avec accord reposent sur les mêmes règles : consentement explicite, autorité de la communauté, bénéfice collectif.
+- **Kalam-na Voice** recueille de la parole spontanée : récits, questions-réponses, sujets de la vie quotidienne, de quelques secondes à plusieurs minutes, avec le consentement explicite du participant.
+- **Sur place**, nous travaillons avec un formulaire de consentement bilingue accompagné d'un script oral, et nous annotons avec des outils ouverts : ELAN pour le signal, FLEx pour le lexique et les textes, SayMore pour les sessions.
+- **Une voix n'est jamais tout à fait anonyme.** Nous séparons l'identité du contenu, nous réduisons les métadonnées et nous contrôlons l'accès, plutôt que de prétendre rendre le signal irreconnaissable.
+- **Le stockage commence en local.** La copie de référence est sur disque, sous notre contrôle. Le nuage sert au calcul, pas à l'archivage.
+:::
+
+## Quand la parole commence par une salutation
+
+Ce que les gens nous confient commence presque toujours par quelqu'un qu'on salue. Dans nos enregistrements zaghawa, près de la moitié s'ouvrent par des nouvelles demandées aux uns et aux autres, et par des noms que l'on appelle. C'est de la langue vivante, et c'est exactement ce dont un modèle de parole a besoin.
+
+C'est aussi ce qui rend l'anonymisation d'un corpus de parole difficile. Le nom de la tante, du frère, du village n'est pas dans un tableau de métadonnées que l'on peut effacer : il est dans le signal même, avec la voix de la personne qui parle. Une collecte de données sur les langues tchadiennes n'est donc pas seulement un problème d'ingénierie. C'est d'abord un accord passé avec des personnes.
+
+Cet article décrit comment nous collectons, avec quels outils, où nous gardons les données et comment nous protégeons ceux qui nous les confient. Il décrit nos règles. Il ne les présente pas comme parfaites : la dernière section dit ce qui reste à consolider.
+
+## Ce qui nous guide
+
+Nekoto et ses coauteurs (2020), dans une étude sur la traduction automatique de langues africaines menée avec des dizaines de contributeurs, rappellent que le manque de ressources d'une langue ne se réduit pas à un manque de données : il reflète des problèmes plus larges de la société. Nous en tirons une règle : on ne collecte pas des données *sur* une communauté, on travaille *avec* elle.
+
+Nous nous appuyons sur deux ensembles de principes. Les principes FAIR (Wilkinson et al. 2016) demandent que les données soient faciles à trouver, accessibles, interopérables et réutilisables. Ils parlent des données. Les principes CARE (Carroll et al. 2020) parlent des personnes : bénéfice collectif, autorité de contrôle, responsabilité, éthique. Ils ont été formulés pour les peuples autochtones ; leur application au Tchad est une adaptation, pas une transposition, et nous la faisons en connaissance de cause.
+
+| Principe | Ce qu'il change en pratique |
+|:---|:---|
+| **Éthique** : consentement libre et informé | Avant tout enregistrement, la personne sait à quoi servira sa voix, peut refuser et peut se retirer. Le consentement est écrit, avec un script oral pour qui ne lit pas. |
+| **Autorité de contrôle** : la communauté décide | Une communauté garde l'autorité sur sa langue. Pour le zaghawa, l'autorité sur l'écriture erfé appartient à la communauté elle-même ; les transcriptions sont préparées avec des linguistes et des membres de la communauté. |
+| **Bénéfice collectif** : les données servent ceux qui les donnent | Nous visons des applications utiles aux locuteurs eux-mêmes, par exemple des outils qui servent automatiquement les locuteurs zaghawa. |
+| **Responsabilité** : rendre des comptes | Nous documentons ce que contient chaque jeu de données, d'où il vient et qui y a accès. |
+
+: Quatre principes et leur traduction en règles de travail.
+
+## Trois voies de collecte
+
+| Voie | Ce qu'on y recueille | Particularité |
+|:---|:---|:---|
+| **Kalam-na Voice** (plateforme) | Parole spontanée enregistrée par les participants, de quelques secondes à plusieurs minutes | Participation à grande échelle, consentement explicite avant l'enregistrement ; vise les 126 langues du Tchad |
+| **Sur place** (communautés) | Enregistrements de sessions, listes de mots, textes, récits ; transcription et traduction | Présence de l'équipe, travail avec les locuteurs de référence, annotation dans ELAN et FLEx |
+| **Sources écrites** (avec accord) | Textes, vocabulaires, grammaires, textes religieux | Accord de l'ayant droit obtenu avant l'exploitation ; extraction et mise en forme par scripts |
+
+: Les trois voies de collecte de Kalam-na.
+
+
+## Kalam-na Voice
+
+Kalam-na Voice est notre plateforme de collecte participative de parole. Son ambition est de couvrir les 126 langues du Tchad. Un participant y enregistre sa voix sur des sujets de la vie quotidienne : une prise de parole peut durer de quelques secondes à plusieurs minutes, et ce que nous demandons est de la parole spontanée, des récits, des questions et des réponses, pas des listes de mots lues à voix haute. Le consentement explicite du participant précède tout enregistrement.
+
+Pourquoi une plateforme ? Parce qu'elle permet de rejoindre des locuteurs que l'équipe ne peut pas visiter, à l'heure et à l'endroit qu'ils choisissent, et d'obtenir de la parole naturelle à une échelle qu'une mission de terrain n'atteint pas. Pour le zaghawa, la collecte rassemble des enregistrements de plusieurs centaines de locuteurs, dans lesquels les salutations et les noms appelés sont fréquents.
+
+Ce qu'elle ne remplace pas : le travail avec les communautés. Une plateforme recueille de la parole. Elle ne décide pas d'une orthographe, elle ne transcrit pas dans l'écriture que la communauté reconnaît, elle ne vérifie pas qu'un récit a été bien compris. C'est le rôle de la collecte sur place.
+
+::: {.content-visible when-meta="kv_captures"}
+
+<!--les légendes ci-dessous décrivent les écrans attendusde notre kalm voice... -->
+
+![Accueil : le participant choisit sa langue.](../images/kalam-voice/01-accueil.png){#fig-voice-accueil fig-alt="Écran d'accueil de Kalam-na Voice, avec le choix de la langue."}
+
+![Consentement : lu et accepté avant tout enregistrement.](../images/kalam-voice/02-consentement.png){#fig-voice-consentement fig-alt="Écran de consentement de Kalam-na Voice, présenté avant tout enregistrement."}
+
+![Enregistrement : une consigne, puis une prise de parole de quelques secondes à plusieurs minutes.](../images/kalam-voice/03-enregistrement.png){#fig-voice-enregistrement fig-alt="Écran d'enregistrement de Kalam-na Voice, avec la consigne et le bouton d'enregistrement."}
+
+![Réécoute et envoi de l'enregistrement.](../images/kalam-voice/04-envoi.png){#fig-voice-envoi fig-alt="Écran de réécoute et d'envoi de l'enregistrement dans Kalam-na Voice."}
+
+:::
+
+::: {.content-visible when-meta="kv_video"}
+
+### Voir Kalam-na Voice en action
+
+<!--demo video of kalamna voice -->
+
+{{< video https://www.youtube.com/embed/ID_DE_LA_VIDEO title="Démonstration de Kalam-na Voice" aspect-ratio="16x9" >}}
+
+:::
+
+## Sur place, avec les communautés
+
+La collecte sur place suit cinq temps. Les instruments (formulaire de consentement bilingue avec script oral, gabarit d'annotation ELAN à six niveaux, cadre de gouvernance des données en douze parties) ont été conçus dans le cadre du projet Kala-na, qui documente quatre langues gravement menacées le long du Corridor du Chari.
+
+<!-- À CONFIRMER : cette séquence est la formulation de notre procédure ; ajuster les étapes et les mots aux pratiques réelles de l'équipe. -->
+
+1. **L'accord de la communauté, d'abord.** Avant de sortir un micro, nous expliquons le projet et ce qu'il deviendra aux voies propres à chaque communauté : autorités coutumières, associations de locuteurs, locuteurs de référence. Sans accord de la communauté, il n'y a pas de collecte.
+2. **Le consentement, en deux langues.** Le formulaire est bilingue. Un script oral permet de le présenter à voix haute à celles et ceux qui ne lisent pas : la personne entend, comprend, pose ses questions, puis accepte ou refuse. Elle sait qu'elle peut se retirer.
+3. **L'enregistrement.** Le matériel est simple, l'endroit calme, la séance préparée avec le locuteur de référence. Nous recueillons de la parole spontanée (récits, conversations, savoirs du quotidien) avant les listes de mots, parce que c'est dans les récits que vivent les tons, les formes verbales et les salutations.
+4. **La transcription et la traduction, avec la communauté.** Les sessions sont gérées dans SayMore, annotées dans ELAN et leur lexique dans FLEx. Le choix de l'orthographe appartient à la communauté, pas à l'équipe.
+5. **La restitution.** Ce que nous produisons revient aux personnes qui nous l'ont confié : explication de ce que deviennent les enregistrements, accès aux résultats, applications utiles à la langue.
+
+Un exemple de ce que cela donne : pour les seize variétés sara, les données sont toutes organisées en un fichier CSV par variété (texte d'origine, audio, traduction), avec un dossier audio par variété. Les noms des fichiers audio indiquent la langue, jamais le locuteur ni la session. L'organisation des fichiers est déjà une première mesure d'anonymisation. Les chiffres complets sont dans notre article sur [l'état du corpus sara](etat_du_corpus_sara.qmd).
+
+## Les outils ouverts
+
+Nous travaillons avec des outils libres ou ouverts, pour trois raisons. Leurs formats se lisent sans le logiciel (XML, texte), ce qui protège les données d'un logiciel qui disparaît (Bird et Simons 2003). Ils sont gratuits. Et ils sont ceux des archives de langues, ce qui facilite un dépôt futur.
+
+| Outil | Ce que nous en faisons | Ce qu'il faut savoir |
+|:---|:---|:---|
+| **ELAN** | Annoter l'audio et la vidéo sur plusieurs niveaux (*tiers*) alignés sur le temps : transcription, traduction, notes. Notre gabarit à six niveaux garantit que chaque session est annotée de la même façon | Développé à l'Institut Max Planck de psycholinguistique (The Language Archive), libre et ouvert, sous Windows, macOS et Linux. Les fichiers .eaf sont du XML ; l'export se fait en texte tabulé ou en TextGrid de Praat |
+| **FLEx** (FieldWorks Language Explorer) | Construire le lexique et gloser des textes (présentation interlinéaire, analyse des morphèmes) | Libre et ouvert (SIL), disponible sous Windows et Linux. Échange des textes interlinéaires avec ELAN |
+| **SayMore** | Gérer les sessions et leurs métadonnées, produire une première transcription et une première traduction | Outil de SIL, pensé pour se combiner avec FLEx : la transcription de SayMore peut être reprise dans FLEx pour une annotation plus fine |
+| **CSV et dossiers audio** | Préparer les jeux de travail pour l'entraînement : texte d'origine, audio, traduction | Format dérivé, pas une archive : les colonnes utiles à chaque tâche sont extraites des originaux |
+
+: Les outils de documentation et de préparation que nous utilisons (Sloetjes et al. 2011 ; manuel d'ELAN, version 6.3).
+
+Entre le terrain et le modèle, un même chemin.
+
+```{mermaid}
+%%| fig-cap: "Du terrain au modèle : la copie de référence n'est jamais modifiée."
+flowchart LR
+  A["Collecte<br/>plateforme · terrain · sources"] --> B["Copie de référence<br/>disque local"]
+  B --> C["Annotation<br/>ELAN · FLEx · SayMore"]
+  C --> D["Pseudonymisation<br/>et contrôle des métadonnées"]
+  D --> E["Jeu de travail<br/>CSV + audio"]
+  E --> F["Entraînement<br/>et évaluation"]
+  F --> G["Retour aux communautés<br/>applications · résultats"]
+```
+
+Le principe est celui de la documentation linguistique : conserver d'abord un enregistrement primaire durable et réutilisable, et ne produire les analyses et les jeux d'entraînement qu'à partir de lui (Himmelmann 1998).
+
+## Le stockage commence en local
+
+La copie de référence de toutes nos données, quelle que soit la voie de collecte, est sur disque local. Les raisons sont simples : le contrôle, la sobriété et l'absence de tiers entre nous et les personnes qui nous ont fait confiance. Le nuage n'intervient que pour le calcul : pour entraîner un modèle, nous envoyons sur un service de calcul une copie de travail nettoyée, pas l'archive.
+
+<!-- À CONFIRMER : ces règles sont notre formulation des principes ; ajuster à l'organisation réelle des disques et des sauvegardes. -->
+
+| Règle | Pourquoi |
+|:---|:---|
+| **Trois copies sur deux supports différents, dont une hors du lieu de travail** (règle dite « 3-2-1 ») | Un disque tombe en panne, un local peut être endommagé ; une collecte ne se refait pas |
+| **Originaux en lecture seule** | Tout traitement se fait sur des copies, jamais sur l'original |
+| **Empreinte numérique** (SHA-256) calculée à l'entrée de chaque fichier et vérifiée à chaque copie | Détecter une corruption silencieuse avant qu'elle n'atteigne un modèle |
+| **Noms de fichiers sans donnée personnelle** | Langue ou variété et identifiant numérique, jamais le nom du locuteur |
+| **Journal des modifications** | Savoir qui a changé quoi, quand, et pouvoir revenir en arrière |
+| **Données personnelles à part, chiffrées** | Formulaires de consentement et table de correspondance sur un support distinct, jamais dans le dossier du corpus |
+
+: Règles de stockage.
+
+Côté formats, nous gardons les originaux tels qu'ils sont reçus, par exemple les fichiers .ogg de la plateforme. Les jeux de travail sont dérivés : pour les langues sara, les audios sont convertis en WAV, 16 bits, un seul canal.
+
+## Anonymisation
+
+### Une voix n'est jamais tout à fait anonyme
+
+Anonymiser un texte, c'est retirer des noms. Anonymiser de la parole est plus difficile : la voix identifie, et le contenu parlé identifie aussi. Nous partons donc d'un constat honnête : nous ne promettons pas une anonymisation irréversible. Nous nous engageons à réduire ce qui identifie, à séparer l'identité du contenu et à contrôler qui accède à quoi. Et nous le disons aux participants.
+
+::: {.kn-note}
+<span class="kn-note__label">Cadre légal</span>
+Au Tchad, la protection des données personnelles relève de la loi n° 007/PR/2015 du 10 février 2015, complétée par le décret n° 075/PR/2019 du 21 janvier 2019 ; l'autorité de contrôle est l'ANSICE, selon les sources que nous avons consultées. Nous citons ce cadre pour situer notre démarche : ce n'est ni un avis juridique ni une attestation de conformité. Une relecture par un juriste fait partie de nos chantiers.
+:::
+
+### Ce qui identifie, et ce que nous en faisons
+
+<!-- À CONFIRMER : ces règles sont notre formulation des principes d'anonymisation ; corriger ce qui ne correspond pas à la pratique de l'équipe. -->
+
+| Ce qui peut identifier | Où cela se trouve | Notre règle |
+|:---|:---|:---|
+| **La voix** | Le signal audio | Traitée comme une donnée personnelle. L'audio brut n'est diffusé qu'avec l'accord de la personne et de sa communauté |
+| **Le nom et les coordonnées** | Formulaires de consentement, fiches | Conservés à part, avec une table de correspondance hors du jeu de données ; le corpus ne contient qu'un identifiant |
+| **Les noms de fichiers et dossiers** | L'arborescence | Langue ou variété seulement, jamais le locuteur ni la session |
+| **Les métadonnées** | Fichiers CSV, fiches de session | Conservées seulement si elles servent une analyse annoncée ; âge en tranches plutôt qu'en années, lieu à grande échelle plutôt qu'au village |
+| **Les noms cités dans la parole** | Audio et transcription | Repérés et traités avant toute diffusion |
+| **Les lieux, les événements** | Le récit lui-même | Même règle : une anecdote précise peut identifier sans nommer |
+
+: Ce qui identifie et nos règles de traitement.
+
+### Le contenu parlé
+
+Les noms cités dans les salutations sont l'exemple parfait. Ils font partie de la langue, et un modèle de parole a besoin de les entendre. Ils désignent aussi des personnes qui n'ont, elles, rien signé. Nous distinguons deux usages. Pour l'entraînement interne, la décision de garder ou de masquer revient à la communauté et elle est documentée. Pour toute diffusion publique (jeu de données, extrait audio, démonstration), les noms de personnes sont masqués ou retirés.
+
+### Tout le monde n'a pas accès à tout
+
+| Niveau | Contenu | Qui y accède |
+|:---|:---|:---|
+| 1 | Données brutes, formulaires, table de correspondance | Équipe restreinte |
+| 2 | Jeux de travail dérivés (CSV et audio) | Équipe de recherche et partenaires, sous accord écrit |
+| 3 | Sorties publiques : modèles, démonstrations, jeux validés | Public, après examen avec la communauté concernée |
+
+: Trois niveaux d'accès.
+
+### Le droit de se retirer, et sa limite
+
+Un participant peut retirer son consentement. Nous retirons alors ses enregistrements de tous les jeux et de tous les entraînements à venir. Il faut en dire la limite : un modèle déjà entraîné ne « désapprend » pas une voix en particulier. C'est pourquoi nous gardons trace de la version du jeu de données utilisée pour chaque modèle, afin de savoir précisément ce qui est concerné.
+
+### Pourquoi pas la conversion de voix ?
+
+Des techniques déforment la voix pour masquer le locuteur. Nous n'en faisons pas notre méthode principale pour une raison propre à nos langues : le ton, qui distingue des mots, repose sur la hauteur de la voix, et une transformation qui la modifie risque de l'abîmer. C'est une hypothèse à tester, pas un résultat mesuré chez nous. Notre article sur [le ton](ton_et_reconnaissance.qmd) dit pourquoi cela compte.
+
+## Rendre aux communautés
+
+Une collecte qui ne rend rien ne se justifie pas. Pour nous, le bénéfice se mesure à ce qui revient aux locuteurs : des applications qui servent leur langue, comme un assistant hors ligne pour les variétés sara ou des outils pour les locuteurs zaghawa ; des résultats expliqués dans des mots accessibles ; et, quand la communauté le souhaite, un accès à ses propres enregistrements.
+
+## Ce qui reste à consolider
+
+Nous ne présentons pas ces règles comme achevées. Les chantiers ouverts :
+
+- **Une fiche par jeu de données.** Un document public décrivant, pour chaque langue, ce que contient le jeu, comment il a été recueilli, qui y a consenti et ce qui est exclu (Gebru et al. 2021 ; Bender et Friedman 2018).
+- **Une politique d'accès écrite et publiée**, et pas seulement appliquée.
+- **Une procédure de retrait** détaillée, avec la traçabilité par version de modèle.
+- **Une règle commune pour les noms propres dans la parole**, validée avec les communautés.
+- **Une relecture indépendante**, juridique et éthique.
+- **L'étude d'un dépôt dans une archive de langues**, pour les originaux, avec des conditions d'accès fixées par les communautés.
+
+## Références
+
+- Bender, E. M., Friedman, B. (2018). *Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science.* TACL 6 : 587-604.
+- Bird, S., Simons, G. (2003). *Seven Dimensions of Portability for Language Documentation and Description.* Language 79(3) : 557-582.
+- Carroll, S. R., Garba, I., Figueroa-Rodríguez, O. L., et al. (2020). *The CARE Principles for Indigenous Data Governance.* Data Science Journal 19(1), 43. doi:10.5334/dsj-2020-043.
+- Gebru, T., Morgenstern, J., Vecchione, B., et al. (2021). *Datasheets for Datasets.* Communications of the ACM 64(12) : 86-92.
+- Himmelmann, N. P. (1998). *Documentary and Descriptive Linguistics.* Linguistics 36(1) : 161-195.
+- Nekoto, W., Marivate, V., Matsila, T., et al. (2020). *Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages.* Findings of EMNLP 2020, p. 2144-2160. doi:10.18653/v1/2020.findings-emnlp.195.
+- Sloetjes, H., Wittenburg, P., Somasundaram, A. (2011). *ELAN: Aspects of Interoperability and Functionality.* Interspeech 2011.
+- The Language Archive, Max Planck Institute for Psycholinguistics. *ELAN Linguistic Annotator, manuel, version 6.3 (2022).* <https://archive.mpi.nl/tla/elan>
+- SIL International. *FieldWorks Language Explorer (FLEx)* : <https://software.sil.org/fieldworks/> ; *SayMore* : <https://software.sil.org/saymore/>
+- Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., et al. (2016). *The FAIR Guiding Principles for Scientific Data Management and Stewardship.* Scientific Data 3 : 160018.
+- République du Tchad. *Loi n° 007/PR/2015 du 10 février 2015 portant protection des données à caractère personnel* ; *Décret n° 075/PR/2019 du 21 janvier 2019* fixant ses dispositions d'application.

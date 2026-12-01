@@ -31,7 +31,7 @@ body-classes: kn-page-langue
 ## Compléments
 
 ```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Massenya</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Sultanat du Baguirmi</dd></div><div class="kn-lfiche__fait"><dt>Code de l&#x27;atlas</dt><dd>L&#x27;atlas porte cette langue sous le code « bou ». bou = Bondei (Tanzanie). Le bagirmi a pour code bmi.</dd></div></dl>
+<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Massenya</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Sultanat du Baguirmi</dd></div><div class="kn-lfiche__fait"><dt>Code de l&#x27;atlas</dt><dd>bmi</dd></div></dl>
 ```
 
 

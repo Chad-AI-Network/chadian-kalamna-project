@@ -1,9 +1,5 @@
 
 """
-Les quatre chiffres de la page d'accueil (« Répertoriée n'est pas documentée »).
-
-Sortie : _includes/_chiffres.qmd
-
 Chaque chiffre est accompagné d'une petite mosaïque qui le représente, une
 case par langue : 127 cases grises pour les langues répertoriées, une case
 verte par langue documentée, une case orange par langue sara enregistrée
@@ -12,12 +8,10 @@ une case vide en pointillé pour le modèle qui n'est pas encore publié.
 
 Sources
   - tous les chiffres : assets/data/langues.json, lui-même issu de
-    data/langues_tchad.csv (voir scripts/build_langues.py).
+    data/langues_tchad.csv.py).
   - 16 langues sara-baguirmi : posts/langues_sara.qmd, premier paragraphe ;
     depuis novembre 2026, les seize ont un corpus audio et un corpus de
     traduction.
-
-À relancer quand le catalogue change :  python3 scripts/build_chiffres.py
 """
 from __future__ import annotations
 

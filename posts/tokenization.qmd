@@ -1,0 +1,243 @@
+---
+title: "Tokenisation et langues tonales : ce que la recherche sait, ce qu'elle ignore (à l'instant t) et pourquoi les LLM n'en sont pas libérés"
+author: "Abdel-aziz Harane Abounounou"
+date: "2026-02-12"
+date-modified: "2026-11-29"
+categories: [Tokenisation, Langues tonales, LLM, Afrique]
+couverture: "assets/img/mosaique/couv-jetons.svg"
+image: "../assets/img/partage/couv-sara.png"
+description: >-
+  Une lettre tonale peut coûter jusqu'à cinq octets. Ce que les travaux publiés
+  mesurent sur la tokenisation des langues africaines, ce qu'ils ne mesurent pas
+  encore pour les langues tonales, si les grands modèles de langue peuvent s'en
+  passer, et le protocole que nous proposons pour les langues du Tchad.
+toc: true
+toc-title: "Sur cette page"
+---
+
+::: {.kn-bref}
+En bref
+
+- **Le ton coûte cher à écrire pour une machine.** Dans nos quatre extraits sara, 71 caractères affichés occupent 115 octets, soit 1,62 octet par caractère contre 1,04 pour une phrase française : une seule lettre peut en occuper cinq.
+- **La tokenisation n'est pas neutre.** Pour un même texte, le nombre de jetons varie jusqu'à 15 fois selon la langue (Petrov et al. 2023), et il se facture, se paie en latence et réduit le contexte disponible.
+- **Pour l'Afrique, les mesures existent, mais pas pour le ton.** Les 19 langues africaines d'un audit de 2026 coûtent toutes plus de jetons que l'anglais. Le yoruba, que l'auteur étiquette « à diacritiques tonals », y est à 1,85 fois l'anglais. Aucune étude consultée ne mesure une langue sara.
+- **Les LLM ne s'en passent pas.** Tous les tokenizers inspectables des modèles de pointe sont des tokenizers de sous-mots. Les modèles sans tokenizer existent et progressent (jusqu'à 8 milliards de paramètres), mais ils restent de la recherche.
+- **La parole a sa propre tokenisation, et elle abîme le ton.** Quand on quantifie la parole en unités discrètes, le ton est moins bien conservé que les phonèmes : pour le mandarin, de 0,94 à 0,70 de F1.
+- **Notre position : mesurer avant de choisir.** La fin de l'article propose un protocole, avec ses métriques, pour décider de la tokenisation de nos seize langues.
+:::
+
+## Une lettre, cinq octets
+
+Voici une phrase de notre corpus bebote, une langue de la région de Doba : « Kàndɨ̄ kāgɨ̄ kíǹ nə̀l̄ ndḛ́. » À l'écran, 23 caractères : 18 lettres, 4 espaces et un point. Pour l'ordinateur, c'est autre chose : 28 points de code Unicode et 42 octets.
+
+L'écart vient des tons. Une voyelle comme *ɨ̄* est écrite avec deux points de code, la lettre de base (U+0268) et la marque de ton combinante (U+0304), soit quatre octets. La lettre *ḛ́*, avec son tréma souscrit et son ton haut, en occupe cinq.
+
+| Texte | Caractères à l'écran | Points de code (NFC) | Octets (NFC) | Octets (NFD) | Octets par caractère |
+|:---|---:|---:|---:|---:|---:|
+| Bebote : *Kàndɨ̄ kāgɨ̄ kíǹ nə̀l̄ ndḛ́.* | 23 | 28 | 42 | 46 | 1,83 |
+| Ngambay : *ùnd-á njîd-njîd.* | 16 | 16 | 20 | 24 | 1,25 |
+| Sar : *à rèē bíᶉí.* | 11 | 11 | 18 | 23 | 1,64 |
+| Ngambay : *Mìnjì àndɨ̄ yā̰ wàlá nò̰* | 21 | 24 | 35 | 42 | 1,67 |
+| **Total sara** | **71** | **79** | **115** | **135** | **1,62** |
+| Français (témoin) : *Le chat dort sur le canapé.* | 27 | 27 | 28 | 29 | 1,04 |
+
+: Quatre extraits de nos pages sur les langues sara et une phrase française témoin. Calcul : points de code et octets UTF-8 après normalisation NFC puis NFD ; « caractères à l'écran » = grappes de graphèmes Unicode.
+
+Trois lectures.
+
+**Un plafond, pas une mesure.** Un tokenizer à repli sur les octets coupe un caractère absent de son vocabulaire en autant de jetons que d'octets (Somide 2026). Les 115 octets de nos extraits sont donc le pire cas : 115 jetons pour 71 caractères. Les fusions apprises peuvent faire descendre ce nombre, mais elles ont été apprises ailleurs, sur d'autres langues. C'est ce que les sections suivantes mesurent, sur de vrais tokenizers.
+
+**Le choix de la normalisation change le coût.** En forme NFD, où chaque lettre accentuée est décomposée, nos extraits passent de 115 à 135 octets, soit 17 % de plus. Une seule forme doit être fixée et documentée, sinon deux écritures visuellement identiques deviennent deux séquences différentes pour le modèle. Nous avons aussi vérifié, sur 39 unités (les alphabets ngambay et sar, plus quelques lettres voisines), que ni la normalisation NFC ni la normalisation NFKC, que certains outils appliquent sans le dire, ne modifie ces lettres, y compris le *ᶉ* du sar.
+
+**L'échantillon est minuscule.** Quatre extraits illustrent un mécanisme, ils ne mesurent rien. Pour mesurer, il faut des textes parallèles, plusieurs tokenizers et des métriques. C'est ce que font les travaux qui suivent.
+
+## Ce qu'un tokenizer décide
+
+Un tokenizer est la couche qui transforme un texte en une suite d'entiers avant qu'un modèle ne le voie. Il fait au moins quatre choses, dont aucune n'est évidente.
+
+- **Il normalise** : forme Unicode, majuscules, espaces. C'est là que se jouent la fusion ou la séparation des tons.
+- **Il découpe** : par espaces, puis en sous-mots. Trois familles dominent : le BPE, qui fusionne les paires fréquentes, l'unigramme (SentencePiece), qui garde le découpage le plus probable, et le BPE sur octets, utilisé par les modèles récents d'OpenAI, de Qwen et de DeepSeek (Somide 2026).
+- **Il fixe un vocabulaire** : de 100 000 à 262 000 jetons pour les tokenizers récents. Une séquence fréquente dans le corpus d'entraînement devient un jeton, une séquence rare reste en morceaux, jusqu'aux octets pour les écritures que le vocabulaire couvre à peine.
+- **Il gèle tout cela** : le vocabulaire est un artefact de ses données d'entraînement. Un utilisateur ne peut pas le changer sans changer de modèle.
+
+La mesure de base est la **fertilité**, le nombre de jetons par mot (Rust et al. 2021). On la rapporte à celle d'une langue de référence pour obtenir une **prime** : si la prime est de 2, un locuteur de cette langue consomme deux fois plus de jetons que l'anglais pour le même contenu. On utilise aussi les caractères par jeton et les octets par jeton, qui ne dépendent pas de la façon de compter les mots.
+
+Pourquoi cela compte ? Parce que les services commerciaux facturent au jeton, que la latence de génération croît avec le nombre de jetons produits, et que la fenêtre de contexte est bornée en jetons (Petrov et al. 2023 ; Ahia et al. 2023). Une langue à forte fertilité paie plus, attend plus et voit moins de contenu tenir dans le contexte, avant même que la qualité du modèle n'entre en ligne de compte.
+
+## Ce que les travaux ont mesuré
+
+### Le coût, d'abord
+
+| Travail | Ce qui est mesuré | Résultat principal |
+|:---|:---|:---|
+| Petrov et al. (NeurIPS 2023) | 17 tokenizers, textes parallèles FLORES-200 | Jusqu'à 15 fois plus de jetons pour un même texte selon la langue ; des écarts persistent même pour les tokenizers conçus pour le multilingue ; les modèles sur caractères ou octets montrent encore plus de 4 fois d'écart de longueur pour certaines paires de langues |
+| Ahia et al. (EMNLP 2023) | Coût et utilité d'une API commerciale sur 22 langues typologiquement variées | Des locuteurs d'un grand nombre de langues paient plus et obtiennent de moins bons résultats ; certaines langues demandent jusqu'à 5 fois plus de jetons que d'autres |
+| Rust et al. (ACL 2021) | Tokenizers de modèles multilingues, comparés à des tokenizers monolingues | La fertilité est reliée à la qualité aval du modèle |
+
+: Trois travaux de référence sur le coût de la tokenisation.
+
+Deux enseignements à retenir. D'abord, le problème naît avant le modèle : Petrov et ses collègues montrent que l'inégalité apparaît dès l'étape de tokenisation. Ensuite, passer aux octets ne l'efface pas : le texte tibétain ou birman en octets est plus de quatre fois plus long que le chinois (Petrov et al. 2023). C'est le même phénomène que dans notre tableau, vu à l'échelle du monde.
+
+### Les langues africaines
+
+Les mesures sur l'Afrique sont récentes et s'accélèrent.
+
+**Un audit de 2026.** Somide (2026), dans un préprint, mesure 20 langues africaines sur 11 tokenizers d'actualité, avec des corpus parallèles. Toutes les langues africaines coûtent plus que l'anglais, sur tous les tokenizers : la prime médiane est de 1,88 sur le tokenizer d'OpenAI le plus récent, avec des extrêmes de 1,35 pour le hausa et de 8,92 pour le N'Ko. L'écriture domine : les langues en écriture latine sont autour de 1,8, les langues éthiopiennes autour de 7, le N'Ko à près de 9.
+
+| Langue | Jetons par mot (tokenizer o200k) | Prime sur l'anglais |
+|:---|---:|---:|
+| Anglais | 1,22 | 1,00 |
+| Hausa | 1,65 | 1,35 |
+| Igbo | 1,73 | 1,42 |
+| Swahili | 1,87 | 1,54 |
+| Yoruba | 2,26 | 1,85 |
+| Zulu | 2,75 | 2,26 |
+| Amharique | 8,97 | 7,36 |
+| N'Ko | 10,86 | 8,92 |
+
+: Extrait de Somide (2026), corpus FLORES-200+. Les valeurs dépendent du tokenizer : le yoruba va de 1,36 de prime (BLOOM) à 2,55 (cl100k).
+
+Le même audit note que le meilleur tokenizer pour l'ensemble des langues africaines est celui de Gemma 4 (prime moyenne de 2,38) et le pire le plus ancien tokenizer d'OpenAI (3,31). Il note aussi que le passage de Llama 3.1 à Llama 4, avec un vocabulaire passé de 128 000 à environ 200 000 jetons, fait tomber la prime des langues éthiopiennes de 9,26 à 3,24. Ce que l'auteur en tire est une hypothèse de travail : élargir le vocabulaire et couvrir explicitement les écritures concernées réduit le surcoût, mais ne l'élimine pas.
+
+**Prudence.** Ce travail est un préprint à auteur unique, d'origine industrielle, et son annexe signale qu'une première exécution d'un des tokenizers avait échoué sans bruit avant d'être corrigée. Les ordres de grandeur sont plausibles et concordent avec les travaux évalués par les pairs ; les décimales, moins.
+
+**Un désaccord sur ce que le coût fait à la précision.** Lundin et al. (AfricaNLP 2026) évaluent 11 modèles sur AfriMMLU, 16 langues africaines : une fertilité plus élevée va avec une précision plus basse dans les 50 régressions modèle-matière, significative dans 24 d'entre elles, et la fertilité explique jusqu'à environ la moitié de la variance. Somide (2026), lui, ne trouve aucune corrélation significative entre prime et précision de GPT-4o sur 15 langues (r = 0,04). Les deux résultats ne sont pas incompatibles : les modèles, le nombre de langues et les mesures diffèrent, et la quantité de données d'entraînement de chaque langue joue en arrière-plan. L'état honnête de la question est : le lien entre fertilité et précision existe dans certaines études, pas dans d'autres, et il reste mêlé au volume de données.
+
+**Des tokenizers faits pour l'Afrique.** Ndomba, Mswahili et Jeong (IEEE Access 2025) comparent, pour le swahili, le hausa et le yoruba, des tokenizers propres à chaque langue à des tokenizers généraux. Les tokenizers propres à la langue gagnent partout, avec des écarts allant jusqu'à 5,43 points en classification de sentiments et 4,58 en classification d'actualités. Les tokenizers multilingues entraînés sur des langues africaines battent ceux entraînés sur les langues dominantes de 1,70 et 1,41 point en moyenne. Atuhurra et ses collègues (2024) proposent, pour le swahili, un tokenizer syllabique.
+
+### Les langues tonales : ce qui est mesuré, et ce qui ne l'est pas
+
+Voici le point où la littérature s'arrête.
+
+Les études de coût mesurent des langues, pas des tons. Dans le lot de Somide, le yoruba est la seule langue que l'auteur étiquette « à diacritiques tonals » ; l'igbo est étiqueté « à diacritiques ». Le yoruba coûte plus que l'igbo et le hausa : 2,26 jetons par mot contre 1,73 et 1,65. Il est tentant d'en conclure que les marques de ton font monter le coût. C'est une hypothèse raisonnable, pas un résultat : l'étude ne teste pas l'effet des diacritiques, ne dit pas comment chaque orthographe note les tons, et le yoruba diffère des deux autres langues par bien d'autres traits.
+
+Il existe en revanche des travaux qui touchent au ton par un autre côté.
+
+- **Restaurer les tons.** AfroBench (Ojo et al., Findings of ACL 2025) inclut un jeu de données, AfriADR, pour restaurer les marques de ton et les accents dans des textes africains. Toyin, Magdy et Aldarmaki (LREC 2026) évaluent 14 modèles de langue pour redonner les diacritiques au yoruba et à l'arabe : beaucoup de modèles généraux battent les modèles spécialisés, les petits modèles hallucinent, et un ajustement léger sur peu de données améliore les résultats en yoruba. Le ton se récupère donc en partie par le contexte, même quand la tokenisation fragmente les marques. Mais cela dit quelque chose sur les modèles, pas sur l'écriture : un texte qui note les tons reste plus précis qu'un texte qu'il faut deviner.
+- **Le premier travail neuronal sur une langue tchadienne.** Sari, Fan et Seknewna (2023) construisent le premier jeu de données ngambay-français et affinent trois modèles préentraînés, en notant qu'aucun essai de traduction neuronale de bout en bout n'avait été tenté sur des langues du Tchad. Ils rapportent aussi, d'après Ndjérassem (2000), que la transcription du ngambay n'a pas pris en compte les tons. C'est exactement la question que nous traitons dans [notre article sur le ton](ton_et_reconnaissance.qmd).
+
+Dans les sources que nous avons pu consulter, aucune étude ne mesure la tokenisation d'une langue sara, ni d'une autre langue tchadienne. C'est un vide, et il est précis : ce que nous publions ici sur nos langues n'a pas d'équivalent à comparer.
+
+## Les LLM s'en passent-ils ?
+
+Non. Mais la question mérite d'être coupée en deux, parce qu'elle en pose deux.
+
+### Se passent-ils d'un tokenizer ?
+
+**En production, non.** Les 11 tokenizers inspectables audités par Somide (2026) sont tous des tokenizers de sous-mots : BPE, unigramme ou BPE sur octets, avec des vocabulaires de 100 000 à 262 000 jetons. Ils couvrent OpenAI, Meta, Google, Mistral, Qwen, DeepSeek, BLOOM et Aya. Deux autres familles, dont celle des modèles Claude, ne sont pas inspectables : l'audit n'a pu y compter que des jetons, sans accès au vocabulaire. L'auteur en tire un appel à publier les vocabulaires avec les modèles, sans quoi un développeur africain ne peut pas savoir ce que coûtent ses textes en yoruba ou en amharique.
+
+**En recherche, oui, et cela progresse.** Trois jalons.
+
+- **ByT5** (Xue et al. 2022) est un Transformer qui lit directement des octets UTF-8. Il est compétitif avec une base à sous-mots, plus robuste au bruit, meilleur sur les tâches sensibles à l'orthographe et à la prononciation. Son prix : des séquences plus longues, donc un entraînement et une inférence plus coûteux.
+- **CANINE** (Clark et al. 2022) est un encodeur qui lit des caractères Unicode et réduit la longueur de la séquence par des convolutions avant le gros du calcul. Sa variante CANINE-S utilise encore un tokenizer pour définir la perte d'entraînement, pas pour l'entrée.
+- **Byte Latent Transformer** (Pagnoni et al., ACL 2025) est la première étude à calcul contrôlé de modèles sur octets jusqu'à 8 milliards de paramètres et 4 000 milliards d'octets d'entraînement. Les auteurs obtiennent la parité à calcul égal avec Llama 3, avec des gains d'efficacité à l'inférence et de robustesse. Le modèle regroupe les octets en « patchs » de taille variable, plus longs là où la suite est prévisible.
+
+Deux précisions importantes.
+
+**Sans tokenizer ne veut pas dire sans segmentation.** BLT décide quand même où couper, avec un petit modèle d'octets qui mesure l'entropie du prochain octet. La décision de segmentation passe de l'avant-modèle au modèle lui-même. Les auteurs listent d'ailleurs les défauts qu'ils reprochent à la tokenisation classique : sensibilité au bruit, faible connaissance de l'orthographe, inéquité entre langues.
+
+**Les octets ne règlent pas le coût.** Nous l'avons vu avec nos extraits (1,62 octet par caractère contre 1,04), et Petrov et al. (2023) le montrent à grande échelle. Passer à l'octet remplace la fragmentation par des mots en jetons par la fragmentation en octets, qui est encore plus inégale entre écritures.
+
+Ce que nous n'avons trouvé nulle part : un résultat public sur ces architectures pour une langue tonale africaine, a fortiori tchadienne. C'est une question ouverte, pas une réponse.
+
+### Se passent-ils du ton ?
+
+C'est l'autre lecture, et elle vient de ce que les modèles font parfois bien avec des textes sans tons. Toyin, Magdy et Aldarmaki (2026) montrent que beaucoup de modèles de langue généraux redonnent correctement les marques de ton et les diacritiques au yoruba, mieux que des modèles spécialisés. Il ne faut pas en conclure que le ton est inutile à l'écrit. Cela montre qu'un modèle qui a vu beaucoup de yoruba, avec ses tons, peut les deviner par le contexte. Les mêmes auteurs notent que les petits modèles hallucinent. Et pour une langue dont le modèle a vu très peu de texte, ou aucun, il n'y a rien à deviner.
+
+## La parole : l'autre tokenisation
+
+Pour la parole, « tokeniser » veut dire autre chose : quantifier les représentations d'un modèle auto-supervisé en une suite d'unités discrètes, le plus souvent par un regroupement en classes (k-means). Ces unités sont devenues une représentation courante pour la synthèse vocale, la traduction de parole à parole et les modèles de langue parlés (Osakuade et King 2026).
+
+Le problème est documenté, et c'est ici que le ton rencontre la tokenisation.
+
+- Les représentations continues d'un modèle auto-supervisé encodent bien le ton : dans l'étude d'Osakuade et King (2026), un classifieur y retrouve le ton avec un F1 de 0,94 en mandarin et de 0,92 en yoruba.
+- Après quantification par k-means à 500 classes, le F1 de ton tombe à 0,70 en mandarin et à 0,77 en yoruba, alors que celui des phonèmes reste à 0,99 et 0,95. Augmenter le nombre de classes aide très lentement : de 1 000 à 5 000 classes, le ton du mandarin passe de 0,80 à 0,87.
+- Les auteurs expliquent le phénomène par la variance : l'information phonétique varie bien plus que l'information tonale dans l'espace des représentations, et la quantification donne la priorité à la première.
+- Une quantification en deux passes, où l'on regroupe d'abord pour la phonétique puis on regroupe le résidu, redonne du ton : 0,83 en yoruba, et une quantification neuronale résiduelle à quatre niveaux donne 0,82 en mandarin.
+
+Un travail antérieur va dans le même sens. ToneUnit (Tao et al. 2024) décrit en synthèse du mandarin un « décalage de ton », où le bon mot est prononcé avec le mauvais ton, et le corrige en supervisant la quantification avec des phonèmes tonals. Shen et al. (NAACL 2024) étudient comment les modèles auto-supervisés encodent le ton lexical. Et AfriHuBERT (Alabi et al. 2025), un modèle auto-supervisé entraîné sur la parole de 1 226 langues africaines, fournit une base pour le yoruba dans l'étude de 2026.
+
+Les limites sont celles d'un travail de sondage : les auteurs mesurent ce que les unités conservent, pas la qualité d'une synthèse ou d'une traduction ; leurs données sont de 93 heures d'un seul locuteur yoruba et de 170 heures de mandarin. Mais la conclusion est nette : une quantification qui ne sait rien du ton le perd.
+
+Pour nous, cela change deux choses. Si nous passons un jour par des unités discrètes, pour une synthèse vocale ou un modèle parlé, le ton devra être sondé avant d'être supposé. Et même sans unités discrètes, un système de reconnaissance émet du texte : le choix de ses unités de sortie (lettres avec ton combinant séparé, lettres et tons fusionnés, sous-mots) est lui-même une tokenisation, qui détermine ce que le système peut distinguer.
+
+## Ce que nous en tirons pour les langues du Tchad
+
+Ce qui suit est un **protocole**, pas des résultats. Il est à discuter et à ajuster avec l'équipe et avec les locuteurs.
+
+### Trois règles de base
+
+1. **Une seule normalisation, documentée.** Nous proposons de retenir la forme NFC pour tous les textes, avec une vérification d'aller-retour (le texte normalisé doit se reconvertir sans perte), et nous comptons les caractères en grappes de graphèmes. Aucune étape ne supprime un ton ou un diacritique en silence.
+2. **Les tons restent dans le texte d'entraînement.** Si une variante sans tons est utile pour comparer, elle est produite par une règle explicite à partir du texte avec tons, jamais l'inverse.
+3. **Plusieurs métriques, pas seulement les mots.** Les mots sont mal définis pour certaines langues (Somide 2026 le reconnaît pour les langues agglutinantes). Nous rapportons donc aussi les octets et les caractères par jeton, et nous documentons la règle de comptage des mots.
+
+### Les métriques
+
+| Mesure | Définition | Ce qu'elle révèle |
+|:---|:---|:---|
+| Fertilité | Jetons par mot | Coût et fragmentation |
+| Octets par jeton | Octets UTF-8 divisés par le nombre de jetons | Compression indépendante de l'écriture |
+| Coût de graphème | Jetons par caractère à l'écran | Fragmentation des lettres tonales |
+| Taux de graphèmes rompus | Part des graphèmes dont la lettre de base et la marque de ton tombent dans des jetons différents | Tons séparés de leur voyelle |
+| Couverture de l'alphabet | Part des unités des alphabets ngambay et sar qui ont un jeton propre | Repli sur les octets |
+| Prime relative | Fertilité de la langue divisée par celle du français, sur le même contenu parallèle | Équité entre langues |
+| Qualité aval | Taux d'erreur de mots et de caractères, chrF en traduction | Ce qui compte au bout du compte |
+| Taux d'erreur de ton | Part des syllabes ou voyelles dont le ton est faux | Ce que les autres mesures ne voient pas |
+
+: Métriques proposées. Les cinq premières sont des mesures de tokenisation ; les deux dernières sont des mesures de résultat. Les quatrième et dernière sont des propositions de notre équipe, pas des métriques établies.
+
+### Les expériences
+
+Notre corpus de traduction compte 72 314 lignes, réparties entre 16 langues, de 2 075 lignes pour le bebote à 14 654 pour le mbay. C'est peu pour apprendre un grand vocabulaire par langue. Nous proposons de comparer :
+
+- **A. Les tokenizers publics tels quels**, sur notre corpus : mesure seule, sans entraînement. C'est la base de comparaison avec les études africaines, et l'outil ouvert de Somide pourrait servir de point de départ, étendu à nos mesures de graphèmes.
+- **B. Un tokenizer dédié**, BPE et unigramme, entraîné sur nos textes avec de petits vocabulaires. La gamme à tester est une hypothèse de travail : avec quelques dizaines de milliers de lignes par langue, un grand vocabulaire apprendrait des phrases par cœur.
+- **C. Trois niveaux de partage** : un vocabulaire commun aux 16 langues, un par sous-groupe (voir [notre article sur les langues sara](langue_sara.qmd)), un par langue.
+- **D. Des références au niveau du caractère et de l'octet**, pour savoir ce qu'un vocabulaire apporte vraiment.
+- **E. Pour la reconnaissance**, trois choix d'unités de sortie : lettres avec ton combinant séparé, lettres et tons fusionnés, sous-mots.
+
+### Comment décider
+
+La compression départage seulement des options équivalentes. Le critère principal est la qualité aval, y compris le taux d'erreur de ton. Un tokenizer qui compresse mieux et qui perd les tons est un mauvais tokenizer pour nous.
+
+## Les prochaines orientations
+
+Ce que la recherche prépare, avec le degré de certitude de chaque piste.
+
+1. **Élargir et rééquilibrer les vocabulaires.** Les tokenizers récents à grand vocabulaire, Gemma 4 et Llama 4 en tête, réduisent nettement la prime des langues africaines dans l'audit de Somide (2026). Il recommande en outre d'ajouter des jetons propres aux langues africaines à un vocabulaire existant et de pondérer les fusions par la couverture de chaque écriture : ce sont ses propositions, pas des résultats.
+2. **Des tokenizers modulaires.** Un travail de septembre 2026 propose d'apprendre de grands tokenizers BPE et unigramme dont on extrait des sous-tokenizers adaptés à n'importe quel sous-ensemble de langues (arXiv:2609.15528).
+3. **Des tokenizers faits pour des langues précises.** Ndomba et al. (2025) montrent leur avantage pour le swahili, le hausa et le yoruba ; Atuhurra et al. (2024) testent la syllabe pour le swahili.
+4. **Des modèles sur octets et sur patchs.** BLT montre que c'est possible à grande échelle ; il reste à savoir si cela aide les langues tonales à faibles ressources.
+5. **Une quantification de la parole qui connaît le ton.** Quantification résiduelle, supervision par des unités tonales : les pistes d'Osakuade et King (2026) et de Tao et al. (2024).
+6. **De meilleures évaluations.** Des jeux de test qui incluent le ton (AfriADR), un rapport systématique de la fertilité par langue dans la documentation des modèles, et la publication des vocabulaires.
+7. **Décider avec les locuteurs.** Choisir d'écrire une langue avec ou sans tons est un choix de communauté avant d'être un choix technique. C'est notre position, pas une conclusion de la littérature.
+
+## Ce que nous ne savons pas
+
+- **Aucune mesure sur une langue sara.** Dans les sources consultées, aucune étude ne mesure la tokenisation d'une langue tchadienne. Nos chiffres sur le bebote, le ngambay et le sar sont un plafond calculé sur quatre extraits, pas une mesure sur un tokenizer.
+- **L'effet propre du ton n'est pas isolé.** Même pour le yoruba, aucune étude n'a comparé le même texte avec et sans marques de ton sur plusieurs tokenizers.
+- **Le lien entre fertilité et précision est contesté.** Il apparaît dans une étude, pas dans l'autre, et il est mêlé au volume de données de chaque langue.
+- **Les études portent sur de très grands modèles.** Rien ne dit que leurs résultats valent pour des modèles de reconnaissance ou de traduction de taille modeste, entraînés sur quelques dizaines d'heures de parole, comme les nôtres.
+- **Des tokenizers restent opaques.** Ceux de plusieurs familles de modèles de pointe ne peuvent pas être mesurés de l'extérieur.
+
+## Références
+
+- Ahia, O., Kumar, S., Gonen, H., Kasai, J., Mortensen, D. R., Smith, N. A., Tsvetkov, Y. (2023). *Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models.* EMNLP 2023, p. 9904-9923. doi:10.18653/v1/2023.emnlp-main.614.
+- Alabi, J. O., Liu, X., Klakow, D., Yamagishi, J. (2025). *AfriHuBERT: A Self-Supervised Speech Representation Model for African Languages.* Interspeech 2025, p. 4023-4027 (cité d'après Osakuade et King 2026).
+- Atuhurra, J., Shindo, H., Kamigaito, H., Watanabe, T. (2024). *Introducing Syllable Tokenization for Low-resource Languages: A Case Study with Swahili.* arXiv:2406.15358.
+- Clark, J. H., Garrette, D., Turc, I., Wieting, J. (2022). *CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation.* TACL 10 : 73-91. arXiv:2103.06874.
+- Lundin, J. M., Zhang, A., Karim, N., Louzan, H., Wei, V., Adelani, D. I., Carroll, C. (2026). *The Token Tax: Systematic Bias in Multilingual Tokenization.* AfricaNLP 2026, p. 103-112. doi:10.18653/v1/2026.africanlp-main.10 ; arXiv:2509.05486.
+- Ndomba, G. E., Mswahili, M. E., Jeong, Y.-S. (2025). *Tokenizers for African Languages.* IEEE Access 13 : 1046-1054. doi:10.1109/ACCESS.2024.3522285.
+- Ojo, J., Ogundepo, O., Oladipo, A., Ogueji, K., Lin, J., Stenetorp, P., Adelani, D. I. (2025). *AfroBench: How Good are Large Language Models on African Languages?* Findings of ACL 2025, p. 19048-19095. doi:10.18653/v1/2025.findings-acl.976.
+- Osakuade, O., King, S. (2024). *Do Discrete Self-Supervised Representations of Speech Capture Tone Distinctions?* arXiv:2410.19935.
+- Osakuade, O., King, S. (2026). *Lexical Tone is Hard to Quantize: Probing Discrete Speech Units in Mandarin and Yorùbá.* arXiv:2604.07467.
+- Pagnoni, A., Pasunuru, R., Rodriguez, P., et al. (2025). *Byte Latent Transformer: Patches Scale Better Than Tokens.* ACL 2025. arXiv:2412.09871.
+- Petrov, A., La Malfa, E., Torr, P. H. S., Bibi, A. (2023). *Language Model Tokenizers Introduce Unfairness Between Languages.* NeurIPS 2023. arXiv:2305.15425.
+- Rust, P., Pfeiffer, J., Vulić, I., Ruder, S., Gurevych, I. (2021). *How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models.* ACL-IJCNLP 2021, p. 3118-3135. doi:10.18653/v1/2021.acl-long.243.
+- Sari, S. T., Fan, A., Seknewna, L. L. (2023). *Ngambay-French Neural Machine Translation (sba-Fr).* NLP4TIA 2023, Varna, p. 39-47. <https://aclanthology.org/2023.nlp4tia-1.6> ; arXiv:2308.13497.
+- Shen, G., Watkins, M., Alishahi, A., Bisazza, A., Chrupała, G. (2024). *Encoding of Lexical Tone in Self-Supervised Models of Spoken Language.* NAACL 2024, p. 4250-4261 (cité d'après Osakuade et King 2026).
+- Somide, O. A. (2026). *The African Language Tax: Quantifying the Cost, Latency, and Context Penalty of Tokenizing African Languages in Frontier LLMs.* arXiv:2606.24460 (préprint, non évalué par les pairs).
+- Tao, D., Tan, D., Yeung, Y. T., Chen, X., Lee, T. (2024). *ToneUnit: A Speech Discretization Approach for Tonal Language Speech Synthesis.* arXiv:2406.08989.
+- Toyin, H. O., Magdy, S. M., Aldarmaki, H. (2026). *Are LLMs Good Text Diacritizers? An Arabic and Yorùbá Case Study.* LREC 2026, p. 580-589. <https://aclanthology.org/2026.lrec-1.40/> ; arXiv:2506.11602.
+- Xue, L., Barua, A., Constant, N., Al-Rfou, R., Narang, S., Kale, M., Roberts, A., Raffel, C. (2022). *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models.* TACL. arXiv:2105.13626.
+- *To Each Language Its Tokenizer: Modular Tokenizers for Efficient Multilingual LLMs.* arXiv:2609.15528 (septembre 2026 ; auteurs non relevés).

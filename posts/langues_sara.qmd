@@ -8,31 +8,12 @@ open-graph: true
 couverture: "assets/img/mosaique/couv-sara.svg"
 
 image: "../assets/img/partage/couv-sara.png"
-date-modified: "2026-11-24"
+date-modified: "2026-03-04"
 description: >-
-  Phonologie, morphologie, syntaxe et sémantique des 16 langues sara-baguirmi ;
+  Phonologie, morphologie, syntaxe et sémantique des 16 langues Sara;
   un corpus de parole (58 647 segments) et un corpus de traduction (72 314
   lignes) sur les seize langues ; chaîne de traitement ASR/TTS et protocole
   d'évaluation au taux d'erreur de mots.
-toc: true
-toc-title: "Sur cette page"
----
-
-*Sara-Baguirmi* est une famille composée de 16 langues tchadiennes et qui sont : Bebote, Bebiondo (Nangnda), Bagirmi\[bmi\], Daba\[dgk\], Gor\[gqr\], Gulay\[gvl\], KabaNa, Kaba\[ksp\], Laga\[lap\], Kulfa, Mango\[mge\], Nar, Ngambay\[sba\], Ngam\[nmc\], Mbay\[myb\] et Sar\[bjv\] parlées au Tchad et certaines dans le Nord de la République Centrafricaine (RCA) qui est un pays limitrophe du Tchad. Elles sont de la famille *Nilo-saharienne*.
-
-
----
-title: "Les langues sara du Tchad : ce que disent les travaux disponibles"
-author: "Équipe Kalam-na"
-date: "2026-11-27"
-date-modified: "2026-11-27"
-categories: [Langues, Sara, Linguistique]
-couverture: "assets/img/mosaique/couv-sara.svg"
-image: "../assets/img/partage/couv-sara.png"
-description: >-
-  Classification, géographie, sons et tons, grammaire, écriture, histoire des
-  recherches : une synthèse sourcée des langues sara du sud du Tchad, des
-  désaccords entre auteurs, et de la place de notre corpus dans ce paysage.
 toc: true
 toc-title: "Sur cette page"
 ---
@@ -127,7 +108,7 @@ Cette classification est appuyée par des chiffres. Le *Lexique* compte 1 313 s�
 
 ### Le découpage de Keegan
 
-John M. Keegan propose un autre découpage (surtout un large vocabulaire), fondé sur des traits de phonologie, de morphologie et de lexique.
+M. Keegan propose un autre découpage (surtout un large vocabulaire), fondé sur des traits de phonologie, de morphologie et de lexique.
 
 | Trait | Occidental (kaba, laka, ngambay) | Central (bebote, bejondo, gor, gulay, mango) | Oriental (daba, mbay, nar, ngam, sar) |
 |:---|:---|:---|:---|

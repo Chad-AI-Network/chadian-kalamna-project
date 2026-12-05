@@ -44,6 +44,8 @@ website:
             href: about.qmd
           - text: "Team"
             href: equipe.qmd
+          - text: "Collaborer"
+            href: collaborer.qmd    
       - text: "Langues"
         href: langues.qmd
         
@@ -53,8 +55,7 @@ website:
         href: corpus.qmd
       - text: "Blog"
         href: blog.qmd
-      - text: "Collaborer"
-        href: collaborer.qmd      
+    
     right:
       - icon: github
         href: https://github.com/Chad-AI-Network/Corpus-Chadian-Languages

@@ -307,7 +307,7 @@ include-after-body: _includes/footer.html
       <h3>Les communautés au cœur du projet</h3>
       <p class="kn-valeurs__accroche">Les langues appartiennent à ceux qui les parlent.</p>
       <p>Locuteurs, communautés et spécialistes participent à la documentation, à la validation et aux décisions qui concernent leurs langues. Le consentement, la reconnaissance des contributions et le respect des droits des communautés sont des conditions du travail, pas des précautions ajoutées après coup.</p>
-      <p class="kn-valeurs__preuve"><a href="communaute.html">Le protocole et le consentement</a></p>
+      <p class="kn-valeurs__preuve"><a href="collaborer.html">Le protocole et le consentement</a></p>
     </section>
 
     <section role="tabpanel" id="val-panneau-3" aria-labelledby="val-onglet-3" tabindex="0" hidden>
@@ -348,7 +348,7 @@ include-after-body: _includes/footer.html
     <p class="kn-pfinal__ambition kn-rev">L'ambition est de faire des langues tchadiennes des langues <strong>pleinement utilisables dans les technologies du XXI<sup>e</sup> siècle</strong> — non seulement documentées, mais capables d'être parlées, écrites, traduites et comprises par les systèmes numériques.</p>
     <div class="kn-actions kn-rev">
       <a class="kn-btn" href="recherche.html">Voir la recherche <span class="kn-btn__arrow" aria-hidden="true" translate="no">&rarr;</span></a>
-      <a class="kn-btn kn-btn--ghost" href="communaute.html">Contribuer</a>
+      <a class="kn-btn kn-btn--ghost" href="collaborer.html">Contribuer</a>
     </div>
   </div>
 </section>

@@ -181,7 +181,7 @@ include-after-body: _includes/footer.html
       <p class="kn-rjoindre__publics"><span>Chercheurs et laboratoires</span><span>Institutions</span><span>Spécialistes des langues</span><span>Ingénieurs et étudiants</span></p>
     </div>
     <div class="kn-rjoindre__actions">
-      <a class="kn-btn kn-btn--encre" href="communaute.html">Proposer une collaboration <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+      <a class="kn-btn kn-btn--encre" href="collaborer.html" >Proposer une collaboration <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>

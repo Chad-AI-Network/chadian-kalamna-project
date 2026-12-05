@@ -12,7 +12,7 @@ include-after-body: _includes/footer.html
 
 ```{=html}
 <!-- ======================================================================
-     1. OUVERTURE
+     OUVERTURE
      ====================================================================== -->
 <section class="kn-phero kn-phero--equipe" aria-labelledby="equipe-titre">
   <canvas class="kn-phero__trame" aria-hidden="true" data-trame></canvas>
@@ -20,7 +20,7 @@ include-after-body: _includes/footer.html
     <div class="kn-phero__texte">
       <p class="kn-phero__sur">Team</p>
       <h1 class="kn-phero__titre" id="equipe-titre">Celles et ceux qui portent le programme</h1>
-      <p class="kn-phero__lede">Kalam-na est porté par <strong translate="no">Chad AI Network</strong>. Le programme associe recherche en traitement automatique des langues, collecte de corpus sur le terrain et développement d'outils, en lien direct avec les communautés de locuteurs.</p>
+      <p class="kn-phero__lede">Kalam-na est porté par <strong translate="no">Chad AI Network</strong>. Le programme associe recherche en traitement automatique des langues, collecte de corpus et développement d'outils, en lien direct avec les communautés de locuteurs.</p>
       <div class="kn-actions">
         <a class="kn-btn kn-btn--clair" href="#rejoindre">Rejoindre le programme</a>
         <a class="kn-btn kn-btn--contour" href="about.html">Le projet</a>

@@ -2,7 +2,7 @@
 title: "Les langues du Tchad"
 pagetitle: "Langues du Tchad — catalogue Kalam-na"
 description-meta: >-
-  Catalogue des 127 langues autochtones du Tchad : famille, classification,
+  Catalogue des 127 langues du Tchad : famille, classification,
   provinces, locuteurs, vitalité, et les corpus et ressources effectivement
   constitués par Kalam-na pour chacune.
 page-layout: full

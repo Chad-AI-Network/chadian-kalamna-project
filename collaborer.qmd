@@ -1,0 +1,436 @@
+---
+pagetitle: "Collaborer - Kalam-na"
+description-meta: >-
+  Collaborer avec Kalam-na, programme de recherche de Chad AI Network :
+  formes de collaboration, conditions (données, licences, publications,
+  éthique), déroulement d'un partenariat et façon de nous joindre
+page-layout: custom
+toc: false
+anchor-sections: false
+include-after-body: _includes/footer.html
+aliases:
+  - communaute.html
+---
+
+```{=html}
+<style>
+  /* Ce que chacun apporte */
+  .kn-capport { position: relative; display: grid; gap: clamp(1.25rem, 3vw, 2rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); margin-block-start: clamp(2rem, 4vw, 3rem); }
+  .kn-capport__carte { position: relative; display: flex; flex-direction: column; gap: 1.4rem; padding: clamp(1.4rem, 3vw, 2.2rem); background: var(--kn-surface); border: 1px solid var(--kn-rule); border-radius: 16px; box-shadow: 0 1px 0 var(--kn-rule), 0 18px 40px -28px rgba(20, 20, 20, 0.35); overflow: hidden; }
+  .kn-capport__carte::before { content: ""; position: absolute; inset: 0 0 auto 0; block-size: 4px; background: var(--kn-vert); }
+  .kn-capport__carte--partenaire::before { background: var(--kn-orange); }
+  .kn-capport__tete { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .kn-capport__pastille { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.3rem 0.7rem; border-radius: 999px; font-family: "JetBrains Mono", monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--kn-ink-2); border: 1px solid var(--kn-rule); }
+  .kn-capport__pastille::before { content: ""; inline-size: 0.5rem; block-size: 0.5rem; border-radius: 2px; background: var(--kn-vert); }
+  .kn-capport__carte--partenaire .kn-capport__pastille::before { background: var(--kn-orange); }
+  .kn-capport__compte { font-family: "Newsreader", Georgia, serif; font-size: 2.4rem; line-height: 1; color: var(--kn-rule); }
+  .kn-capport h3 { margin: 0; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem); letter-spacing: -0.01em; color: var(--kn-ink); }
+  .kn-capport ul { list-style: none; margin: 0; padding: 0; display: grid; }
+  .kn-capport li { display: grid; grid-template-columns: 2.6rem 1fr; gap: 0.95rem; align-items: start; padding-block: 0.95rem; border-block-start: 1px solid var(--kn-rule); }
+  .kn-capport li:last-child { padding-block-end: 0; }
+  .kn-capport li > i { display: grid; place-items: center; inline-size: 2.6rem; block-size: 2.6rem; border-radius: 10px; font-size: 1.15rem; color: var(--kn-vert); background: color-mix(in srgb, var(--kn-vert) 12%, transparent); }
+  .kn-capport__carte--partenaire li > i { color: var(--kn-orange); background: color-mix(in srgb, var(--kn-orange) 14%, transparent); }
+  .kn-capport li b { display: block; font-family: "Inter", sans-serif; font-size: 0.95rem; font-weight: 600; color: var(--kn-ink); margin-block-end: 0.15rem; }
+  .kn-capport li span { font-size: 0.92rem; line-height: 1.55; color: var(--kn-ink-2); }
+  .kn-capport li a { color: var(--kn-accent); }
+  .kn-capport__lien { position: absolute; inset-inline-start: 50%; inset-block-start: 50%; transform: translate(-50%, -50%); z-index: 2; display: grid; place-items: center; inline-size: 3.2rem; block-size: 3.2rem; border-radius: 50%; background: var(--kn-paper); border: 1px solid var(--kn-rule); color: var(--kn-ink); font-size: 1.2rem; box-shadow: 0 8px 24px -12px rgba(20, 20, 20, 0.4); }
+  @media (max-width: 51rem) { .kn-capport__lien { display: none; } }
+
+  /* Nous écrire */
+  .kn-cecrire { display: grid; gap: clamp(1.25rem, 3vw, 2rem); grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-block-start: clamp(2rem, 4vw, 3rem); align-items: start; }
+  @media (max-width: 62rem) { .kn-cecrire { grid-template-columns: minmax(0, 1fr); } }
+  .kn-cecrire__col { display: grid; gap: clamp(1.25rem, 3vw, 1.75rem); }
+  .kn-cmail { display: grid; gap: 1rem; padding: clamp(1.3rem, 3vw, 1.8rem); border-radius: 16px; border: 1px solid var(--kn-rule); background: var(--kn-surface); }
+  .kn-cmail__bouton { display: flex; align-items: center; gap: 1rem; inline-size: 100%; padding: 0; border: 0; background: none; text-align: start; cursor: pointer; color: var(--kn-ink); font: inherit; }
+  .kn-cmail__icone { flex: none; display: grid; place-items: center; inline-size: 3.4rem; block-size: 3.4rem; border-radius: 14px; background: var(--kn-vert); color: #fff; font-size: 1.45rem; transition: transform 0.18s ease; }
+  .kn-cmail__bouton:hover .kn-cmail__icone, .kn-cmail__bouton:focus-visible .kn-cmail__icone { transform: translateY(-2px) rotate(-4deg); }
+  .kn-cmail__texte b { display: block; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 1.35rem; }
+  .kn-cmail__texte span { font-size: 0.88rem; color: var(--kn-ink-3); }
+  .kn-cmail__revele { display: none; gap: 0.75rem; padding-block-start: 1rem; border-block-start: 1px solid var(--kn-rule); }
+  .kn-cmail.is-ouvert .kn-cmail__revele { display: grid; }
+  .kn-cmail__adresse { font-family: "JetBrains Mono", monospace; font-size: 0.95rem; color: var(--kn-ink); overflow-wrap: anywhere; }
+  .kn-cmail__actions, .kn-cmodele__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .kn-cmini { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 0.85rem; border-radius: 8px; border: 1px solid var(--kn-rule); background: var(--kn-paper); color: var(--kn-ink); font-family: "Inter", sans-serif; font-size: 0.84rem; font-weight: 500; text-decoration: none; cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; }
+  .kn-cmini:hover { border-color: var(--kn-ink-3); color: var(--kn-ink); }
+  .kn-cmini--plein { background: var(--kn-vert); border-color: var(--kn-vert); color: #fff; }
+  .kn-cmini--plein:hover { background: var(--kn-vert-survol, var(--kn-vert)); color: #fff; }
+  .kn-cmini.is-copie { border-color: var(--kn-vert); color: var(--kn-vert); }
+  .kn-cmail__note { margin: 0; font-size: 0.82rem; color: var(--kn-ink-3); }
+  .kn-cliste { margin: 0; padding: 0; list-style: none; counter-reset: c; display: grid; }
+  .kn-cliste li { counter-increment: c; display: grid; grid-template-columns: 2rem 1fr; gap: 0.6rem; padding-block: 0.6rem; border-block-start: 1px solid var(--kn-rule); font-size: 0.92rem; line-height: 1.55; color: var(--kn-ink-2); }
+  .kn-cliste li::before { content: counter(c, decimal-leading-zero); font-family: "JetBrains Mono", monospace; font-size: 0.72rem; color: var(--kn-ink-3); padding-block-start: 0.2rem; }
+  .kn-cliste strong { color: var(--kn-ink); font-weight: 600; }
+  .kn-cmodele { border-radius: 16px; border: 1px solid var(--kn-rule); background: var(--kn-surface); overflow: hidden; }
+  .kn-cmodele__barre { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 0.75rem 1rem; border-block-end: 1px solid var(--kn-rule); background: var(--kn-paper-2, var(--kn-paper)); }
+  .kn-cmodele__titre { display: inline-flex; align-items: center; gap: 0.5rem; font-family: "JetBrains Mono", monospace; font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--kn-ink-2); }
+  .kn-cmodele__titre::before { content: ""; inline-size: 0.55rem; block-size: 0.55rem; border-radius: 50%; background: var(--kn-orange); box-shadow: 0.85rem 0 0 var(--kn-vert); margin-inline-end: 0.85rem; }
+  .kn-cmodele pre { margin: 0; padding: 1.2rem 1.25rem; background: transparent; border: 0; color: var(--kn-ink); font-family: "JetBrains Mono", monospace; font-size: 0.82rem; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .kn-cmodele__legende { margin: 0; padding: 0.75rem 1.25rem 1rem; font-size: 0.82rem; color: var(--kn-ink-3); border-block-start: 1px dashed var(--kn-rule); }
+</style>
+
+<!-- ======================================================================
+     1. OUVERTURE
+     ====================================================================== -->
+<section class="kn-phero" aria-labelledby="collab-titre">
+  <canvas class="kn-phero__trame" aria-hidden="true" data-trame></canvas>
+  <div class="kn-wrap kn-phero__inner">
+    <div class="kn-phero__texte">
+      <p class="kn-phero__sur">Collaborer</p>
+      <h1 class="kn-phero__titre" id="collab-titre">Travailler avec Kalam-na</h1>
+      <p class="kn-phero__lede">Laboratoires, universités, institutions, fondations, entreprises et associations&nbsp;: Kalam-na construit ses corpus, ses méthodes et ses modèles avec des partenaires. Cette page dit ce que nous pouvons faire ensemble, à quelles conditions, et comment nous écrire.</p>
+      <div class="kn-actions">
+        <a class="kn-btn kn-btn--clair" href="#ecrire">Proposer une collaboration</a>
+        <a class="kn-btn kn-btn--contour" href="#conditions">Nos conditions</a>
+      </div>
+    </div>
+    <div class="kn-phero__visuel kn-phero__trio" aria-hidden="true">
+      <span class="kn-pix kn-pix--geant"><img src="assets/img/mosaique/picto-personnes.svg" alt="" width="72" height="72"></span>
+      <span class="kn-pix kn-pix--geant"><img src="assets/img/mosaique/picto-donnees.svg" alt="" width="72" height="72"></span>
+      <span class="kn-pix kn-pix--geant"><img src="assets/img/mosaique/picto-partage.svg" alt="" width="72" height="72"></span>
+    </div>
+  </div>
+  <div class="kn-rscience__fondu" aria-hidden="true"></div>
+</section>
+
+<!-- ======================================================================
+     2. LES FORMES DE COLLABORATION
+     ====================================================================== -->
+<section class="kn-section kn-section--nue kn-pquadrille" id="formes" aria-labelledby="formes-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="formes-titre">Six façons de travailler ensemble</h2>
+      </div>
+      <p class="kn-chapo">Chaque collaboration part d'un besoin précis&nbsp;: une question de recherche, un jeu de données, une langue, un outil. Ces six formes peuvent se combiner.</p>
+    </div>
+    <ol class="kn-pobjectifs" data-cascade>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-journal-text" aria-hidden="true"></i>Forme 01</p>
+        <h3>Recherche conjointe</h3>
+        <p>Pour les laboratoires et les universités, au Tchad et ailleurs&nbsp;: questions de recherche partagées, co-encadrement de mémoires et de thèses, séjours de recherche, articles cosignés.</p>
+        <p>Nos terrains&nbsp;: reconnaissance de la parole et ton, traduction automatique, tokenisation, description des langues peu dotées, évaluation avec les locuteurs.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-archive" aria-hidden="true"></i>Forme 02</p>
+        <h3>Données et ressources</h3>
+        <p>Vous détenez des enregistrements, des lexiques, des grammaires, des textes ou des archives sur une langue tchadienne&nbsp;? Nous pouvons les numériser, les structurer et les documenter, à condition que leur provenance et leurs droits soient établis.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-bank" aria-hidden="true"></i>Forme 03</p>
+        <h3>Institutions et action publique</h3>
+        <p>Pour les ministères, les organismes publics et les organisations internationales&nbsp;: éducation en langues nationales, alphabétisation, accès aux services publics, information en santé, statistiques linguistiques.</p>
+        <p>Nous apportons des données, des méthodes et des outils&nbsp;; la décision reste à l'institution.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-cash-coin" aria-hidden="true"></i>Forme 04</p>
+        <h3>Financement et moyens de calcul</h3>
+        <p>Pour les fondations, les bailleurs et les programmes de recherche&nbsp;: financement de campagnes de collecte, bourses pour des étudiants tchadiens, matériel d'enregistrement, temps de calcul pour l'entraînement des modèles.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-cpu" aria-hidden="true"></i>Forme 05</p>
+        <h3>Entreprises et technologie</h3>
+        <p>Pour les entreprises du numérique, des télécommunications et des médias&nbsp;: intégrer des langues tchadiennes dans un produit, évaluer un système existant sur nos langues, apporter de l'ingénierie ou de l'infrastructure.</p>
+        <p>Les conditions d'usage commercial sont décrites plus bas.</p>
+      </li>
+      <li class="kn-pobjectif kn-rev">
+        <p class="kn-pobjectif__num"><i class="bi bi-people" aria-hidden="true"></i>Forme 06</p>
+        <h3>Communautés et associations</h3>
+        <p>Associations culturelles, radios communautaires, comités de langue, enseignants&nbsp;: organiser une collecte dans votre langue, relire des transcriptions, arbitrer une orthographe, recevoir en retour les ressources produites.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================================================================
+     3. CE QUE NOUS APPORTONS / CE QUE NOUS DEMANDONS
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="engagements" aria-labelledby="engagements-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="engagements-titre">Ce que chacun apporte</h2>
+      </div>
+      <p class="kn-chapo">Une collaboration équilibrée commence par des engagements écrits de part et d'autre.</p>
+    </div>
+    <div class="kn-capport" data-cascade>
+      <article class="kn-capport__carte kn-rev">
+        <div class="kn-capport__tete"><span class="kn-capport__pastille">Kalam-na</span><span class="kn-capport__compte" aria-hidden="true">05</span></div>
+        <h3>Ce que nous apportons</h3>
+        <ul>
+          <li><i class="bi bi-translate" aria-hidden="true"></i><div><b>Les langues</b><span>Un <a href="langues.html">catalogue de 127 langues</a>, sourcé fiche par fiche.</span></div></li>
+          <li><i class="bi bi-database" aria-hidden="true"></i><div><b>Les données</b><span>Des corpus constitués, dont le <a href="corpus.html">corpus sara</a> en seize langues&nbsp;: parole et traduction.</span></div></li>
+          <li><i class="bi bi-geo-alt" aria-hidden="true"></i><div><b>Le terrain</b><span>Un réseau de locuteurs, de linguistes et d'ingénieurs à N'Djamena et dans les provinces.</span></div></li>
+          <li><i class="bi bi-diagram-3" aria-hidden="true"></i><div><b>Les méthodes</b><span>Collecte, transcription, anonymisation et évaluation, documentées.</span></div></li>
+          <li><i class="bi bi-rulers" aria-hidden="true"></i><div><b>La rigueur</b><span>Des méthodes et des limites publiées, et aucun résultat annoncé avant d'avoir été mesuré.</span></div></li>
+        </ul>
+      </article>
+      <span class="kn-capport__lien" aria-hidden="true"><i class="bi bi-arrow-left-right"></i></span>
+      <article class="kn-capport__carte kn-capport__carte--partenaire kn-rev">
+        <div class="kn-capport__tete"><span class="kn-capport__pastille">Partenaire</span><span class="kn-capport__compte" aria-hidden="true">05</span></div>
+        <h3>Ce que nous demandons</h3>
+        <ul>
+          <li><i class="bi bi-bullseye" aria-hidden="true"></i><div><b>Un cadre clair</b><span>Un objectif, des livrables et un calendrier définis ensemble.</span></div></li>
+          <li><i class="bi bi-shield-check" aria-hidden="true"></i><div><b>Le respect des conditions</b><span>En particulier sur les données et le consentement des locuteurs.</span></div></li>
+          <li><i class="bi bi-award" aria-hidden="true"></i><div><b>La reconnaissance</b><span>Le travail des contributeurs tchadiens crédité, dans les publications comme dans les produits.</span></div></li>
+          <li><i class="bi bi-arrow-return-left" aria-hidden="true"></i><div><b>Un retour aux communautés</b><span>Ce qui est construit avec une langue doit pouvoir servir à ceux qui la parlent.</span></div></li>
+          <li><i class="bi bi-person-badge" aria-hidden="true"></i><div><b>Une personne référente</b><span>Joignable de votre côté pendant toute la durée du projet.</span></div></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     4. CONDITIONS DE COLLABORATION
+     ====================================================================== -->
+<section class="kn-section kn-section--nue" id="conditions" aria-labelledby="conditions-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="conditions-titre">Conditions de collaboration</h2>
+      </div>
+      <p class="kn-chapo">Ces principes s'appliquent à toute collaboration. Ils sont précisés, projet par projet, dans l'accord que nous signons ensemble&nbsp;; en cas de différence, c'est l'accord signé qui fait foi.</p>
+    </div>
+    <div class="kn-accordeon">
+      <details open>
+        <summary><span><i class="bi bi-shield-check" aria-hidden="true"></i> 1. Consentement et souveraineté des données</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Aucun enregistrement n'est fait sans le consentement libre et éclairé de la personne, expliqué dans une langue qu'elle comprend. Toute personne enregistrée peut demander le retrait de ses données.</p>
+          <p>Les données linguistiques viennent des communautés et leur reviennent. Un partenaire peut les utiliser dans le cadre convenu&nbsp;; il n'en devient pas propriétaire et ne peut pas en restreindre l'accès aux communautés concernées.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-person-lock" aria-hidden="true"></i> 2. Données personnelles et anonymisation</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Les fichiers diffusés ne portent ni le nom des locuteurs ni d'information permettant de les identifier. Les métadonnées sont limitées à ce qui sert la recherche.</p>
+          <p>Le traitement des données personnelles respecte la législation tchadienne en la matière. Toute donnée transmise à un partenaire l'est dans le cadre d'une convention qui précise l'usage autorisé, la durée de conservation et les mesures de sécurité.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-unlock" aria-hidden="true"></i> 3. Ouverture et licences</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Notre règle par défaut est l'ouverture&nbsp;: les corpus, les méthodes et les modèles ont vocation à être publiés sous licence libre, une fois documentés et évalués. La licence de chaque ressource est fixée dans l'accord de projet et indiquée avec la ressource.</p>
+          <p>Une ressource apportée par un partenaire garde la licence choisie par son détenteur. Nous ne l'intégrons à un corpus ouvert que si cette licence le permet.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-pen" aria-hidden="true"></i> 4. Publications et paternité</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Les signataires d'un article sont ceux qui y ont réellement contribué&nbsp;: conception, collecte, annotation, analyse, rédaction. Les contributeurs tchadiens, y compris de terrain, sont crédités à la hauteur de leur rôle, et les ressources utilisées sont citées.</p>
+          <p>Toute publication issue d'un travail commun est relue par les deux parties avant soumission. Aucune partie ne publie seule des résultats obtenus avec les données de l'autre sans accord écrit.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-lightbulb" aria-hidden="true"></i> 5. Propriété intellectuelle</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Chaque partie reste propriétaire de ce qu'elle apporte. Ce qui est produit ensemble (données, code, modèles, textes) fait l'objet d'une clause dans l'accord, qui fixe la titularité et les droits d'usage de chacun.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-briefcase" aria-hidden="true"></i> 6. Usage commercial</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>L'usage commercial de données ou de modèles issus de Kalam-na est possible, mais il est encadré par un accord spécifique. Cet accord prévoit la mention de la source, un retour équitable vers les communautés de locuteurs et l'absence d'exclusivité sur une langue.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-slash-circle" aria-hidden="true"></i> 7. Usages que nous refusons</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Nous ne participons à aucun projet visant la surveillance de personnes ou de communautés, l'identification de locuteurs à leur insu, le profilage ethnique ou politique, la désinformation ou toute forme de discrimination. Un accord peut être suspendu si l'un de ces usages apparaît en cours de projet.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-rulers" aria-hidden="true"></i> 8. Rigueur scientifique</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Aucun modèle n'est publié ni annoncé avant d'avoir été évalué langue par langue, sur des données de test séparées et avec des locuteurs. Les résultats, y compris négatifs, sont rapportés avec leur méthode et leurs limites, de façon à pouvoir être reproduits.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-eye" aria-hidden="true"></i> 9. Confidentialité et indépendance</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Les informations échangées avant un accord sont traitées comme confidentielles. Un accord de confidentialité peut être signé à la demande du partenaire.</p>
+          <p>Un financement ne donne aucun droit sur les conclusions scientifiques. Les sources de financement de chaque projet sont mentionnées dans ses publications.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span><i class="bi bi-file-earmark-text" aria-hidden="true"></i> 10. Formalisation et fin de collaboration</span></summary>
+        <div class="kn-accordeon__corps">
+          <p>Selon son ampleur, une collaboration est formalisée par une lettre d'intention, un protocole d'accord ou une convention, complétés au besoin d'une convention de partage de données. Chaque document précise les objectifs, les livrables, le calendrier, les rôles et les conditions de sortie.</p>
+          <p>À la fin d'une collaboration, les données confiées sont rendues ou supprimées selon l'accord, et chacun conserve les droits qui y sont prévus.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     6. NOUS ÉCRIRE
+     ====================================================================== -->
+<section class="kn-section kn-section--nue" id="ecrire" aria-labelledby="ecrire-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="ecrire-titre">Nous écrire</h2>
+      </div>
+      <p class="kn-chapo">Les demandes de collaboration passent par courriel. Un message complet nous permet de vous répondre utilement dès le premier échange.</p>
+    </div>
+    <div class="kn-cecrire">
+      <div class="kn-cecrire__col">
+        <div class="kn-cmail" data-kn-mail data-u="tcatnoc" data-d="gro.krowteniadahc">
+          <button type="button" class="kn-cmail__bouton" aria-expanded="false" aria-controls="kn-cmail-revele">
+            <span class="kn-cmail__icone"><i class="bi bi-envelope-paper" aria-hidden="true"></i></span>
+            <span class="kn-cmail__texte"><b>Écrire à l'équipe</b><span>Cliquez pour afficher notre adresse</span></span>
+          </button>
+          <div class="kn-cmail__revele" id="kn-cmail-revele">
+            <p class="kn-cmail__adresse" data-kn-adresse></p>
+            <div class="kn-cmail__actions">
+              <a class="kn-cmini kn-cmini--plein" href="#ecrire" data-kn-ouvrir><i class="bi bi-send" aria-hidden="true"></i>Ouvrir ma messagerie</a>
+              <button type="button" class="kn-cmini" data-kn-copier-adresse><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copier l'adresse</span></button>
+            </div>
+          </div>
+          <noscript><p class="kn-cmail__note">Activez JavaScript pour afficher l'adresse.</p></noscript>
+        </div>
+        <ol class="kn-cliste">
+          <li><span><strong>Objet</strong>&nbsp;: «&nbsp;[Collaboration] Votre organisation – sujet en quelques mots&nbsp;».</span></li>
+          <li><span><strong>Qui vous êtes</strong>&nbsp;: organisation, pays, fonction, site web.</span></li>
+          <li><span><strong>La forme de collaboration</strong> envisagée, parmi les six ci-dessus.</span></li>
+          <li><span><strong>Les langues concernées</strong>, avec leur code ISO si vous le connaissez.</span></li>
+          <li><span><strong>L'objectif</strong>&nbsp;: ce que vous voulez obtenir et pour qui.</span></li>
+          <li><span><strong>Ce que vous apportez</strong>&nbsp;: données, expertise, financement, calcul, terrain.</span></li>
+          <li><span><strong>Le calendrier</strong> et les échéances fixes (appel à projets, conférence, rentrée).</span></li>
+          <li><span><strong>Vos contraintes</strong>&nbsp;: confidentialité, licence, conditions du financeur.</span></li>
+        </ol>
+        <p class="kn-cmail__note">Joignez si possible un document de présentation. Merci de ne pas envoyer de données personnelles ni d'enregistrements dans un premier courriel.</p>
+      </div>
+      <div class="kn-cmodele">
+        <div class="kn-cmodele__barre">
+          <span class="kn-cmodele__titre">Modèle de courriel</span>
+          <div class="kn-cmodele__actions">
+            <button type="button" class="kn-cmini" data-kn-copier-modele><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copier le modèle</span></button>
+            <a class="kn-cmini kn-cmini--plein" href="#ecrire" data-kn-ouvrir-modele><i class="bi bi-send" aria-hidden="true"></i>Ouvrir dans ma messagerie</a>
+          </div>
+        </div>
+<pre id="kn-modele" tabindex="0">Objet : [Collaboration] Organisation – Sujet
+
+Bonjour,
+
+Organisation : 
+Pays : 
+Nom et fonction : 
+Site web : 
+
+Forme de collaboration : 
+Langues concernées : 
+
+Objectif : 
+
+Ce que nous apportons : 
+
+Calendrier : 
+
+Contraintes éventuelles : 
+
+Cordialement,</pre>
+        <p class="kn-cmodele__legende">Copiez le modèle dans votre messagerie, ou ouvrez-le directement&nbsp;: l'objet et le texte seront déjà remplis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     7. QUESTIONS FRÉQUENTES
+     ====================================================================== -->
+<section class="kn-section kn-section--gris" id="questions" aria-labelledby="questions-titre">
+  <div class="kn-wrap">
+    <div class="kn-tete">
+      <div>
+        <h2 class="kn-titre" id="questions-titre">Questions fréquentes</h2>
+      </div>
+      <p class="kn-chapo">Quelques réponses avant de nous écrire.</p>
+    </div>
+    <div class="kn-accordeon">
+      <details>
+        <summary><span>Faut-il être au Tchad pour collaborer&nbsp;?</span></summary>
+        <div class="kn-accordeon__corps"><p>Non. Une grande partie du travail se fait à distance. Le travail de terrain, lui, se fait avec l'équipe et les communautés au Tchad.</p></div>
+      </details>
+      <details>
+        <summary><span>Pouvez-vous nous transmettre vos corpus&nbsp;?</span></summary>
+        <div class="kn-accordeon__corps"><p>Les corpus ne sont pas encore téléchargeables (voir <a href="corpus.html#manquant">ce qui n'est pas encore disponible</a>). Un accès dans le cadre d'une collaboration est possible, par une convention de données qui fixe l'usage autorisé.</p></div>
+      </details>
+      <details>
+        <summary><span>Travaillez-vous sur d'autres langues que les langues sara&nbsp;?</span></summary>
+        <div class="kn-accordeon__corps"><p>Oui. Les langues sara sont notre premier corpus, mais le programme couvre les langues du Tchad dans leur ensemble. Une collaboration peut porter sur n'importe laquelle des <a href="langues.html">127 langues du catalogue</a>, ou sur la langue des signes tchadienne.</p></div>
+      </details>
+      <details>
+        <summary><span>Un étudiant ou un chercheur seul peut-il proposer un projet&nbsp;?</span></summary>
+        <div class="kn-accordeon__corps"><p>Oui. Mémoires, thèses et projets individuels sont bienvenus, avec le même modèle de courriel. Précisez votre établissement et votre encadrant.</p></div>
+      </details>
+      <details>
+        <summary><span>Dans quelle langue vous écrire&nbsp;?</span></summary>
+        <div class="kn-accordeon__corps"><p>En français, Arabe ou Anglais.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     8. L'APPEL
+     ====================================================================== -->
+<section class="kn-rjoindre" aria-labelledby="appel-titre">
+  <div class="kn-wrap kn-rjoindre__inner">
+    <div>
+      <h2 class="kn-rjoindre__label" id="appel-titre">Proposer une collaboration</h2>
+      <p class="kn-rjoindre__appel">Une langue, une question, un jeu de données&nbsp;: écrivez-nous.</p>
+      <p class="kn-rjoindre__publics"><span>Laboratoires et universités</span><span>Institutions</span><span>Fondations</span><span>Entreprises</span><span>Associations</span></p>
+    </div>
+    <div class="kn-rjoindre__actions">
+      <a class="kn-btn kn-btn--encre" href="#ecrire" data-kn-ouvrir-modele>Écrire un courriel <i class="bi bi-envelope" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+<script>
+(function () {
+  var bloc = document.querySelector('[data-kn-mail]');
+  if (!bloc) return;
+  function inv(t) { return t.split('').reverse().join(''); }
+  function adresse() { return inv(bloc.getAttribute('data-u')) + '\u0040' + inv(bloc.getAttribute('data-d')); }
+  function copier(texte, bouton) {
+    var fini = function () {
+      var lib = bouton.querySelector('span'), ico = bouton.querySelector('i'), avant = lib.textContent;
+      bouton.classList.add('is-copie'); lib.textContent = 'Copié'; ico.className = 'bi bi-check2';
+      setTimeout(function () { bouton.classList.remove('is-copie'); lib.textContent = avant; ico.className = 'bi bi-clipboard'; }, 2000);
+    };
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(texte).then(fini, function () { secours(texte); fini(); }); }
+    else { secours(texte); fini(); }
+  }
+  function secours(texte) {
+    var z = document.createElement('textarea'); z.value = texte; z.setAttribute('readonly', '');
+    z.style.position = 'fixed'; z.style.opacity = '0'; document.body.appendChild(z); z.select();
+    try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(z);
+  }
+  function mailto(avecModele) {
+    var lien = 'mailto:' + adresse();
+    if (avecModele) {
+      var t = document.getElementById('kn-modele').textContent.replace(/\r/g, '');
+      var lignes = t.split('\n'), objet = lignes[0].replace(/^Objet\s*:\s*/, '');
+      var corps = lignes.slice(1).join('\n').replace(/^\n+/, '');
+      lien += '?subject=' + encodeURIComponent(objet) + '&body=' + encodeURIComponent(corps);
+    }
+    return lien;
+  }
+  var bouton = bloc.querySelector('.kn-cmail__bouton');
+  bouton.addEventListener('click', function () {
+    var ouvert = bloc.classList.toggle('is-ouvert');
+    bouton.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+    bloc.querySelector('[data-kn-adresse]').textContent = adresse();
+  });
+  bloc.querySelector('[data-kn-ouvrir]').addEventListener('click', function (e) { e.preventDefault(); window.location.href = mailto(false); });
+  bloc.querySelector('[data-kn-copier-adresse]').addEventListener('click', function () { copier(adresse(), this); });
+  var bm = document.querySelector('[data-kn-copier-modele]');
+  if (bm) bm.addEventListener('click', function () { copier(document.getElementById('kn-modele').textContent, this); });
+  document.querySelectorAll('[data-kn-ouvrir-modele]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); window.location.href = mailto(true); });
+  });
+})();
+</script>
+```

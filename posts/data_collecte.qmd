@@ -3,7 +3,7 @@ title: "Collecte des données sur les langues tchadiennes"
 subtitle: "Plateforme Kalam-na Voice, terrain, anonymisation et stockage"
 author: "Abdel-aziz Harane"
 date: "2025-02-12"
-date-modified: "2026-11-29"
+date-modified: "2026-03-04"
 categories: [Données, Article]
 
 draft: true
@@ -16,7 +16,7 @@ description: >-
   ouverts (ELAN, FLEx, SayMore) et stockage d'abord en local.
 toc: true
 toc-title: "Sur cette page"
-# mise à true quand les fichiers existent (voir les sections Kalam-na Voice).
+# mise à true quand mes fichiers ajoutés (voir les sections Kalam-na Voice).
 kv_captures: false
 kv_video: false
 ---

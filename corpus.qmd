@@ -252,7 +252,7 @@ include-after-body: _includes/footer.html
       <p class="kn-rjoindre__appel kn-rjoindre__appel--long">Si vous disposez de documents, d'enregistrements ou de travaux sur une langue tchadienne, la page Communauté décrit les modalités de contribution.</p>
     </div>
     <div class="kn-rjoindre__actions">
-      <a class="kn-btn kn-btn--encre" href="communaute.html">Communauté <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+      <a class="kn-btn kn-btn--encre" href="collaborer.html">Communauté <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>

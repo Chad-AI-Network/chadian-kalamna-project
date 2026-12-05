@@ -2,7 +2,6 @@
 title: "Corpus sara : seize langues; ce qu'il contient, ce qu'il permet, ce qui manque encore"
 author: "Équipe Kalam-na"
 date: "2026-11-03"
-date-modified: "2026-11-20"
 categories: [Données, Parole, Traduction]
 couverture: "assets/img/mosaique/couv-corpus.svg"
 image: "../assets/img/partage/couv-corpus.png"

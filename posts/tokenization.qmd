@@ -2,7 +2,7 @@
 title: "Tokenisation et langues tonales : ce que la recherche sait, ce qu'elle ignore (à l'instant t) et pourquoi les LLM n'en sont pas libérés"
 author: "Abdel-aziz Harane Abounounou"
 date: "2026-02-12"
-date-modified: "2026-11-29"
+date-modified: "2026-10-16"
 categories: [Tokenisation, Langues tonales, LLM, Afrique]
 couverture: "assets/img/mosaique/couv-jetons.svg"
 image: "../assets/img/partage/couv-sara.png"

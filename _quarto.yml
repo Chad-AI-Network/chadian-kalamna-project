@@ -53,6 +53,8 @@ website:
         href: corpus.qmd
       - text: "Blog"
         href: blog.qmd
+      - text: "Collaborer"
+        href: collaborer.qmd      
     right:
       - icon: github
         href: https://github.com/Chad-AI-Network/Corpus-Chadian-Languages

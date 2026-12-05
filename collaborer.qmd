@@ -69,7 +69,7 @@ aliases:
 </style>
 
 <!-- ======================================================================
-     1. OUVERTURE
+     1. OUVERTURE welcome 
      ====================================================================== -->
 <section class="kn-phero" aria-labelledby="collab-titre">
   <canvas class="kn-phero__trame" aria-hidden="true" data-trame></canvas>
@@ -93,7 +93,7 @@ aliases:
 </section>
 
 <!-- ======================================================================
-     2. LES FORMES DE COLLABORATION
+     2. Six ways to work together 
      ====================================================================== -->
 <section class="kn-section kn-section--nue kn-pquadrille" id="formes" aria-labelledby="formes-titre">
   <div class="kn-wrap">
@@ -142,7 +142,7 @@ aliases:
 </section>
 
 <!-- ======================================================================
-     3. CE QUE NOUS APPORTONS / CE QUE NOUS DEMANDONS
+     3. What each person brings
      ====================================================================== -->
 <section class="kn-section kn-section--gris" id="engagements" aria-labelledby="engagements-titre">
   <div class="kn-wrap">
@@ -181,7 +181,7 @@ aliases:
 </section>
 
 <!-- ======================================================================
-     4. CONDITIONS DE COLLABORATION
+      Conditions of collaboration
      ====================================================================== -->
 <section class="kn-section kn-section--nue" id="conditions" aria-labelledby="conditions-titre">
   <div class="kn-wrap">
@@ -264,8 +264,8 @@ aliases:
 
 
 <!-- ======================================================================
-     6. NOUS ÉCRIRE
-     ====================================================================== -->
+     write to us
+ -->
 <section class="kn-section kn-section--nue" id="ecrire" aria-labelledby="ecrire-titre">
   <div class="kn-wrap">
     <div class="kn-tete">
@@ -338,8 +338,8 @@ Cordialement,</pre>
 </section>
 
 <!-- ======================================================================
-     7. QUESTIONS FRÉQUENTES
-     ====================================================================== -->
+     FAQ 
+     ==================================== -->
 <section class="kn-section kn-section--gris" id="questions" aria-labelledby="questions-titre">
   <div class="kn-wrap">
     <div class="kn-tete">
@@ -374,8 +374,8 @@ Cordialement,</pre>
 </section>
 
 <!-- ======================================================================
-     8. L'APPEL
-     ====================================================================== -->
+      Call for contribution
+     ============================================== -->
 <section class="kn-rjoindre" aria-labelledby="appel-titre">
   <div class="kn-wrap kn-rjoindre__inner">
     <div>

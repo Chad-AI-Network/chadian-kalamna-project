@@ -233,7 +233,7 @@ include-after-body: _includes/footer.html
       <div>
         <h2 class="kn-titre" id="impact-titre">Impact et résultats attendus</h2>
       </div>
-      <p class="kn-chapo">Ce projet transformera la place des langues tchadiennes dans l'écosystème numérique, renforcera l'identité culturelle des communautés et facilitera leur accès aux technologies de l'information. En préservant la richesse linguistique du Tchad tout en l'ancrant dans la modernité, il contribuera à un développement technologique véritablement inclusif et culturellement pertinent.</p>
+      <p class="kn-chapo">Transformer la place des langues tchadiennes dans l'écosystème numérique, renforcer l'identité culturelle des communautés et faciliter leur accès aux technologies de l'information.</p>
     </div>
     <ul class="kn-pimpacts" data-cascade>
       <li class="kn-pimpact kn-rev">
@@ -276,7 +276,7 @@ include-after-body: _includes/footer.html
     </div>
 <div class="kn-valeurs">
   <div class="kn-valeurs__choix">
-    <p class="kn-valeurs__intro">Quatre valeurs fondamentales. Chacune se vérifie sur une page de ce site.</p>
+    <p class="kn-valeurs__intro">Quatre valeurs fondamentales.</p>
     <div class="kn-valeurs__liste" role="tablist" aria-label="Nos valeurs" aria-orientation="vertical">
       <button type="button" role="tab" id="val-onglet-1" aria-controls="val-panneau-1" aria-selected="true"><span class="kn-valeurs__num">01</span>Intégrité linguistique et scientifique</button>
       <button type="button" role="tab" id="val-onglet-2" aria-controls="val-panneau-2" aria-selected="false"><span class="kn-valeurs__num">02</span>Les communautés au cœur du projet</button>

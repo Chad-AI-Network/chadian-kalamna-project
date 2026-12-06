@@ -91,7 +91,7 @@ def main() -> None:
         if manquantes:
             raise SystemExit(f"data/i18n.json : clés absentes pour « {lang} » : {sorted(manquantes)}")
         # « Built for people » est un credo, pas une chaîne d'interface :
-        # il porte translate="no" et reste en anglais dans toutes les langues.
+        # il porte translate="no" and still in english.
         out = tpl.replace("@@ROOT@@", racine).replace("@@PAGE@@", page)
         out = re.sub(r"@@T:([a-z_]+)@@", lambda m: t[m.group(1)], out)
         (INC / nom).write_text(BANNER + out, encoding="utf-8")

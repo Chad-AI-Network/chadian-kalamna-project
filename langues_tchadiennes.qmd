@@ -1,8 +1,7 @@
 ---
 title: "Les langues du Tchad : combien, qui les parle, que deviennent-elles ?"
 author: "Équipe Kalam-na"
-date: "2026-11-26"
-date-modified: "2026-11-26"
+date: "2025-06-23"
 categories: [Langues, Tchad, Sociolinguistique]
 couverture: "assets/img/mosaique/couv-langues-tchad.svg"
 image: "../assets/img/partage/couv-langues-tchad.png"

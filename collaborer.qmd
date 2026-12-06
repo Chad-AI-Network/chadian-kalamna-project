@@ -376,6 +376,7 @@ Cordialement,</pre>
 <!-- ======================================================================
       Call for contribution
      ============================================== -->
+<!--     
 <section class="kn-rjoindre" aria-labelledby="appel-titre">
   <div class="kn-wrap kn-rjoindre__inner">
     <div>
@@ -388,6 +389,8 @@ Cordialement,</pre>
     </div>
   </div>
 </section>
+-->
+
 <script>
 (function () {
   var bloc = document.querySelector('[data-kn-mail]');

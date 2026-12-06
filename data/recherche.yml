@@ -45,8 +45,6 @@
   title: "Chapô de la section Contributions"
   texte: >-
     Les méthodes, les corpus et les choix d'ingénierie derrière nos travaux.
-    Aucun de ces articles n'a encore de DOI ni de version évaluée par les
-    pairs.
 
 #---------------------- axes
 - type: axe
@@ -141,22 +139,22 @@
     unite: "segments · 35 h 17 min"
     # Mêmes valeurs que data/langues_tchad.csv (colonne nb_audios).
     barres:
-      - {nom: "Mbay", valeur: 11645}
-      - {nom: "KabaNa", valeur: 5692}
-      - {nom: "Ngambay", valeur: 5628}
-      - {nom: "Bagirmi", valeur: 5521}
-      - {nom: "Sar", valeur: 3488}
-      - {nom: "Gulay", valeur: 3446}
-      - {nom: "Mango", valeur: 3417}
-      - {nom: "Nar", valeur: 3302}
-      - {nom: "Laka", valeur: 3164}
-      - {nom: "Gor", valeur: 2622}
-      - {nom: "Kulfa", valeur: 2395}
-      - {nom: "Bebote", valeur: 2153}
-      - {nom: "Daba", valeur: 2053}
-      - {nom: "Kaba", valeur: 1817}
-      - {nom: "Nangnda", valeur: 1694}
-      - {nom: "Ngam", valeur: 610}
+      - { nom: "Mbay", valeur: 11645 }
+      - { nom: "KabaNa", valeur: 5692 }
+      - { nom: "Ngambay", valeur: 5628 }
+      - { nom: "Bagirmi", valeur: 5521 }
+      - { nom: "Sar", valeur: 3488 }
+      - { nom: "Gulay", valeur: 3446 }
+      - { nom: "Mango", valeur: 3417 }
+      - { nom: "Nar", valeur: 3302 }
+      - { nom: "Laka", valeur: 3164 }
+      - { nom: "Gor", valeur: 2622 }
+      - { nom: "Kulfa", valeur: 2395 }
+      - { nom: "Bebote", valeur: 2153 }
+      - { nom: "Daba", valeur: 2053 }
+      - { nom: "Kaba", valeur: 1817 }
+      - { nom: "Nangnda", valeur: 1694 }
+      - { nom: "Ngam", valeur: 610 }
   liens:
     - genre: "Données"
       texte: "Corpus audio, détail par langue"
@@ -202,22 +200,22 @@
     unite: "lignes · français et anglais"
     # Mêmes valeurs que data/langues_tchad.csv (colonne lignes_traduction).
     barres:
-      - {nom: "Mbay", valeur: 14654}
-      - {nom: "Sar", valeur: 8037}
-      - {nom: "KabaNa", valeur: 7540}
-      - {nom: "Ngambay", valeur: 5251}
-      - {nom: "Bagirmi", valeur: 5248}
-      - {nom: "Laka", valeur: 3972}
-      - {nom: "Nangnda", valeur: 3778}
-      - {nom: "Gulay", valeur: 3500}
-      - {nom: "Mango", valeur: 3402}
-      - {nom: "Nar", valeur: 3127}
-      - {nom: "Ngam", valeur: 2811}
-      - {nom: "Gor", valeur: 2432}
-      - {nom: "Kulfa", valeur: 2421}
-      - {nom: "Kaba", valeur: 2116}
-      - {nom: "Bebote", valeur: 2075}
-      - {nom: "Daba", valeur: 1950}
+      - { nom: "Mbay", valeur: 14654 }
+      - { nom: "Sar", valeur: 8037 }
+      - { nom: "KabaNa", valeur: 7540 }
+      - { nom: "Ngambay", valeur: 5251 }
+      - { nom: "Bagirmi", valeur: 5248 }
+      - { nom: "Laka", valeur: 3972 }
+      - { nom: "Nangnda", valeur: 3778 }
+      - { nom: "Gulay", valeur: 3500 }
+      - { nom: "Mango", valeur: 3402 }
+      - { nom: "Nar", valeur: 3127 }
+      - { nom: "Ngam", valeur: 2811 }
+      - { nom: "Gor", valeur: 2432 }
+      - { nom: "Kulfa", valeur: 2421 }
+      - { nom: "Kaba", valeur: 2116 }
+      - { nom: "Bebote", valeur: 2075 }
+      - { nom: "Daba", valeur: 1950 }
   liens:
     - genre: "Données"
       texte: "Corpus de traduction, détail par langue"
@@ -374,10 +372,10 @@
     chiffre: "127"
     unite: "langues répertoriées"
     parts:
-      - {nom: "Afro-asiatique", valeur: 55}
-      - {nom: "Nilo-saharienne", valeur: 46}
-      - {nom: "Niger-Congo", valeur: 23}
-      - {nom: "Autres", valeur: 3}
+      - { nom: "Afro-asiatique", valeur: 55 }
+      - { nom: "Nilo-saharienne", valeur: 46 }
+      - { nom: "Niger-Congo", valeur: 23 }
+      - { nom: "Autres", valeur: 3 }
     lignes:
       - label: "État"
         puces: ["20 documentées", "16 avec corpus audio et de traduction"]

@@ -47,38 +47,4 @@ listing:
 ```{=html}
   </div>
 </section>
-
-<!-- ======================================================================
-     3. AUTRES DOCUMENTS
-     ====================================================================== -->
-<section class="kn-section kn-section--gris" id="documents" aria-labelledby="documents-titre">
-  <div class="kn-wrap">
-    <div class="kn-tete">
-      <div>
-        <h2 class="kn-titre" id="documents-titre">Autres documents</h2>
-      </div>
-      <p class="kn-chapo">Deux pièces du dossier ne sont pas des articles datés&nbsp;: elles n'apparaissent donc pas dans la liste ci-dessus, mais font partie des travaux publiés.</p>
-    </div>
-    <ul class="kn-bdocs" data-cascade>
-      <li class="kn-rev">
-        <a class="kn-bdoc" href="modelisation_language.html">
-          <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-onde.svg" alt="" width="36" height="36"></span>
-          <span class="kn-bdoc__genre">Note <i>Sans date dans le dossier d'origine</i></span>
-          <span class="kn-bdoc__titre" role="heading" aria-level="3">Méthodes et modèles</span>
-          <span class="kn-bdoc__texte">Les trois obstacles à la modélisation du langage pour les langues tchadiennes — absence de corpus textuels, variabilité orthographique, multilinguisme des locuteurs — et les techniques envisagées&nbsp;: n-grammes, plongements lexicaux, transformeurs.</span>
-          <span class="kn-lien-fleche">Lire la note</span>
-        </a>
-      </li>
-      <li class="kn-rev">
-        <a class="kn-bdoc" href="langues_tchadiennes.html">
-          <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-bulle.svg" alt="" width="36" height="36"></span>
-          <span class="kn-bdoc__genre">Présentation <i translate="no">Abdel-aziz Harane</i></span>
-          <span class="kn-bdoc__titre" role="heading" aria-level="3">Projet NLP des langues tchadiennes</span>
-          <span class="kn-bdoc__texte">Support de présentation sur les langues du Tchad et le traitement automatique du langage appliqué à ces langues. Diapositives consultables dans le navigateur, exportables en PDF.</span>
-          <span class="kn-lien-fleche">Ouvrir les diapositives</span>
-        </a>
-      </li>
-    </ul>
-  </div>
-</section>
 ```

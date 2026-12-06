@@ -27,13 +27,5 @@ body-classes: kn-page-langue
 
 **5 248 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
 
-
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Massenya</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Sultanat du Baguirmi</dd></div><div class="kn-lfiche__fait"><dt>Code de l&#x27;atlas</dt><dd>bmi</dd></div></dl>
-```
-
-
 [← Revenir au catalogue des langues](../langues.qmd#bmi)
 

@@ -31,12 +31,6 @@ Construit sur le vocabulaire de la langue après comparaison de BPE, SentencePie
 Démarche détaillée dans [Tokenization des langues tchadiennes](../posts/tokenization.qmd).
 -->
 
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Moussoro</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Lingua franca nationale</dd></div></dl>
-```
-
 
 [← Revenir au catalogue des langues](../langues.qmd#shu)
 

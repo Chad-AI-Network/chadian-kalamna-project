@@ -94,7 +94,7 @@ include-after-body: _includes/footer.html
       </div>
       <div class="kn-rdeux__p kn-rdeux__p--avec kn-rev">
         <p class="kn-rdeux__quand"><span aria-hidden="true"></span>Avec Kalam-na</p>
-        <h3>Seize langues documentées, deux modèles en cours d'affinage.</h3>
+        <h3>vingt langues documentées, trois modèles en cours d'affinage.</h3>
         <ul class="kn-rdeux__schema">
           <li><b>Corpus de parole</b><span class="kn-retat kn-retat--realise">58&#8239;647 segments, 16 langues</span></li>
           <li><b>Corpus de traduction</b><span class="kn-retat kn-retat--realise">72&#8239;314 lignes, 16 langues</span></li>

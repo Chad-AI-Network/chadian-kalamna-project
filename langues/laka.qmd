@@ -28,12 +28,6 @@ body-classes: kn-page-langue
 **3 972 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
 
 
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Doba</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Sara Propre</dd></div><div class="kn-lfiche__fait"><dt>À vérifier</dt><dd>Nommée « Laga [lap] » dans l&#x27;article Sara, « Laka [lap] » dans l&#x27;inventaire Ethnologue — même code ISO, graphie du nom à trancher.</dd></div><div class="kn-lfiche__fait"><dt>Code de l&#x27;atlas</dt><dd>L&#x27;atlas porte cette langue sous le code « lak ». lak n&#x27;existe pas dans le registre ISO 639-3 ; Glottolog le rattache au laka de Lau, au Nigeria. Le laka du Tchad a pour code lap.</dd></div></dl>
-```
-
 
 [← Revenir au catalogue des langues](../langues.qmd#lap)
 

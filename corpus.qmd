@@ -131,7 +131,7 @@ include-after-body: _includes/footer.html
         <span class="kn-pix kn-pix--grand"><img src="assets/img/mosaique/picto-jetons.svg" alt="" width="36" height="36"></span>
         <h3>Arabe tchadien</h3>
         <p>Un travail de collecte et de structuration a par ailleurs été mené sur l'<strong>arabe tchadien</strong> (<em>shu</em>) à partir de sources hétérogènes (textes religieux, proverbes, vocabulaires, grammaires, entre autres) avec R et Python.</p>
-        <a class="kn-lien-fleche" href="posts/catalogue_127_langues_tchadiennes.html">Collecte des données sur les langues tchadiennes</a>
+        <a class="kn-lien-fleche" href="posts/catalogue_127_langues.html">Collecte des données sur les langues tchadiennes</a>
       </li>
     </ul>
   </div>

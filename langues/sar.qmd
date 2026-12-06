@@ -95,12 +95,6 @@ L'étude annonce **32 caractères**, la liste publiée en compte **34**. Le cara
 :::
 
 
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Sarh, Kyabe</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Sara centrale</dd></div><div class="kn-lfiche__fait"><dt>À vérifier</dt><dd>L&#x27;article Sara (2025) associait « Sar » au code [bjv] ; l&#x27;inventaire donne Sar [mwm] et attribue [bjv] au bedjond, que le projet collecte sous les noms Nangnda et Bediondo (novembre 2026).</dd></div></dl>
-```
-
 
 [← Revenir au catalogue des langues](../langues.qmd#mwm)
 

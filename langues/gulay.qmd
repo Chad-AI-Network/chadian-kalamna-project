@@ -28,12 +28,5 @@ body-classes: kn-page-langue
 **3 500 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
 
 
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Moundou</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Tchadique ouest</dd></div></dl>
-```
-
-
 [← Revenir au catalogue des langues](../langues.qmd#gvl)
 

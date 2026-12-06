@@ -28,12 +28,6 @@ body-classes: kn-page-langue
 **3 778 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
 
 
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>Zone Bediondo</dd></div><div class="kn-lfiche__fait"><dt>À vérifier</dt><dd>Collectée par le projet sous les noms Nangnda et Bediondo, qui désignent le bedjond [bjv]. L&#x27;article Sara (2025) la nommait « Bebiondo (Nangnda) », sans code, et attribuait [bjv] à « Sar ».</dd></div></dl>
-```
-
 
 [← Revenir au catalogue des langues](../langues.qmd#bjv)
 

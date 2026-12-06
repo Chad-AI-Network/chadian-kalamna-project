@@ -27,12 +27,5 @@ body-classes: kn-page-langue
 **7 540 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
 
 
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Inventaire</dt><dd>Absente de l&#x27;inventaire Ethnologue pour le Tchad et sans code ISO 639-3 : elle ne figure pas au catalogue, mais son corpus compte dans les volumes publiés.</dd></div></dl>
-```
-
-
 [← Revenir au catalogue des langues](../langues.qmd)
 

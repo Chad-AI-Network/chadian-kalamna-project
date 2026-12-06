@@ -10,7 +10,7 @@
     <p class="kn-chiffre__n"><b data-compte="20" translate="no">20</b></p>
     <div class="kn-chiffre__cases" aria-hidden="true"><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i><i class="doc"></i></div>
     <h3>Documentées</h3>
-    <p>Corpus, alphabet, échantillon ou outil publié.</p>
+    <p>Corpus, alphabet, échantillon ou outil publié</p>
   </li>
   <li class="kn-chiffre kn-rev">
     <p class="kn-chiffre__n"><b data-compte="16" translate="no">16</b></p>

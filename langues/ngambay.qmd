@@ -95,11 +95,6 @@ L'étude annonce **32 caractères**, la liste publiée en compte **34**. Le cara
 :::
 
 
-## Compléments
-
-```{=html}
-<dl class="kn-lfiche__liste"><div class="kn-lfiche__fait"><dt>Localités citées</dt><dd>N&#x27;Djamena</dd></div><div class="kn-lfiche__fait"><dt>Note de terrain</dt><dd>Lingua franca du sud</dd></div></dl>
-```
 
 
 [← Revenir au catalogue des langues](../langues.qmd#sba)

@@ -344,8 +344,11 @@ def main() -> None:
     s = round((resume["total_minutes"] % 1) * 60)
     print(f"{OUT.relative_to(ROOT)} écrit.")
     desc = descriptions()
-    DESC_OUT.write_text(json.dumps(desc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{DESC_OUT.relative_to(ROOT)} écrit ({len(desc)} descriptions).")
+    if desc:
+        DESC_OUT.write_text(json.dumps(desc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"{DESC_OUT.relative_to(ROOT)} écrit ({len(desc)} descriptions).")
+    else:   # ne jamais vider les fiches si data/langues_descriptions.md manque
+        print("ATTENTION : data/langues_descriptions.md absent ou vide, anciennes descriptions gardées.")
     print(f"  langues répertoriées     : {resume['repertoriees']}")
     print(f"  langues documentées      : {resume['documentees']}")
     print(f"  langues à corpus audio   : {resume['corpus_audio']}")

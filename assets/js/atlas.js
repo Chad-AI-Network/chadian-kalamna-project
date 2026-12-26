@@ -17,7 +17,8 @@
   "use strict";
 
   var hote = document.getElementById("kn-atlas");
-  if (!hote) return;
+  if (!hote || hote.dataset.demarre) return;
+  hote.dataset.demarre = "1"; // une seule fois, même si le script est inclus deux fois
 
   var ROOT = (function () {
     var l = document.querySelector('link[href$="assets/css/kalam-na.css"]');

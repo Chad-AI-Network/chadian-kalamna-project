@@ -63,4 +63,5 @@ include-after-body: _includes/footer.html
   <p class="kn-note">Les données restent consultables dans le
   <a href="langues.qmd">catalogue des langues</a>.</p>
 </noscript>
+<script src="assets/js/atlas.js" defer></script>
 ```

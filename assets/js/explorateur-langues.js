@@ -1,18 +1,16 @@
 /* ==========================================================================
-   Kalam-na — catalogue des langues du Tchad
+   Kalam-na (catalogue des langues du Tchad)
    --------------------------------------------------------------------------
-   Lit assets/data/langues.json (projection de data/langues_tchad.csv) et rend
-   le catalogue des 127 langues : recherche instantanée, composition par
+  qulque fonctionnalites recherche instantanée, composition par
    famille (cliquable), filtres, tri par en-tête, affichage progressif, et une
    fiche par langue avec navigation précédente / suivante.
 
    Règles :
    * Une rubrique vide n'est pas affichée. Rien n'est comblé.
    * Les sources ne sont pas répétées champ par champ : elles sont regroupées
-     en pied de fiche, chaque champ y étant rattaché à son origine.
+     en pied de fiche, chaque champ y étant rattaché à son origine
    * Les données linguistiques (noms, codes, classifications) portent
-     translate="no" : la traduction automatique de l'interface ne doit pas
-     les altérer.
+     translate="no" : pour eviter que traduction automatique de l'interface les altere
    * Après chaque rendu, l'événement « kn:contenu-rendu » permet à la couche
      de traduction de traiter le contenu ajouté.
    ========================================================================== */
@@ -34,19 +32,17 @@
   var SOURCES = {
     eth: "Ethnologue (SIL), fiche pays Tchad",
     glotto: "Glottolog 5.2",
-    atlas:
-      "Atlas linguistique fourni au projet (juin 2026) — provenance non établie, effectifs non recoupés",
-    sara: "Kalam-na, décompte du corpus sara (novembre 2026)",
+    atlas: "Atlas linguistique; programme Kalam-na",
   };
   var BRANCHES = { Chadic: "Tchadique", Semitic: "Sémitique" };
-  // Repris du tableau des six familles (inventaire Ethnologue pour le Tchad).
+  // tableau des six familles
   var FAMILLES = {
     "Afro-asiatique":
-      "Les langues tchadiques — kotoko, masa, dangla, sokoro — et les variétés d'arabe.",
+      "Les langues tchadiques (kotoko, masa, dangla, sokoro) et les variétés d'arabe.",
     "Nilo-saharienne":
       "Le soudanique central, dont l'ensemble sara-baguirmi, le saharien, le maban, le tama, le daju et le fur.",
     "Niger-Congo":
-      "Les langues adamawa — bua, mbum, kim, day — et les variétés peules.",
+      "Les langues adamawa (bua, mbum, kim, day) et les variétés peules.",
     Isolat: "Le laal, sans parent établi.",
     "Langue des signes": "La langue des signes tchadienne.",
     "Non classée": "Le kujarge, dont le rattachement reste discuté.",
@@ -96,20 +92,58 @@
       m = Math.round(min % 60);
     return h ? h + " h " + String(m).padStart(2, "0") : m + " min";
   }
-  function provinces(l) {
-    var p = (l.region_atlas || "").split(" ; ").filter(Boolean);
-    return p;
+  // Régions affichées)
+  // et régions du filtre (toutes celles citées) : build_langues.py.
+  function regionsDe(l) {
+    return l.regions || [];
+  }
+  function regionsFiltre(l) {
+    return l.regions_filtre || l.regions || [];
   }
   function graphies(l) {
-    return [l.nom, l.iso, l.nom_atlas, l.nom_ethnologue, l.glottocode]
+    return [
+      l.nom,
+      l.nom_int,
+      l.iso,
+      l.nom_atlas,
+      l.nom_ethnologue,
+      l.glottocode,
+      l.autres_noms,
+    ]
       .filter(Boolean)
       .map(norm)
       .join(" ");
   }
+  // Recherche par lieu : villes et villages cités, régions, et texte de localisation ;
+  // on ne compare que des débuts de mots, à partir de trois lettres.
+  function motsLieu(s) {
+    return " " + norm(s).replace(/[^a-z0-9ɓɗŋə]+/g, " ") + " ";
+  }
+  function lieuTrouve(l, q) {
+    q = motsLieu(q).trim();
+    if (q.length < 3) return "";
+    var c = (l.lieux_cites || []).concat(regionsFiltre(l));
+    for (var i = 0; i < c.length; i++)
+      if (motsLieu(c[i]).indexOf(" " + q) !== -1) return c[i];
+    return l.localisation && motsLieu(l.localisation).indexOf(" " + q) !== -1
+      ? "localisation"
+      : "";
+  }
   function autresNoms(l) {
-    return [l.nom_atlas, l.nom_ethnologue].filter(function (x, i, t) {
-      return x && x !== l.nom && t.indexOf(x) === i;
-    });
+    var vus = {},
+      res = [];
+    vus[norm(l.nom)] = true;
+    vus[norm(l.nom_int)] = true; // déjà entre parenthèses
+    [l.nom_atlas, l.nom_ethnologue]
+      .concat((l.autres_noms || "").split(","))
+      .forEach(function (x) {
+        x = (x || "").trim();
+        var k = norm(x);
+        if (!x || vus[k] || x === "Chad") return;
+        vus[k] = true;
+        res.push(x);
+      });
+    return res;
   }
   function branche(l) {
     var c = (l.classification || "").split(" > ");
@@ -126,6 +160,41 @@
   function aLocuteurs(l) {
     return (
       l.locuteurs !== null && l.locuteurs !== undefined && l.locuteurs !== ""
+    );
+  }
+  function population(l) {
+    if (l.statut === "éteinte")
+      return '<span class="kn-cat__eteinte">éteinte</span>';
+    if (!aLocuteurs(l)) return "";
+    return (
+      '<span class="kn-num">' +
+      nf.format(l.locuteurs) +
+      "</span>" +
+      (l.locuteurs_max
+        ? ' à <span class="kn-num">' + nf.format(l.locuteurs_max) + "</span>"
+        : "")
+    );
+  }
+  function autresChiffres(l) {
+    var a = l.locuteurs_autres || [];
+    if (!a.length) return "";
+    return (
+      '<div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Autres estimations</dt><dd><ul class="kn-lfiche__chiffres">' +
+      a
+        .map(function (x) {
+          return (
+            "<li><b>" +
+            e(x.valeur) +
+            "</b>" +
+            (x.annee ? " (" + e(x.annee) + ")" : "") +
+            (x.source
+              ? ' <span class="kn-lfiche__detail">' + e(x.source) + "</span>"
+              : "") +
+            "</li>"
+          );
+        })
+        .join("") +
+      "</ul></dd></div>"
     );
   }
   function noTr(html) {
@@ -151,7 +220,11 @@
     );
   }
   function vitaliteTexte(l) {
-    if (!l.egids) return "";
+    if (!l.egids)
+      return l.aes
+        ? e(l.aes.charAt(0).toUpperCase() + l.aes.slice(1)) +
+            ' <span class="kn-cat__code">AES · Glottolog</span>'
+        : "";
     return (
       e(l.egids_libelle || "") +
       ' <span class="kn-cat__code" translate="no">EGIDS ' +
@@ -166,7 +239,11 @@
         '<span class="kn-res kn-res--audio">Audio' +
           (l.duree_min
             ? ' <b translate="no">' + duree(l.duree_min) + "</b>"
-            : "") +
+            : l.audio_heures_brutes
+              ? ' <b translate="no">&gt; ' +
+                nf.format(l.audio_heures_brutes) +
+                " h</b>"
+              : "") +
           "</span>",
       );
     }
@@ -216,7 +293,13 @@
 
     // en-tête
     var aussi = autresNoms(l);
-    dlg.querySelector(".kn-lfiche__nom").innerHTML = noTr(e(l.nom));
+    dlg.querySelector(".kn-lfiche__nom").innerHTML =
+      noTr(e(l.nom)) +
+      (l.nom_par
+        ? ' <span class="kn-lfiche__par" translate="no">(' +
+          e(l.nom_par) +
+          ")</span>"
+        : "");
     dlg.querySelector(".kn-lfiche__ids").innerHTML =
       (l.iso
         ? '<span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> ' +
@@ -238,29 +321,57 @@
 
     // faits essentiels
     var br = branche(l);
-    var prov = provinces(l);
+    var reg = regionsDe(l);
     var faits =
       fait("Famille", e(l.phylum), br ? e(br) : "") +
       fait(
-        "Locuteurs (L1)",
-        aLocuteurs(l)
-          ? '<span class="kn-num">' + nf.format(l.locuteurs) + "</span>"
+        "Population",
+        population(l),
+        aLocuteurs(l) && l.statut !== "éteinte"
+          ? l.locuteurs_source
+            ? e(l.locuteurs_source) +
+              (l.locuteurs_annee ? ", " + e(l.locuteurs_annee) : "")
+            : "du groupe au Tchad, tableau du projet"
           : "",
-        "",
+      ) +
+      autresChiffres(l) +
+      fait("Total mondial", l.total_mondial ? e(l.total_mondial) : "") +
+      fait(
+        "Statut",
+        l.statut ? e(l.statut.charAt(0).toUpperCase() + l.statut.slice(1)) : "",
       ) +
       fait(
         "Vitalité",
-        l.egids ? jauge(l) + " " + vitaliteTexte(l) : "",
+        l.egids ? jauge(l) + " " + vitaliteTexte(l) : vitaliteTexte(l),
         l.risque ? "risque " + e(l.risque.toLowerCase()) : "",
       ) +
       fait(
-        prov.length > 1 ? "Provinces" : "Province",
-        prov.length ? e(prov.join(", ")) : l.region ? e(l.region) : "",
-      );
+        reg.length > 1 ? "Régions" : "Région",
+        reg.length ? e(reg.join(", ")) : "",
+      ) +
+      fait(
+        "Langue véhiculaire",
+        (l.regions_vehiculaires || []).length
+          ? l.regions_vehiculaires.length >= 23
+            ? "dans les 23 régions"
+            : e(l.regions_vehiculaires.join(", "))
+          : "",
+      ) +
+      fait(
+        "Aussi parlée",
+        (l.pays_ajout || []).length ? e(l.pays_ajout.join(", ")) : "",
+      ) +
+      (l.note_complement
+        ? '<div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>À savoir</dt><dd>' +
+          e(l.note_complement) +
+          "</dd></div>"
+        : "") +
+      (l.localisation
+        ? '<div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt><dd>' +
+          e(l.localisation) +
+          "</dd></div>"
+        : "");
     src("Famille", SOURCES.eth);
-    if (aLocuteurs(l) || l.egids || prov.length)
-      src("Provinces, locuteurs et vitalité", SOURCES.atlas);
-    else if (l.region) src("Zone citée", (l.source || "").split(" ; ").pop());
 
     // classification
     var lignee = "";
@@ -299,12 +410,16 @@
       if (l.corpus_audio) {
         items.push(
           "<li><b>Corpus audio</b><span>" +
-            (l.nb_audios
-              ? '<span class="kn-num">' +
-                nf.format(l.nb_audios) +
-                "</span> segments" +
-                (l.duree_min ? ", " + duree(l.duree_min) + " de parole" : "")
-              : "constitué") +
+            (l.audio_heures_brutes
+              ? 'plus de <span class="kn-num">' +
+                nf.format(l.audio_heures_brutes) +
+                "</span> h d'audio brut"
+              : l.nb_audios
+                ? '<span class="kn-num">' +
+                  nf.format(l.nb_audios) +
+                  "</span> segments" +
+                  (l.duree_min ? ", " + duree(l.duree_min) + " de parole" : "")
+                : "constitué") +
             "</span></li>",
         );
         src("Corpus audio", SOURCES.sara);
@@ -313,7 +428,8 @@
         items.push(
           "<li><b>Corpus de traduction</b><span>" +
             (l.lignes_traduction
-              ? '<span class="kn-num">' +
+              ? (l.lignes_plus_de ? "plus de " : "") +
+                '<span class="kn-num">' +
                 nf.format(l.lignes_traduction) +
                 "</span> lignes, français et anglais"
               : "paires langue ↔ français") +
@@ -321,6 +437,10 @@
         );
       if (l.alphabet)
         items.push("<li><b>Alphabet</b><span>relevé et publié</span></li>");
+      if (l.ressources_note)
+        items.push(
+          '<li class="kn-lfiche__res-note">' + e(l.ressources_note) + "</li>",
+        );
       if (l.echantillon)
         items.push(
           "<li><b>Échantillon sonore</b><span>en écoute sur la page de la langue</span></li>",
@@ -348,27 +468,6 @@
           : "");
     }
 
-    // compléments : seulement ce qui apporte une information
-    var compl = [];
-    if (l.localite) compl.push(fait("Localités citées", e(l.localite)));
-    if (l.notes_atlas && !/^Ethnologue:/i.test(l.notes_atlas))
-      compl.push(fait("Note de terrain", e(l.notes_atlas)));
-    if (l.arbitrage) compl.push(fait("À vérifier", e(l.arbitrage)));
-    if (l.atlas_motif) {
-      compl.push(
-        fait(
-          "Code de l'atlas",
-          "L'atlas porte cette langue sous le code " +
-            noTr("<code>" + e(l.atlas_iso_fichier) + "</code>") +
-            ". " +
-            e(l.atlas_motif),
-        ),
-      );
-    }
-    var complHTML = compl.length
-      ? '<dl class="kn-lfiche__liste">' + compl.join("") + "</dl>"
-      : "";
-
     // sources : regroupées, sans doublon
     var vus = {},
       lignesSrc = [];
@@ -379,7 +478,7 @@
       }
       if (vus[s[1]].indexOf(s[0]) === -1) vus[s[1]].push(s[0]);
     });
-    var piedSources = ""; // les sources ne sont pas affichées dans la fiche
+    var piedSources = ""; //sources
 
     dlg.querySelector(".kn-lfiche__corps").innerHTML =
       '<dl class="kn-lfiche__faits">' +
@@ -387,12 +486,55 @@
       "</dl>" +
       rubrique("Classification", lignee) +
       rubrique("Ressources Kalam-na", res, "kn-lfiche__rubrique--res") +
-      rubrique("Compléments", complHTML) +
+      (l.iso
+        ? '<p class="kn-lfiche__atlas"><a class="kn-btn kn-btn--ghost" href="' +
+          ROOT +
+          "atlas.html#langue=" +
+          e(l.iso) +
+          '">Voir sur l\'atlas linguistique <span aria-hidden="true">&rarr;</span></a></p>'
+        : "") +
+      (l.iso ? '<div class="kn-lrecit" data-kn-recit hidden></div>' : "") +
       piedSources;
     dlg.querySelector(".kn-lfiche__corps").scrollTop = 0;
     document.dispatchEvent(
       new CustomEvent("kn:contenu-rendu", { detail: { racine: dlg } }),
     );
+    if (l.iso) poserDescription(l.iso, dlg);
+  }
+
+  // ------------------------------------------------- description de la langue
+  // Texte long (peuple, histoire, culture, recherche) tiré de
+  // data/langues_descriptions.md par build_langues.py.
+  var DESCRIPTIONS = null,
+    attente = null;
+  function chargerDescriptions() {
+    if (DESCRIPTIONS) return Promise.resolve(DESCRIPTIONS);
+    if (!attente) {
+      attente = fetch(ROOT + "assets/data/langues_descriptions.json")
+        .then(function (r) {
+          return r.ok ? r.json() : {};
+        })
+        .catch(function () {
+          return {};
+        })
+        .then(function (d) {
+          DESCRIPTIONS = d;
+          return d;
+        });
+    }
+    return attente;
+  }
+  function poserDescription(iso, dlg) {
+    var bloc = dlg.querySelector("[data-kn-recit]");
+    if (!bloc) return;
+    chargerDescriptions().then(function (d) {
+      if (dlg.querySelector("[data-kn-recit]") !== bloc || !d[iso]) return;
+      bloc.innerHTML = d[iso];
+      bloc.hidden = false;
+      document.dispatchEvent(
+        new CustomEvent("kn:contenu-rendu", { detail: { racine: bloc } }),
+      );
+    });
   }
 
   // ------------------------------------------------------------ chargement
@@ -403,6 +545,13 @@
     })
     .then(function (data) {
       var langues = data.langues;
+      // nom français d'abord (data/noms_francais.csv), nom du catalogue entre parenthèses
+      langues.forEach(function (l) {
+        l.nom_int = l.nom;
+        if (l.nom_fr) l.nom = l.nom_fr;
+        l.nom_par =
+          l.nom_int !== l.nom ? l.nom_int.replace(/\s*\((.*)\)/, ", $1") : "";
+      });
       langues.forEach(function (l, i) {
         l.__i = i;
       });
@@ -478,9 +627,9 @@
         '<p class="kn-compo__desc" id="kn-compo-desc" aria-live="polite"></p>' +
         "</div>" +
         '<div class="kn-outils">' +
-        '<div class="kn-recherche"><label class="kn-sr" for="kn-q">Rechercher une langue</label>' +
+        '<div class="kn-recherche"><label class="kn-sr" for="kn-q">Rechercher une langue, une ville ou un village</label>' +
         '<svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>' +
-        '<input type="search" id="kn-q" autocomplete="off" spellcheck="false" placeholder="Nom, code ISO ou autre graphie">' +
+        '<input type="search" id="kn-q" autocomplete="off" spellcheck="false" placeholder="Langue, code ISO, ville ou village">' +
         "</div>" +
         '<div class="kn-filtres">' +
         champ(
@@ -497,7 +646,7 @@
         ) +
         champ(
           "kn-region",
-          "Province",
+          "Région",
           '<select id="kn-region">' +
             opt("", "Toutes") +
             f.regions
@@ -537,7 +686,7 @@
           '<select id="kn-tri">' +
             opt("nom", "Nom") +
             opt("famille", "Famille") +
-            opt("locuteurs", "Locuteurs") +
+            opt("locuteurs", "Population") +
             opt("vitalite", "Vitalité") +
             opt("audio", "Volume audio") +
             "</select>",
@@ -552,8 +701,8 @@
         "<thead><tr>" +
         '<th scope="col" data-tri="nom" aria-sort="ascending"><button type="button">Langue</button></th>' +
         '<th scope="col" data-tri="famille"><button type="button">Famille</button></th>' +
-        '<th scope="col">Provinces</th>' +
-        '<th scope="col" class="kn-table__num" data-tri="locuteurs"><button type="button">Locuteurs</button></th>' +
+        '<th scope="col">Région</th>' +
+        '<th scope="col" class="kn-table__num" data-tri="locuteurs"><button type="button">Population</button></th>' +
         '<th scope="col" data-tri="vitalite"><button type="button">Vitalité</button></th>' +
         '<th scope="col" data-tri="audio"><button type="button">Ressources Kalam-na</button></th>' +
         '</tr></thead><tbody id="kn-cat-body"></tbody></table></div>' +
@@ -589,7 +738,7 @@
       var CHAMPS = ["q", "famille", "region", "risque", "statut", "tri"];
       var LIBELLES = {
         famille: "Famille",
-        region: "Province",
+        region: "Région",
         risque: "Vitalité",
         statut: "Ressources",
       };
@@ -629,9 +778,15 @@
         var q = norm(etat.q);
         return langues
           .filter(function (l) {
-            if (q && graphies(l).indexOf(q) === -1) return false;
+            l._lieu = "";
+            if (
+              q &&
+              graphies(l).indexOf(q) === -1 &&
+              !(l._lieu = lieuTrouve(l, etat.q))
+            )
+              return false;
             if (etat.famille && l.phylum !== etat.famille) return false;
-            if (etat.region && provinces(l).indexOf(etat.region) === -1)
+            if (etat.region && regionsFiltre(l).indexOf(etat.region) === -1)
               return false;
             if (etat.risque && l.risque !== etat.risque) return false;
             if (etat.statut === "documentee" && !l.documentee) return false;
@@ -643,14 +798,19 @@
       }
 
       function ligne(l) {
-        var prov = provinces(l);
+        var prov = regionsDe(l);
         var provHTML = prov.length
-          ? e(prov.slice(0, 2).join(", ")) +
+          ? (l._lieu &&
+            l._lieu !== "localisation" &&
+            prov.indexOf(l._lieu) === -1
+              ? '<span class="kn-table__lieu">' + e(l._lieu) + "</span>"
+              : "") +
+            e(prov.slice(0, 2).join(", ")) +
             (prov.length > 2
               ? ' <span class="kn-cat__plus">+' + (prov.length - 2) + "</span>"
               : "")
-          : l.region
-            ? '<span class="kn-cat__faible">' + e(l.region) + "</span>"
+          : (l.regions_vehiculaires || []).length >= 23
+            ? "Toutes (véhiculaire)"
             : "";
         var aussi = autresNoms(l);
         var br = branche(l);
@@ -664,6 +824,11 @@
           '<td class="kn-table__langue" data-th="Langue"><span class="kn-table__nom ling" translate="no">' +
           e(l.nom) +
           "</span>" +
+          (l.nom_par
+            ? ' <span class="kn-table__par" translate="no">(' +
+              e(l.nom_par) +
+              ")</span>"
+            : "") +
           (l.iso
             ? '<span class="kn-table__iso" translate="no">' +
               e(l.iso) +
@@ -671,7 +836,8 @@
             : "") +
           (aussi.length
             ? '<span class="kn-table__aussi">aussi <span translate="no">' +
-              e(aussi.join(", ")) +
+              e(aussi.slice(0, 4).join(", ")) +
+              (aussi.length > 4 ? "…" : "") +
               "</span></span>"
             : "") +
           "</td>" +
@@ -680,13 +846,11 @@
           "</span>" +
           (br ? '<span class="kn-table__branche">' + e(br) + "</span>" : "") +
           "</td>" +
-          '<td data-th="Provinces" class="kn-table__prov">' +
+          '<td data-th="Région" class="kn-table__prov">' +
           provHTML +
           "</td>" +
-          '<td data-th="Locuteurs" class="kn-table__num">' +
-          (aLocuteurs(l)
-            ? '<span class="kn-num">' + nf.format(l.locuteurs) + "</span>"
-            : "") +
+          '<td data-th="Population" class="kn-table__num">' +
+          population(l) +
           "</td>" +
           '<td data-th="Vitalité" class="kn-table__vit">' +
           (l.egids
@@ -694,7 +858,11 @@
               '<span class="kn-table__vitlib">' +
               e(l.egids_libelle || "") +
               "</span>"
-            : "") +
+            : l.statut
+              ? '<span class="kn-table__vitlib">' + e(l.statut) + "</span>"
+              : l.aes
+                ? '<span class="kn-table__vitlib">' + e(l.aes) + " (AES)</span>"
+                : "") +
           "</td>" +
           '<td data-th="Ressources" class="kn-table__res">' +
           etiquettesRessources(l, true) +
@@ -719,6 +887,14 @@
               "</b> sur " +
               langues.length +
               " langues";
+        if (etat.q && norm(etat.q).length > 2) {
+          els.count.innerHTML +=
+            ' <a class="kn-compte__atlas" href="' +
+            ROOT +
+            "atlas.html#q=" +
+            encodeURIComponent(etat.q) +
+            '">Chercher ce lieu sur l\'atlas <span aria-hidden="true">&rarr;</span></a>';
+        }
 
         // filtres actifs, retirables un par un
         var puces = [];
@@ -743,7 +919,7 @@
           .join("");
         els.reset.hidden = puces.length < 2;
 
-        // composition : segment actif
+        // composition .. segment actif
         hote.querySelectorAll(".kn-compo__seg").forEach(function (b) {
           b.setAttribute(
             "aria-pressed",

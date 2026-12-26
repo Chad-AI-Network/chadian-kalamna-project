@@ -10,8 +10,8 @@ body-classes: kn-page-langue
 
 ```{=html}
 <div class="kn-lfiche kn-lfiche--page">
-  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">kxj</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">kulf1238</span></span></p>
-  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div></dl>
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">kxj</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">kulf1238</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Kaba Kurumi, Kulfe, Bara, Kurumi, Kaba So, Koulfa, Kurmi</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Population</dt><dd><span class="kn-num">16 000</span><span class="kn-lfiche__detail">du groupe au Tchad</span></dd></div><div class="kn-lfiche__fait"><dt>Région</dt><dd>Moyen-Chari</dd></div><div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt><dd>Moyen-Chari : sous-préfecture de Kyabé, au sud-ouest du lac Iro, autour d&#x27;Alako et Kirimikoro ; un peu au Guéra</dd></div></dl>
   <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Peripherique</li><li>Koulfaic</li></ol></section>
   <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">2 395</span> segments, 1 h 23 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">2 421</span> lignes, français et anglais</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
 </div>
@@ -26,6 +26,47 @@ body-classes: kn-page-langue
 ## Corpus de traduction
 
 **2 421 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
+
+
+## Présentation
+
+### Le peuple et le territoire
+
+Le kulfa (*kaba so*, *koulfa*, *kurumi*) est une langue sara-bongo-bagirmi dont le nom vient de son dialecte principal. Dialectes : bara, kulfa, kurumi. Le recensement de 1993 comptait 7 100 locuteurs (4 030 Koulfa, 2 200 Kurumi, 910 Bara). Elle est presque intelligible avec le kaba na, que ses locuteurs utilisent comme langue seconde.
+
+La langue n'est parlée qu'au Tchad.
+
+### Histoire
+
+Les Sara représentent près de 30 % de la population tchadienne et vivent aussi en Centrafrique et dans le nord du Cameroun. Une tradition les fait venir de la vallée du Nil et arriver au XVIe siècle, en partie pour fuir la traite ; c'est un récit d'origine, pas un fait établi par la linguistique. Razziés par le Baguirmi musulman, qui les appelait *kirdi*, ils sont soumis sous la colonisation au travail forcé, notamment pour le chemin de fer Congo-Océan (1922-1934). En 1940, les tirailleurs sara du Régiment de tirailleurs sénégalais du Tchad (RTST) soutiennent le ralliement du territoire à la France libre. Plus tôt scolarisés en français, les Sara ont dominé la vie politique après l'indépendance ; le premier président, François Tombalbaye (1918-1975), était sara.
+
+### Culture et traditions
+
+La société sara est patrilinéaire, organisée en clans et en terres de lignage. Les *yondo*, rites d'initiation longtemps tenus secrets, marquent le passage à l'âge adulte. Le mot a voyagé loin : au Tibesti, les Teda appellent *yondo* un hochet que des femmes venues du sud y ont apporté, et qui signifie « initiation » chez les Sara. L'agriculture repose sur le mil, le sorgho, le manioc, l'igname et le coton.
+
+La religion traditionnelle distingue *Louah*, dieu créateur, de *Souh*, force du mal, et honore les ancêtres ; elle connaît aussi des pratiques totémiques. La majorité des Sara est aujourd'hui chrétienne ou fidèle aux religions traditionnelles, avec une minorité musulmane.
+
+Chez les Sara, l'unité sociale de base est le lignage, désigné par le nom de l'ancêtre masculin dont on se réclame : *gir ka* chez les Sara de l'est, *gin ka* au centre, *gel ka* à l'ouest. Le village est gouverné par les anciens ; quand plusieurs lignages y vivent, les aînés du lignage arrivé le premier président le conseil. L'administration coloniale a superposé à ce système des cantons dirigés par des chefs nommés, souvent choisis hors de l'autorité traditionnelle, et a regroupé les villages le long des routes. Le nouvel an commence avec la première nouvelle lune après la récolte : le lendemain, on chasse au filet et au feu, on offre le gibier et des libations aux ancêtres, puis on mange le premier repas de la nouvelle récolte.
+
+### La langue et la recherche
+
+4 travaux en parlent ; le plus ancien remonte à 2000 : Pascal Boyeldieu, *Identité tonale et filiation des langues sara-bongo-baguirmiennes (Afrique Centrale)*. Pour le lexique, on peut consulter Nanga Jean Tadio et John M. Keegan (2014, *Petit Lexique Kulfa*). Aucune grammaire complète n'est recensée à ce jour.
+
+### Noms et graphies
+
+Noms et graphies relevés : **Kulfa**, Kaba Kurumi, Kulfe, Bara, Kurumi, Kaba So, Koulfa, Kurmi.
+
+### Écriture
+
+Les langues sara s'écrivent en alphabet latin, avec des lettres propres aux langues africaines (ɓ, ɗ, ə, ɛ, ɔ…) et la notation des tons. Une première réflexion d'ensemble sur l'orthographe des langues sara est due à Linda et James Thayer (*Orthography in the Sara languages*, 1969) ; Jean-Pierre Caprile et Jacques Fédry ont publié la même année une bibliographie du groupe sara qui recense de nombreux travaux ronéotypés ou manuscrits, souvent dus à des missionnaires. Le Centre d'études linguistiques du collège Charles-Lwanga, à Sarh, a joué un rôle central dans la lexicographie sara des années 1970 et 1980.
+
+**Clavier** :
+
+- Keyman : clavier [« Tchad »](https://keyman.com/keyboards/sil_tchad) de la SIL Tchad (version 4.3.2, 2025, licence libre MIT), fait pour toutes les langues du pays selon l'alphabet national tchadien ; Windows, macOS, Linux, Android et iOS, ou [en ligne](https://keymanweb.com/#shu-latn,Keyboard_sil_tchad) sans rien installer ([mode d'emploi](https://help.keyman.com/keyboard/sil_tchad)). Les lettres spéciales se tapent avec le point-virgule suivi d'une lettre (`;b` → ɓ, `;d` → ɗ, `;e` → ɛ, `;f` → ə, `;n` → ŋ, `;o` → ɔ) et les tons avec une touche placée après la voyelle (`[` ton haut, `]` ton bas, `=` ton moyen).
+
+### Aujourd'hui
+
+Sur l'échelle de vitalité AES, elle est considérée comme **en recul**.
 
 
 [← Revenir au catalogue des langues](../langues.qmd#kxj)

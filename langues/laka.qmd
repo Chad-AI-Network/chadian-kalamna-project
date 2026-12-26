@@ -10,8 +10,8 @@ body-classes: kn-page-langue
 
 ```{=html}
 <div class="kn-lfiche kn-lfiche--page">
-  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">lap</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">laka1254</span></span></p>
-  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">58 000</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Province</dt><dd>Logone Oriental</dd></div></dl>
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">lap</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">laka1254</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Kabba, Kabba Laka, Laga, Lagou</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Population</dt><dd><span class="kn-num">236 000</span><span class="kn-lfiche__detail">du groupe au Tchad</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Région</dt><dd>Logone Oriental</dd></div><div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt><dd>Logone Occidental et Logone Oriental (310 villages) : département des Monts de Lam (sous-préfecture de Baïbokoum) et de La Nya Pendé (sous-préfecture de Goré) ; dialectes : mang (Goré ; cantons Ngadjibian, Békan, Timbéri), bémour (cantons Bessao et Pandzangué au sud de Moundou), maïngao (Ngamadja-Dodang II, Bessao-Oudoumian), goula (cantons Andoum et Pandzangué), paï (Oudoumian)</dd></div></dl>
   <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Central</li><li>Sara Central Logone</li><li>Gore</li></ol></section>
   <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">3 164</span> segments, 1 h 27 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">3 972</span> lignes, français et anglais</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
 </div>
@@ -27,6 +27,56 @@ body-classes: kn-page-langue
 
 **3 972 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
 
+
+## Présentation
+
+### Le peuple et le territoire
+
+Le laka (*kabba laka*) est une langue sara parlée surtout au Tchad, mais aussi au Cameroun et en Centrafrique ; elle est proche du laka de Lau, au Nigeria. Le recensement de 1993 comptait 57 000 locuteurs.
+
+### Histoire
+
+Le peuple laka vit dans le Logone Oriental, dans les départements des Monts de Lam (Baïbokoum) et de la Nya Pendé (Goré), et dans le Logone Occidental, dans quelque 310 villages. Des portions de la Bible ont paru en laka dès 1948-1950, avant le Nouveau Testament de 1960.
+
+Les Sara représentent près de 30 % de la population tchadienne et vivent aussi en Centrafrique et dans le nord du Cameroun. Une tradition les fait venir de la vallée du Nil et arriver au XVIe siècle, en partie pour fuir la traite ; c'est un récit d'origine, pas un fait établi par la linguistique. Razziés par le Baguirmi musulman, qui les appelait *kirdi*, ils sont soumis sous la colonisation au travail forcé, notamment pour le chemin de fer Congo-Océan (1922-1934). En 1940, les tirailleurs sara du Régiment de tirailleurs sénégalais du Tchad (RTST) soutiennent le ralliement du territoire à la France libre. Plus tôt scolarisés en français, les Sara ont dominé la vie politique après l'indépendance ; le premier président, François Tombalbaye (1918-1975), était sara.
+
+### Culture et traditions
+
+La société sara est patrilinéaire, organisée en clans et en terres de lignage. Les *yondo*, rites d'initiation longtemps tenus secrets, marquent le passage à l'âge adulte. Le mot a voyagé loin : au Tibesti, les Teda appellent *yondo* un hochet que des femmes venues du sud y ont apporté, et qui signifie « initiation » chez les Sara. L'agriculture repose sur le mil, le sorgho, le manioc, l'igname et le coton.
+
+La religion traditionnelle distingue *Louah*, dieu créateur, de *Souh*, force du mal, et honore les ancêtres ; elle connaît aussi des pratiques totémiques. La majorité des Sara est aujourd'hui chrétienne ou fidèle aux religions traditionnelles, avec une minorité musulmane.
+
+Chez les Sara, l'unité sociale de base est le lignage, désigné par le nom de l'ancêtre masculin dont on se réclame : *gir ka* chez les Sara de l'est, *gin ka* au centre, *gel ka* à l'ouest. Le village est gouverné par les anciens ; quand plusieurs lignages y vivent, les aînés du lignage arrivé le premier président le conseil. L'administration coloniale a superposé à ce système des cantons dirigés par des chefs nommés, souvent choisis hors de l'autorité traditionnelle, et a regroupé les villages le long des routes. Le nouvel an commence avec la première nouvelle lune après la récolte : le lendemain, on chasse au filet et au feu, on offre le gibier et des libations aux ancêtres, puis on mange le premier repas de la nouvelle récolte.
+
+### La langue et la recherche
+
+Un Nouveau Testament a été publié en laka en 1960 par la British and Foreign Bible Society.
+
+8 travaux en parlent ; le plus ancien remonte à 1907 : Maurice Gaudefroy-Demombynes, *Document sur les Langues de l'Oubangui-Chari*. On en dispose d'esquisses de description : Günter Tessmann (1930, *Die Sprachen der Mbaka-Limba, Mbum und Lakka: Wörterlisten und Grammatik*) ; Lazare Naida (1985, *Esquisse phonologique du laka*). Son peuple a fait l'objet d'études ethnographiques, notamment Günter Tessmann (1928, *Die Mbakka-Limba, Mbum und Lakka*). Aucune grammaire complète ni aucun dictionnaire n'est recensé à ce jour.
+
+### Noms et graphies
+
+Les sources coloniales rangent les Laka parmi les sous-groupes ngambaye. À ne pas confondre avec les **Mbum-Laka** (karang) de la région de Baïbokoum.
+
+Noms et graphies relevés : **Laka**, Kabba, Kabba Laka, Laga, Lagou, Laka (Nigeria) -lak-, Laka Godo, Laka of Lau, Lakka, Lakka as (Laka and Sara see the twin paper on languages) both of them clearly Sara languages, Lakka as (Laka and Sara) both of them clearly Sara languages, Sara Lak, Sara Laka.
+
+### Écriture
+
+Un Nouveau Testament en kabba laka a paru en 1960.
+
+Les langues sara s'écrivent en alphabet latin, avec des lettres propres aux langues africaines (ɓ, ɗ, ə, ɛ, ɔ…) et la notation des tons. Une première réflexion d'ensemble sur l'orthographe des langues sara est due à Linda et James Thayer (*Orthography in the Sara languages*, 1969) ; Jean-Pierre Caprile et Jacques Fédry ont publié la même année une bibliographie du groupe sara qui recense de nombreux travaux ronéotypés ou manuscrits, souvent dus à des missionnaires. Le Centre d'études linguistiques du collège Charles-Lwanga, à Sarh, a joué un rôle central dans la lexicographie sara des années 1970 et 1980.
+
+**Clavier** :
+
+- Keyman : clavier [« Tchad »](https://keyman.com/keyboards/sil_tchad) de la SIL Tchad (version 4.3.2, 2025, licence libre MIT), fait pour toutes les langues du pays selon l'alphabet national tchadien ; Windows, macOS, Linux, Android et iOS, ou [en ligne](https://keymanweb.com/#shu-latn,Keyboard_sil_tchad) sans rien installer ([mode d'emploi](https://help.keyman.com/keyboard/sil_tchad)). Les lettres spéciales se tapent avec le point-virgule suivi d'une lettre (`;b` → ɓ, `;d` → ɗ, `;e` → ɛ, `;f` → ə, `;n` → ŋ, `;o` → ɔ) et les tons avec une touche placée après la voyelle (`[` ton haut, `]` ton bas, `=` ton moyen).
+
+### Aujourd'hui
+
+Le 8 avril 2026, les Laka ont célébré le centenaire du canton de Bessao, sous le thème « Cent ans d'histoire, d'unité et de résilience ». Le chef de canton, Karyodingao Dingaodoumbaye Abdias, y a rendu hommage à ses sept prédécesseurs, gardiens de la culture laka.
+
+Sur l'échelle de vitalité AES, elle est considérée comme **non menacée**.
+
+C'est l'une des seize langues sara du corpus Kalam-na.
 
 
 [← Revenir au catalogue des langues](../langues.qmd#lap)

@@ -1,0 +1,66 @@
+---
+title: "Atlas linguistique du Tchad"
+pagetitle: "Atlas linguistique du Tchad — Kalam-na"
+description-meta: >-
+  Carte interactive des 127 langues du Tchad : où chacune est parlée, ses noms,
+  sa famille, ses dialectes, ses locuteurs et sa vitalité, avec la source de
+  chaque information.
+page-layout: full
+toc: false
+body-classes: kn-page-atlas
+include-after-body: _includes/footer.html
+---
+
+```{=html}
+<div id="kn-atlas" class="kn-atlas" data-etat="accueil">
+  <aside class="kn-atlas__panneau" aria-label="Informations sur les langues">
+    <button class="kn-atlas__poignee" type="button" aria-label="Agrandir ou réduire le panneau"><span></span></button>
+    <div class="kn-atlas__defile" data-kn-panneau>
+      <p class="kn-atlas__charge">Chargement de l'atlas…</p>
+    </div>
+  </aside>
+
+  <div class="kn-atlas__carte" data-kn-carte>
+    <svg class="kn-atlas__svg" role="img" aria-label="Carte du Tchad et de ses langues">
+      <title>Carte des langues du Tchad</title>
+    </svg>
+    <div class="kn-atlas__etiquettes" aria-hidden="true"></div>
+    <div class="kn-atlas__bulle" role="status" aria-live="polite" hidden></div>
+
+    <div class="kn-atlas__outils" role="toolbar" aria-label="Navigation de la carte">
+      <button type="button" data-kn-zoom="1" aria-label="Zoomer">+</button>
+      <button type="button" data-kn-zoom="-1" aria-label="Dézoomer">&minus;</button>
+      <button type="button" data-kn-zoom="0" aria-label="Recadrer sur le Tchad" title="Recadrer sur le Tchad">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+    </div>
+
+    <details class="kn-atlas__couches">
+      <summary>Couches</summary>
+      <div class="kn-atlas__couches-corps">
+        <fieldset>
+          <legend>Couleur des points</legend>
+          <label><input type="radio" name="kn-couleur" value="famille" checked> Famille</label>
+          <label><input type="radio" name="kn-couleur" value="vitalite"> Vitalité</label>
+        </fieldset>
+        <fieldset>
+          <legend>Afficher</legend>
+          <label><input type="checkbox" data-kn-couche="points" checked> Points des langues</label>
+          <label><input type="checkbox" data-kn-couche="localites" checked> Localités citées</label>
+          <label><input type="checkbox" data-kn-couche="villes" checked> Villes</label>
+          <label><input type="checkbox" data-kn-couche="eau" checked> Lac et cours d'eau</label>
+          <label><input type="checkbox" data-kn-couche="noms" checked> Noms des régions</label>
+          <label><input type="checkbox" data-kn-couche="departements" checked> Limites des départements</label>
+        </fieldset>
+      </div>
+    </details>
+
+    <div class="kn-atlas__legende" data-kn-legende></div>
+    <p class="kn-atlas__credit">Limites : OCHA, Localités : INSEED/OCHA, GeoNames;  Points : Glottolog; Fond : Natural Earth</p>
+  </div>
+</div>
+<noscript>
+  <p class="kn-note">Les données restent consultables dans le
+  <a href="langues.qmd">catalogue des langues</a>.</p>
+</noscript>
+```

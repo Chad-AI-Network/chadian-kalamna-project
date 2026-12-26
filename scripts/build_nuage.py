@@ -141,7 +141,6 @@ def main():
         '  <span class="kn-nuage__leg kn-nuage__leg--ns">Nilo-saharienne <b>46</b></span>\n'
         '  <span class="kn-nuage__leg kn-nuage__leg--nc">Niger-Congo <b>23</b></span>\n'
         f'  <span class="kn-nuage__leg kn-nuage__leg--doc">Documentée par Kalam-na <b>{ndoc}</b></span>\n'
-        '  <span class="kn-nuage__note">127 langues, regroupées par famille</span>\n'
         '  <a class="kn-nuage__lien" href="langues.html">Explorer les 127 langues <span aria-hidden="true" translate="no">&rarr;</span></a>\n'
         '</figcaption>\n'
         "</figure>\n"

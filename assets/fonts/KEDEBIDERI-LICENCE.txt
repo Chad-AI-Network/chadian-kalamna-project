@@ -1,0 +1,6 @@
+Kedebideri (sous-ensemble Beria Erfe, graisse 400)
+Copyright (c) 2007-2025 SIL Global
+Police distribuée sous la SIL Open Font License, version 1.1 :
+https://openfontlicense.org/
+Fichiers web repris du paquet npm @openfonts/kedebideri_beria-erfe 1.0.0.
+Utilisée sur le site pour afficher l'alphabet beria erfe (zaghawa).

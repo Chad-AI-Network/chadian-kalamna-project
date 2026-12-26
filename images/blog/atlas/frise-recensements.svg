@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<rect width="900" height="285" fill="#ffffff"/>
+<line x1="50" y1="120" x2="860" y2="120" stroke="#6b7183" stroke-width="2"/>
+<text x="50" y="146" text-anchor="middle" font-size="11" fill="#6b7183">1990</text>
+<text x="157" y="146" text-anchor="middle" font-size="11" fill="#6b7183">1995</text>
+<text x="263" y="146" text-anchor="middle" font-size="11" fill="#6b7183">2000</text>
+<text x="370" y="146" text-anchor="middle" font-size="11" fill="#6b7183">2005</text>
+<text x="476" y="146" text-anchor="middle" font-size="11" fill="#6b7183">2010</text>
+<text x="583" y="146" text-anchor="middle" font-size="11" fill="#6b7183">2015</text>
+<text x="689" y="146" text-anchor="middle" font-size="11" fill="#6b7183">2020</text>
+<text x="796" y="146" text-anchor="middle" font-size="11" fill="#6b7183">2025</text>
+<circle cx="113.9" cy="120" r="8" fill="#0c1222" stroke="#fff" stroke-width="2"/>
+<text x="113.9" y="40" text-anchor="start" font-size="15" font-weight="700" fill="#0c1222">RGPH-1</text>
+<text x="113.9" y="58" text-anchor="start" font-size="12" fill="#3b4254">avril 1993</text>
+<text x="113.9" y="76" text-anchor="start" font-size="12.5" font-weight="600" fill="#0c1222">6 279 931 hab.</text>
+<text x="113.9" y="92" text-anchor="start" font-size="11.5" fill="#6b7183">répartition par ethnie</text>
+<circle cx="455.0" cy="120" r="8" fill="#0c1222" stroke="#fff" stroke-width="2"/>
+<text x="455.0" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#0c1222">RGPH-2</text>
+<text x="455.0" y="58" text-anchor="middle" font-size="12" fill="#3b4254">mai-juin 2009</text>
+<text x="455.0" y="76" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0c1222">11 039 873 hab.</text>
+<text x="455.0" y="92" text-anchor="middle" font-size="11.5" fill="#6b7183">chiffre définitif</text>
+<circle cx="796.1" cy="120" r="8" fill="#0a7446" stroke="#fff" stroke-width="2"/>
+<text x="796.1" y="175" text-anchor="middle" font-size="15" font-weight="700" fill="#0a7446">Cartographie</text>
+<text x="796.1" y="193" text-anchor="middle" font-size="12" fill="#3b4254">avril 2025</text>
+<text x="796.1" y="211" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0c1222">RGPH-3</text>
+<text x="796.1" y="227" text-anchor="middle" font-size="11.5" fill="#6b7183">lancement</text>
+<circle cx="825.9" cy="120" r="8" fill="#0a7446" stroke="#fff" stroke-width="2"/>
+<text x="831.9" y="40" text-anchor="end" font-size="15" font-weight="700" fill="#0a7446">Dénombrement</text>
+<text x="831.9" y="58" text-anchor="end" font-size="12" fill="#3b4254">20 juin - 6 août 2026</text>
+<text x="831.9" y="76" text-anchor="end" font-size="12.5" font-weight="600" fill="#0c1222">4 314 752 ménages</text>
+<text x="831.9" y="92" text-anchor="end" font-size="11.5" fill="#6b7183">résultats à venir</text>
+<text x="50" y="279" font-size="11" fill="#6b7183">Sources : INSEED, UNFPA Tchad, presse tchadienne (Onama, Tchadinfos, Alwihda). Aucun résultat démographique du RGPH-3 publié au 21 décembre 2026.</text>
+</svg>

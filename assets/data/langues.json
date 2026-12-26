@@ -1,19 +1,20 @@
 {
  "resume": {
   "repertoriees": 127,
-  "documentees": 17,
-  "corpus_audio": 16,
-  "corpus_texte": 17,
+  "documentees": 35,
+  "corpus_audio": 17,
+  "corpus_texte": 21,
   "modeles": 0,
   "total_audios": 58647,
   "total_minutes": 2117.45,
-  "total_lignes_traduction": 72314,
+  "heures_audio_brut": 200,
+  "total_lignes_traduction": 212314,
   "a_arbitrer": 8,
   "hors_inventaire": 11,
   "familles": 127,
-  "avec_locuteurs": 83,
+  "avec_locuteurs": 126,
   "avec_egids": 83,
-  "avec_region": 86
+  "avec_region": 126
  },
  "facettes": {
   "familles": [
@@ -30,6 +31,7 @@
    "Borkou",
    "Chari-Baguirmi",
    "Ennedi-Est",
+   "Ennedi-Ouest",
    "Guéra",
    "Hadjer-Lamis",
    "Kanem",
@@ -125,7 +127,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -145,7 +147,7 @@
    "region_atlas": "Chari-Baguirmi ; Ouaddaï",
    "departement": "Centre",
    "localite": "Massenya, Bokoro",
-   "locuteurs": 215000.0,
+   "locuteurs": 366000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Peul nomades",
@@ -154,6 +156,40 @@
    "atlas_motif": "",
    "glottocode": "adam1253",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Mayo-Kebbi Ouest : département du Lac Léré",
+   "autres_noms": "Falata, Fellata, Fula, Peul, Fulfulde, Adamawa Fulani, Biira, Boulbe, Domona, Dzemay, Eastern Fulani, Eastern Fulfulde, Fillanci, Foulfoulde, Ful, Fulah-Idiome, Fulani, Fulatanchi",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "215000",
+   "regions": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Cameroun",
+    "Nigeria"
+   ],
+   "locuteurs_autres": [
+    {
+     "valeur": "151 683 Peuls (toutes variétés)",
+     "annee": "1993",
+     "source": "recensement"
+    },
+    {
+     "valeur": "419 000 Peuls",
+     "annee": "2026",
+     "source": "Joshua Project"
+    }
+   ],
+   "note_complement": "Mayo-Kebbi Ouest : département du Lac Léré. Les Peuls nomades (fulfulde bororo) parcourent aussi le Chari-Baguirmi, le Hadjer-Lamis et le Kanem.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Adamawa_Fulfulde"
+   ],
+   "nom_fr": "Peul de l'Adamaoua",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -169,7 +205,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -189,7 +225,7 @@
    "region_atlas": "Wadi Fira",
    "departement": "Kobe Est",
    "localite": "Guereda",
-   "locuteurs": 32000.0,
+   "locuteurs": 115000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Fur-Amdang",
@@ -198,6 +234,29 @@
    "atlas_motif": "",
    "glottocode": "amda1238",
    "lignes_traduction": null,
+   "region_tchad": "Wadi Fira",
+   "localisation": "Batha : département Batha Est, sous-préfectures d'Oum Hadjer et Haraze Djombo Kibit ; Ouaddaï ; Wadi Fira : département de Biltine, sous-préfecture de Biltine, cantons Mimi Goz et Mimi Hadjer",
+   "autres_noms": "Mima, Mimi, Mututu, Andang, Andangti, Biltine, Mime",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "32000",
+   "regions": [
+    "Wadi Fira",
+    "Batha",
+    "Ouaddaï"
+   ],
+   "regions_filtre": [
+    "Wadi Fira",
+    "Batha",
+    "Ouaddaï"
+   ],
+   "lieux_cites": [
+    "Oum Hadjer",
+    "Haraze Djombo Kibit",
+    "Haraze",
+    "Biltine"
+   ],
+   "nom_fr": "Amdang",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -233,7 +292,7 @@
    "region_atlas": "Ouaddaï ; Wadi Fira",
    "departement": "Assoungha",
    "localite": "NW Adre",
-   "locuteurs": 23500.0,
+   "locuteurs": 92000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Ethnologue: 23 500 (1993)",
@@ -242,6 +301,40 @@
    "atlas_motif": "",
    "glottocode": "assa1269",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Ouaddaï : département d'Assoungha, au nord-ouest d'Adré et de la zone masalit",
+   "autres_noms": "Assagori, Asungor, Shaale, Sungor, Asong, Asongori, Assoungor, Asungore, Azangori, Azanguri, Bognak-Asungorung, Erenga, Madungore, Soungor",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "23500",
+   "regions": [
+    "Ouaddaï"
+   ],
+   "regions_filtre": [
+    "Ouaddaï"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Soudan"
+   ],
+   "locuteurs_catalogue": 95000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "95 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "total_mondial": "118 000 (Joshua Project, 2 pays)",
+   "sources_complement": [
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "lieux_cites": [
+    "Adré"
+   ],
+   "nom_fr": "Assangori",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -264,7 +357,7 @@
    "outils": "",
    "page": "langues/bagirmi.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Bagirmi",
@@ -277,15 +370,50 @@
    "region_atlas": "Chari-Baguirmi",
    "departement": "Chari-Baguirmi",
    "localite": "Massenya",
-   "locuteurs": 52000.0,
+   "locuteurs": 181000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sultanat du Baguirmi",
    "atlas_statut": "conflit",
-   "atlas_iso_fichier": "bmi",
-   "atlas_motif": "",
+   "atlas_iso_fichier": "bou",
+   "atlas_motif": "bou = Bondei (Tanzanie). Le bagirmi a pour code bmi.",
    "glottocode": "bagi1246",
    "lignes_traduction": 5248.0,
+   "region_tchad": "",
+   "localisation": "Chari-Baguirmi : sous-préfectures de Massenya et Bousso ; aussi Mayo-Kebbi Est et Moyen-Chari ; dialectes : Gol (Massenya), Kibar (est de Massenya), Bangri (ouest de Massenya et le long du Chari entre Guélendeng et N'Djamena), Dam (le long du Chari de Bousso à Guélendeng)",
+   "autres_noms": "Lisi, Tar Barma, Barma, Baghirmi, Bagrima, Bagrimi, Bagrimma, Baguirme, Baguirmi, Lis, Mbarma, Tar Bagrimma",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "52000",
+   "regions": [
+    "Chari-Baguirmi",
+    "Mayo-Kebbi Est",
+    "Moyen-Chari",
+    "N'Djamena",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Chari-Baguirmi",
+    "Mayo-Kebbi Est",
+    "Moyen-Chari",
+    "N'Djamena",
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [],
+   "note_complement": "Autour de Massenya et le long du Chari ; aussi au Guéra, à Melfi et dans la sous-préfecture de Mokofi.",
+   "lieux_cites": [
+    "Massenya",
+    "Bousso",
+    "Guélendeng",
+    "Guelengdeng",
+    "N'Djamena",
+    "Melfi",
+    "Madiago",
+    "Mandjafa"
+   ],
+   "nom_fr": "Baguirmi",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -324,7 +452,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 53000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -333,6 +461,36 @@
    "atlas_motif": "",
    "glottocode": "bagi1244",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Chari-Baguirmi : département du Baguirmi, sous-préfecture de Massenya ; Hadjer-Lamis : département du Dababa, sous-préfecture de Bokoro, entre Bokoro et Massenya",
+   "autres_noms": "Bagirmi Fulani, Barma Fula, Baghirmi Peul, Bagirmi Fula, Fulah-Idiome, Fulani",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Moyen-Chari",
+    "Chari-Baguirmi",
+    "Hadjer-Lamis"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Chari-Baguirmi",
+    "Hadjer-Lamis"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Centrafrique"
+   ],
+   "locuteurs_autres": [],
+   "note_complement": "Chari-Baguirmi (département du Baguirmi, Massenya) ; Hadjer-Lamis (département du Dababa, Bokoro).",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Bagirmi_Fulfulde"
+   ],
+   "lieux_cites": [
+    "Massenya",
+    "Bokoro"
+   ],
+   "nom_fr": "Peul du Baguirmi",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -348,7 +506,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": false,
+   "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -368,7 +526,7 @@
    "region_atlas": "Batha ; Guéra",
    "departement": "Mangalme",
    "localite": "Mangalme",
-   "locuteurs": 14000.0,
+   "locuteurs": 17000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Dialectes documentes",
@@ -377,8 +535,49 @@
    "atlas_motif": "",
    "glottocode": "bare1279",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Bahr Signaka, sous-préfecture de Melfi, à l'ouest (Jalkia), au sud, au sud-ouest (Komi) et à l'est (Sakaya) de Melfi",
+   "autres_noms": "Baraïn, Guilia, Jalkia",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "14000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "6 000",
+     "annee": "2011",
+     "source": "Lovestrand"
+    },
+    {
+     "valeur": "4 100",
+     "annee": "1993",
+     "source": "recensement, via Wikipédia"
+    }
+   ],
+   "note_complement": "30 à 40 villages autour de Melfi (Lovestrand 2011).",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Barein_language"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Melfi",
+    "Jalkia",
+    "Komi",
+    "Sakaya"
+   ],
+   "nom_fr": "Baraïn",
+   "aes": "en recul",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -412,7 +611,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 0.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -421,6 +620,36 @@
    "atlas_motif": "",
    "glottocode": "bera1261",
    "lignes_traduction": null,
+   "region_tchad": "Hadjer-Lamis",
+   "localisation": "Non précisée (« Tchad »)",
+   "autres_noms": "Babalia, Bubalia, Beraku",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Hadjer-Lamis"
+   ],
+   "regions_filtre": [
+    "Hadjer-Lamis"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Ethnologue, 16e éd. ; Atlas UNESCO 2010",
+   "locuteurs_annee": "1995",
+   "locuteurs_autres": [
+    {
+     "valeur": "2 locuteurs",
+     "annee": "1995",
+     "source": "Ethnologue, 16e éd."
+    }
+   ],
+   "statut": "éteinte",
+   "note_complement": "Deux locuteurs en 1995 selon Ethnologue ; éteinte depuis les années 1950 selon l'Atlas UNESCO (2010). Le groupe babalia parle aujourd'hui l'arabe tchadien.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Berakou_language"
+   ],
+   "nom_fr": "Bérakou",
+   "aes": "éteinte",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -456,7 +685,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 5000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -465,6 +694,25 @@
    "atlas_motif": "",
    "glottocode": "besm1235",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : sous-préfectures de Kélo et Laï ; Besmé, Bodor et 3 autres villages le long du Logone, au nord-ouest de Laï",
+   "autres_noms": "Huner, 'Unar, Beseme, Besemme, Bodor, Hounar",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Besmé",
+    "Bodor",
+    "Kélo",
+    "Laï"
+   ],
+   "nom_fr": "Besmé",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -480,7 +728,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": false,
+   "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -500,7 +748,7 @@
    "region_atlas": "Batha",
    "departement": "Batha Ouest",
    "localite": "Mangalme, Abou Deia",
-   "locuteurs": 37000.0,
+   "locuteurs": 78000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Agriculteurs Guera",
@@ -509,8 +757,50 @@
    "atlas_motif": "biy = Birhor (Inde). Bidiyo a pour code bid, déjà présent dans le fichier à la ligne « Bidiya ».",
    "glottocode": "bidi1241",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Mongo, au sud de Mongo et à l'ouest d'Abou Telfane",
+   "autres_noms": "Bidiya, 'Bidio, 'Bidiyo, Bidio, Bidiyo-Waana, Bidyo",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "37000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": 68000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "68 000",
+     "annee": "",
+     "source": "tableau du projet"
+    },
+    {
+     "valeur": "14 000",
+     "annee": "1981",
+     "source": "Ethnologue, via Wikipédia"
+    }
+   ],
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Bidiyo_language"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Mongo",
+    "Abou Telfane",
+    "Hadjer Abou Telfane"
+   ],
+   "nom_fr": "Bidiyo",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -544,7 +834,7 @@
    "region_atlas": "Batha",
    "departement": "Nord-est Batha",
    "localite": "Fitri, Yao",
-   "locuteurs": 21000.0,
+   "locuteurs": 34000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Zone Lac Fitri",
@@ -553,6 +843,50 @@
    "atlas_motif": "",
    "glottocode": "birg1239",
    "lignes_traduction": null,
+   "region_tchad": "Salamat",
+   "localisation": "Ouaddaï : département de Djourf al Ahmar, centré sur Abgué ; Salamat : départements d'Aboudéïa et du Barh-Azoum ; ouest du Sila et sud du Batha",
+   "autres_noms": "Bergit, Berguid, Birgid",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "21000",
+   "regions": [
+    "Salamat",
+    "Ouaddaï",
+    "Sila",
+    "Batha",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Salamat",
+    "Ouaddaï",
+    "Sila",
+    "Batha",
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": 34000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "29 000",
+     "annee": "2023",
+     "source": "Ethnologue 27e éd., via Wikipédia"
+    }
+   ],
+   "note_complement": "Aussi au Guéra : cantons Moubi Goz (sous-préfecture de Kouka Margni) et Moubi Zarga (sous-préfecture de Mangalmé), d'après l'Atlas du Guéra (Oxfam, ONDR, 2016).",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Birgit_language"
+   ],
+   "lieux_cites": [
+    "Abgué",
+    "Aboudéïa",
+    "Kouka Margni",
+    "Kouka Marnie",
+    "Mangalmé"
+   ],
+   "nom_fr": "Birgit",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -588,7 +922,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 7300.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -597,6 +931,26 @@
    "atlas_motif": "",
    "glottocode": "bolg1251",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Bahr Signaka, sous-préfecture de Melfi, à l'est des Barein, au sud-est de Melfi",
+   "autres_noms": "Bolgo Dugag",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Melfi",
+    "Koya",
+    "Boli",
+    "Gagne",
+    "Bedi"
+   ],
+   "nom_fr": "Bolgo",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -632,7 +986,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 4300.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -641,6 +995,25 @@
    "atlas_motif": "",
    "glottocode": "bong1282",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Bahr Signaka, sous-préfecture de Melfi, villages de Bon et Ibir ; ouest du Salamat (zone frontalière)",
+   "autres_noms": "Doun, Bon, Bon Goula, Bun, Gula Guera, Poun, Taataal, Êeni",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra",
+    "Salamat"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Salamat"
+   ],
+   "lieux_cites": [
+    "Bon",
+    "Ibir"
+   ],
+   "nom_fr": "Bon Goula",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -676,7 +1049,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 300.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -685,6 +1058,45 @@
    "atlas_motif": "",
    "glottocode": "boor1242",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Chari-Baguirmi : département du Loug-Chari, sous-préfecture de Bousso ; Moyen-Chari : département du Barh Kôh, sous-préfecture de Sarh, dont le village de Dumraw sur la rive nord du Chari",
+   "autres_noms": "Bwara, Damraw",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Moyen-Chari",
+    "Chari-Baguirmi"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Chari-Baguirmi"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "100",
+     "annee": "1999",
+     "source": "Ethnologue, via Wikipédia"
+    }
+   ],
+   "statut": "menacée",
+   "note_complement": "Parlé à Damraou (Dumraw), sur la rive nord du Chari, à environ 15 km au nord de Gori (Roberts 2021).",
+   "sources_complement": [
+    "https://www.researchgate.net/publication/359738601_Initial_findings_on_the_Boor_language"
+   ],
+   "lieux_cites": [
+    "Dumraw",
+    "Damraou",
+    "Damrao",
+    "Bousso",
+    "Sarh"
+   ],
+   "nom_fr": "Boor",
+   "aes": "moribonde",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -720,7 +1132,7 @@
    "region_atlas": "Guéra",
    "departement": "Barh Signaka",
    "localite": "Bitkine, Mongo",
-   "locuteurs": 29000.0,
+   "locuteurs": 31000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Bongo-Bagirmi",
@@ -729,6 +1141,40 @@
    "atlas_motif": "",
    "glottocode": "buaa1245",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Guéra : département du Barh Signaka, sous-préfecture de Melfi ; Moyen-Chari : département du Barh Kôh, sous-préfecture de Sarh, zone de Korbol et au nord-est",
+   "autres_noms": "'Ba, Boa, Boua, Bwa",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "29000",
+   "regions": [
+    "Moyen-Chari",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "7 700",
+     "annee": "1993",
+     "source": "recensement, via Wikipédia"
+    }
+   ],
+   "note_complement": "Villages de Korbol et Gabil ; diaspora à Sarh et N'Djamena (Lionnet).",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Bua_language"
+   ],
+   "lieux_cites": [
+    "Korbol",
+    "Melfi",
+    "Sarh",
+    "Gabil"
+   ],
+   "nom_fr": "Boua",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -744,7 +1190,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -764,7 +1210,7 @@
    "region_atlas": "Lac",
    "departement": "Lac-Tchad",
    "localite": "Archipel du Lac",
-   "locuteurs": 112000.0,
+   "locuteurs": 173000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Pêcheurs des îles du lac",
@@ -773,6 +1219,31 @@
    "atlas_motif": "",
    "glottocode": "budu1265",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Îles du lac Tchad et rive nord ; Hadjer-Lamis ; Lac : département de Mamdi, sous-préfecture de Bol",
+   "autres_noms": "Boudouma, Kuri Islander, Yedena, Yedina, Yidena, Buduma-Kuri, Yadena, Yedana, Yedima, Yidana",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "112000",
+   "regions": [
+    "Hadjer-Lamis",
+    "Lac"
+   ],
+   "regions_filtre": [
+    "Hadjer-Lamis",
+    "Lac"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Nigeria"
+   ],
+   "locuteurs_autres": [],
+   "total_mondial": "182 000 (Joshua Project)",
+   "note_complement": "Îles du lac Tchad ; Lac : département de Mamdi (Bol).",
+   "lieux_cites": [
+    "Bol"
+   ],
+   "nom_fr": "Boudouma",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -817,6 +1288,27 @@
    "atlas_motif": "",
    "glottocode": "buso1242",
    "lignes_traduction": null,
+   "region_tchad": "Batha",
+   "localisation": "Non précisée",
+   "autres_noms": "Bousso, Busso, Dam de Bousso",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Batha"
+   ],
+   "regions_filtre": [
+    "Batha"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [],
+   "statut": "menacée",
+   "note_complement": "Aucun effectif publié. Ethnologue la classe « en danger » : elle n'est plus parlée que par des personnes âgées.",
+   "sources_complement": [
+    "https://www.ethnologue.com/language/bso/"
+   ],
+   "nom_fr": "Bousso",
+   "aes": "moribonde",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -832,7 +1324,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -852,7 +1344,7 @@
    "region_atlas": "Barh El Gazel ; Batha ; Guéra ; N'Djamena",
    "departement": "Zone nomade",
    "localite": "Moussoro",
-   "locuteurs": 1200000.0,
+   "locuteurs": 3839000.0,
    "egids": "1",
    "risque": "Aucun",
    "notes_atlas": "Lingua franca nationale",
@@ -860,7 +1352,99 @@
    "atlas_iso_fichier": "shu",
    "atlas_motif": "",
    "glottocode": "chad1249",
-   "lignes_traduction": null,
+   "lignes_traduction": 100000.0,
+   "region_tchad": "",
+   "localisation": "Répandu dans le centre et le sud du Tchad",
+   "autres_noms": "Baggara, Chad Arab, Chadian Arab, Shuwa, Shuwa Arab, Shuweihat, Chad Arabic, Arabe Choa, Chadic Arabic, Choa, Chowa, L'arabe du Tchad, Shua, Shua Arabic, Shuwa Arabic, Suwa, Suwa Arabic, Baggara Arabic",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "1200000",
+   "regions": [],
+   "regions_filtre": [
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Ennedi-Est",
+    "Ennedi-Ouest",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Kanem",
+    "Lac",
+    "Logone Occidental",
+    "Logone Oriental",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest",
+    "Moyen-Chari",
+    "N'Djamena",
+    "Ouaddaï",
+    "Salamat",
+    "Sila",
+    "Tandjilé",
+    "Tibesti",
+    "Wadi Fira"
+   ],
+   "regions_vehiculaires": [
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Chari-Baguirmi",
+    "Ennedi-Est",
+    "Ennedi-Ouest",
+    "Guéra",
+    "Hadjer-Lamis",
+    "Kanem",
+    "Lac",
+    "Logone Occidental",
+    "Logone Oriental",
+    "Mandoul",
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest",
+    "Moyen-Chari",
+    "N'Djamena",
+    "Ouaddaï",
+    "Salamat",
+    "Sila",
+    "Tandjilé",
+    "Tibesti",
+    "Wadi Fira"
+   ],
+   "pays_ajout": [
+    "Cameroun",
+    "Nigeria",
+    "Niger",
+    "Centrafrique",
+    "Soudan"
+   ],
+   "locuteurs_autres": [
+    {
+     "valeur": "1 900 000 locuteurs de langue maternelle",
+     "annee": "",
+     "source": "Wikipédia (en), « Chadian Arabic »"
+    },
+    {
+     "valeur": "2 061 220",
+     "annee": "2022",
+     "source": "Ethnologue, cité par le W3C"
+    },
+    {
+     "valeur": "60 % de la population, dont 10 % en langue maternelle et 50 % en langue seconde",
+     "annee": "2014",
+     "source": "OIF, La langue française dans le monde, citée par Wikipédia (fr)"
+    }
+   ],
+   "total_mondial": "4 709 000 (Joshua Project, 7 pays)",
+   "note_complement": "Langue véhiculaire nationale, parlée aujourd'hui dans presque toutes les régions du pays ; dans certaines régions, seule une partie de la population la parle couramment (équipe Kalam-na, 2026). Langue maternelle surtout au centre et au sud.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Chadian_Arabic",
+    "https://fr.wikipedia.org/wiki/Langues_au_Tchad",
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "lignes_plus_de": true,
+   "ressources_note": "Plus de 100 000 lignes de texte parallèle pour la traduction automatique.",
+   "ressources_source": "équipe Kalam-na, déc. 2026",
+   "nom_fr": "Arabe tchadien",
+   "aes": "non menacée",
    "statuts": [
     "corpus_texte"
    ],
@@ -898,7 +1482,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 82000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -907,6 +1491,52 @@
    "atlas_motif": "",
    "glottocode": "chad1238",
    "lignes_traduction": null,
+   "region_tchad": "Chari-Baguirmi",
+   "localisation": "Dispersé dans tout le pays ; présence connue à N'Djamena, Sarh et Moundou",
+   "autres_noms": "",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Chari-Baguirmi",
+    "N'Djamena",
+    "Moyen-Chari",
+    "Logone Occidental"
+   ],
+   "regions_filtre": [
+    "Chari-Baguirmi",
+    "N'Djamena",
+    "Moyen-Chari",
+    "Logone Occidental"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": 82000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026) (personnes sourdes)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "2 800 utilisateurs et 7 000 sourds",
+     "annee": "2008",
+     "source": "WFD"
+    },
+    {
+     "valeur": "390 signeurs",
+     "annee": "1989",
+     "source": "Ethnologue"
+    }
+   ],
+   "note_complement": "Pratiquée autour des écoles et des associations de sourds de N'Djamena, Sarh et Moundou.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/ISO_639:cds",
+    "http://www.africansignlanguages.org/countriespays/"
+   ],
+   "lieux_cites": [
+    "N'Djamena",
+    "Sarh",
+    "Moundou"
+   ],
+   "nom_fr": "Langue des signes tchadienne",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -922,7 +1552,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": false,
+   "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -942,7 +1572,7 @@
    "region_atlas": "Guéra",
    "departement": "Guera",
    "localite": "Mongo, Melfi",
-   "locuteurs": 63000.0,
+   "locuteurs": 151000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Principale langue Guera",
@@ -951,8 +1581,38 @@
    "atlas_motif": "dgl = dongola, parler nubien du Soudan (andaandi). Le dangaleat a pour code daa.",
    "glottocode": "dang1274",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Bang-bang (et peut-être Batha) ; dialecte ouest autour de Korbo, central autour de Barlo et Koubo Adougoul, est autour de Korlongo",
+   "autres_noms": "Dangaleat West, Karbo, Korbo, West Dangla, Dangla, Danal, Dangal",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "63000",
+   "regions": [
+    "Guéra",
+    "Batha"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Batha"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Korbo",
+    "Barlo",
+    "Koubo Adougoul",
+    "Adougoul",
+    "Korlongo",
+    "Karlongo",
+    "Bang Bang",
+    "Bang-Bang",
+    "Mongo"
+   ],
+   "nom_fr": "Dangaléat",
+   "aes": "menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -986,7 +1646,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 86000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -995,6 +1655,38 @@
    "atlas_motif": "",
    "glottocode": "dard1243",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Frontière sud du Batha ; Guéra : département du Guéra, sous-préfecture de Mongo, district de Mongo et d'Eref",
+   "autres_noms": "Dadju, Dar Daju, Saaronge, Dadjo, Dajo, Dajou, Daju, Daju Mongo, Daju Oum Hadjer, Mongo, Wadai, Wadai Daju",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra",
+    "Batha"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Batha"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "60 000",
+     "annee": "2020",
+     "source": "Ethnologue 25e éd., via Wikipédia"
+    }
+   ],
+   "note_complement": "Autour de Mongo ; dialectes bardangal, eref, gadjira.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Daju_Mongo_language"
+   ],
+   "lieux_cites": [
+    "Mongo",
+    "Eref"
+   ],
+   "nom_fr": "Dadjo du Dar Dadjo",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -1030,7 +1722,7 @@
    "region_atlas": "Sila",
    "departement": "Dar Sila",
    "localite": "Goz Beida",
-   "locuteurs": 35000.0,
+   "locuteurs": 128000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Daju",
@@ -1039,6 +1731,27 @@
    "atlas_motif": "",
    "glottocode": "dars1235",
    "lignes_traduction": null,
+   "region_tchad": "Sila",
+   "localisation": "Ouaddaï/Sila : département du Sila, zone de Goz-Beïda jusqu'à la frontière soudanaise ; Salamat : département du Barh Azoum ; camps de déplacés",
+   "autres_noms": "Bokorige, Dadju, Dar Sila, Sila, Shila, Daju, Bokor, Bokorike, Bokoruge, Dadjo, Dajou, Mongo, Mongo-Sila, Sula",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "35000",
+   "regions": [
+    "Sila",
+    "Ouaddaï",
+    "Salamat"
+   ],
+   "regions_filtre": [
+    "Sila",
+    "Ouaddaï",
+    "Salamat"
+   ],
+   "lieux_cites": [
+    "Goz Beïda",
+    "Goz-Beida"
+   ],
+   "nom_fr": "Dadjo du Dar Sila",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -1074,7 +1787,7 @@
    "region_atlas": "Logone Oriental",
    "departement": "Centre-nord",
    "localite": "Doba, Bebo",
-   "locuteurs": 24000.0,
+   "locuteurs": 201000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Mbum-Day",
@@ -1083,6 +1796,25 @@
    "atlas_motif": "",
    "glottocode": "dayy1236",
    "lignes_traduction": null,
+   "region_tchad": "Mandoul",
+   "localisation": "Mandoul : département du Barh Sara, autour de Moïssala au sud-ouest de Sarh ; Moyen-Chari : département du Barh Kôh, centré sur Sarh",
+   "autres_noms": "Dai, Dari",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "24000",
+   "regions": [
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "lieux_cites": [
+    "Moïssala",
+    "Sarh"
+   ],
+   "nom_fr": "Day",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -1097,7 +1829,7 @@
    "corpus_audio": false,
    "nb_audios": null,
    "duree_min": null,
-   "corpus_texte": false,
+   "corpus_texte": true,
    "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
@@ -1118,7 +1850,7 @@
    "region_atlas": "Borkou",
    "departement": "Borkou, Ennedi",
    "localite": "Faya, Kouba Olanga",
-   "locuteurs": 124000.0,
+   "locuteurs": 646000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Toubou nomades Sahara",
@@ -1126,9 +1858,47 @@
    "atlas_iso_fichier": "dzg",
    "atlas_motif": "",
    "glottocode": "daza1242",
-   "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "lignes_traduction": 10000.0,
+   "region_tchad": "Kanem",
+   "localisation": "Barh el Gazel, Batha, Borkou, Ennedi, Hadjer-Lamis, Kanem, Lac et Wadi Fira",
+   "autres_noms": "Dasa, Dazagada, Dazza, Toubou, Tubu, Daza, Tebu, Tibbu",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "124000",
+   "regions": [
+    "Kanem",
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Hadjer-Lamis",
+    "Lac",
+    "Wadi Fira"
+   ],
+   "regions_filtre": [
+    "Kanem",
+    "Barh El Gazel",
+    "Batha",
+    "Borkou",
+    "Hadjer-Lamis",
+    "Lac",
+    "Wadi Fira"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Niger",
+    "Libye"
+   ],
+   "locuteurs_autres": [],
+   "total_mondial": "1 022 000 (grappe dazaga, Joshua Project)",
+   "lignes_plus_de": true,
+   "ressources_note": "Plus de 10 000 lignes de texte parallèle pour la traduction automatique.",
+   "ressources_source": "équipe Kalam-na, déc. 2026",
+   "nom_fr": "Dazaga",
+   "aes": "non menacée",
+   "statuts": [
+    "corpus_texte",
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -1162,7 +1932,7 @@
    "region_atlas": "Logone Occidental",
    "departement": "Logone Occ.",
    "localite": "Moundou",
-   "locuteurs": 12100.0,
+   "locuteurs": 7400.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Langue Sara",
@@ -1171,6 +1941,22 @@
    "atlas_motif": "diy = Diuwe (Indonésie). Glottolog recense un dissa-canton mufa (Dissa-Canton Mufa), code dsi.",
    "glottocode": "disa1239",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Barh Signaka, sous-préfecture de Chinguil",
+   "autres_noms": "",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "12100",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Chinguil"
+   ],
+   "nom_fr": "Disa",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -1206,7 +1992,7 @@
    "region_atlas": "Guéra",
    "departement": "Guera Est",
    "localite": "Melfi",
-   "locuteurs": 19000.0,
+   "locuteurs": 3900.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Transmission fragilisee",
@@ -1215,6 +2001,33 @@
    "atlas_motif": "kff = Koya (Inde). Le kulaal est un autre nom du fania, code fni.",
    "glottocode": "fani1244",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Barh Signaka, sous-préfecture de Melfi, à l'ouest du lac Iro et au nord de Sarh ; zone de Mouraye, villages Sengué, Malakonjo, Rim, Sisi et Karo",
+   "autres_noms": "Fagnia, Fanian, Fana, Fanya, Fanyan, Kobe, Mana, Eywe, Kulaale",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "19000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Mouraye",
+    "Mouray",
+    "Sengué",
+    "Singue",
+    "Malakonjo",
+    "Malakondjo",
+    "Rim",
+    "Sisi",
+    "Karo",
+    "Melfi",
+    "Tilé Nougar",
+    "Tili Nugar"
+   ],
+   "nom_fr": "Fania",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -1250,7 +2063,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 5300.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -1259,6 +2072,19 @@
    "atlas_motif": "",
    "glottocode": "fong1243",
    "lignes_traduction": null,
+   "region_tchad": "Sila",
+   "localisation": "Sila : canton Fongoro, zone du Dar Fongoro près de la frontière soudanaise (Joshua Project rattache ce groupe au fur [fvr])",
+   "autres_noms": "Gele, Gelege, Kole",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Sila"
+   ],
+   "nom_fr": "Fongoro",
+   "aes": "presque éteinte",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -1274,7 +2100,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": false,
+   "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -1294,7 +2120,7 @@
    "region_atlas": "Sila",
    "departement": "Dar Sila",
    "localite": "Goz Beida, Koukou",
-   "locuteurs": 125000.0,
+   "locuteurs": 39000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sultanat Darfour",
@@ -1303,8 +2129,25 @@
    "atlas_motif": "",
    "glottocode": "furr1244",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "",
+   "localisation": "Région du Sila",
+   "autres_noms": "Bergid, Forok, Furawi, Konjara, Dala, For, Fora, Fordunga, Forta, Four, Furakang, Kadirgi, Kondjara, Korra, Kungara, Kurka, Lali, Onage",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "125000",
+   "regions": [
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Sila"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "nom_fr": "Four",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -1338,7 +2181,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile Est",
    "localite": "Lai",
-   "locuteurs": 35000.0,
+   "locuteurs": 108000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Tobanga-Gabri",
@@ -1347,6 +2190,25 @@
    "atlas_motif": "",
    "glottocode": "gabr1253",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Est, sous-préfecture de Laï, au nord-ouest de Laï, zone des villages Dormon et Darbé",
+   "autres_noms": "Gabere, Southern Gabri, Gaberi, Gabri-Nord, Ngabre, Northern Gabri",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "35000",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Dormon",
+    "Dormo",
+    "Darbé",
+    "Laï"
+   ],
+   "nom_fr": "Gabri",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -1382,7 +2244,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 8900.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -1391,6 +2253,25 @@
    "atlas_motif": "",
    "glottocode": "gada1262",
    "lignes_traduction": null,
+   "region_tchad": "Chari-Baguirmi",
+   "localisation": "Chari-Baguirmi : département du Loug Chari, sous-préfecture de Bousso, entre Mogo et Mbarlé, zone somrai",
+   "autres_noms": "Gadango",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Chari-Baguirmi"
+   ],
+   "regions_filtre": [
+    "Chari-Baguirmi"
+   ],
+   "lieux_cites": [
+    "Mogo",
+    "Mbarlé",
+    "Barle",
+    "Bousso"
+   ],
+   "nom_fr": "Gadang",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -1426,7 +2307,7 @@
    "region_atlas": "Mayo-Kebbi Ouest",
    "departement": "Mayo Dallah",
    "localite": "Pala, Lere",
-   "locuteurs": 42000.0,
+   "locuteurs": 47000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Agriculteurs des montagnes",
@@ -1435,6 +2316,22 @@
    "atlas_motif": "",
    "glottocode": "gida1247",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Mayo-Kebbi Ouest : département du Lac Léré, au nord-ouest de Léré (au moins 25 villages)",
+   "autres_noms": "Guidar, Kada, Lam, Baynawa, Gidder, Guider",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "42000",
+   "regions": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "lieux_cites": [
+    "Léré"
+   ],
+   "nom_fr": "Guidar",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -1450,14 +2347,14 @@
    "nb_audios": 2622.0,
    "duree_min": 92.95,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/gor.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Gor",
@@ -1470,7 +2367,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 206000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -1479,6 +2376,24 @@
    "atlas_motif": "",
    "glottocode": "gorr1238",
    "lignes_traduction": 2432.0,
+   "region_tchad": "Logone Oriental",
+   "localisation": "Logone Oriental : département de La Pendé, zone centrale de Bodo ; aussi Mandoul",
+   "autres_noms": "Bodo",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Logone Oriental",
+    "Mandoul"
+   ],
+   "regions_filtre": [
+    "Logone Oriental",
+    "Mandoul"
+   ],
+   "lieux_cites": [
+    "Bodo"
+   ],
+   "nom_fr": "Gor",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -1517,7 +2432,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 30.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -1526,6 +2441,39 @@
    "atlas_motif": "",
    "glottocode": "goun1238",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : sous-préfectures de Kélo et Laï ; villages Goundo-Bengli, Goundo-Nangom, Goundo-Yila",
+   "autres_noms": "Gundo",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Ethnologue 25e éd., via Wikipédia",
+   "locuteurs_annee": "1998",
+   "locuteurs_autres": [],
+   "statut": "quasi éteinte",
+   "note_complement": "Trente locuteurs en 1998 ; ils passent au kabalai et au nancere.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Goundo_language"
+   ],
+   "lieux_cites": [
+    "Goundo-Bengli",
+    "Goundo-Nangom",
+    "Goundo Nongom",
+    "Goundo-Yila",
+    "Goundo Ylla",
+    "Kélo",
+    "Laï"
+   ],
+   "nom_fr": "Goundo",
+   "aes": "presque éteinte",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -1561,7 +2509,7 @@
    "region_atlas": "Moyen-Chari ; Salamat",
    "departement": "La Nya Pende",
    "localite": "Sarh",
-   "locuteurs": 37000.0,
+   "locuteurs": 32000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Bongo-Bagirmi",
@@ -1570,6 +2518,26 @@
    "atlas_motif": "",
    "glottocode": "gula1269",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Moyen-Chari : département du Lac Iro, sous-préfectures d'Alako et Boum-Kebir, au sud-ouest du lac Iro, près de la limite du Guéra",
+   "autres_noms": "Sara Gula, Goula, Sara Goula",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "37000",
+   "regions": [
+    "Guéra",
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Moyen-Chari"
+   ],
+   "lieux_cites": [
+    "Alako",
+    "Boum Kebir",
+    "Boum Kabir"
+   ],
+   "nom_fr": "Goula",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -1605,7 +2573,7 @@
    "region_atlas": "Salamat",
    "departement": "Salamat",
    "localite": "Haraze-Mangueigne",
-   "locuteurs": 9200.0,
+   "locuteurs": 15000.0,
    "egids": "8a",
    "risque": "Très élevé",
    "notes_atlas": "Tres peu de locuteurs",
@@ -1614,6 +2582,41 @@
    "atlas_motif": "",
    "glottocode": "gula1265",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Guéra ; Moyen-Chari : département du Lac Iro ; Salamat : département du Barh Azoum ; autour du lac Iro et de Boum Kabir ; dialectes : pongaal (Boum Kabir, Boum Saher, Madjok, Teonen, Karou), tiaala (Masidjanga/Cheroba, Bouni, Kore), patool (Badi, Foundouk), korintal (Cheou/Tieou), tiitaal (ouest du Salamat)",
+   "autres_noms": "Goula, Kulaal, Iro, Goula Iro, Goula d'Iro",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "9200",
+   "regions": [
+    "Moyen-Chari",
+    "Guéra",
+    "Salamat"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Guéra",
+    "Salamat"
+   ],
+   "lieux_cites": [
+    "Boum Kebir",
+    "Boum Kabir",
+    "Boum Saher",
+    "Boum Sarher",
+    "Madjok",
+    "Teonen",
+    "Karou",
+    "Masidjanga",
+    "Cheroba",
+    "Bouni",
+    "Kore",
+    "Badi",
+    "Foundouk",
+    "Tieou",
+    "Cheou",
+    "Tiéou"
+   ],
+   "nom_fr": "Goula d'Iro",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "moribonde"
@@ -1629,14 +2632,14 @@
    "nb_audios": 3446.0,
    "duree_min": 120.8,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/gulay.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Gulay",
@@ -1649,7 +2652,7 @@
    "region_atlas": "Logone Occidental ; Tandjilé",
    "departement": "Lac Wey",
    "localite": "Moundou",
-   "locuteurs": 57000.0,
+   "locuteurs": 659000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Tchadique ouest",
@@ -1658,6 +2661,28 @@
    "atlas_motif": "",
    "glottocode": "gula1268",
    "lignes_traduction": 3500.0,
+   "region_tchad": "Mandoul",
+   "localisation": "Logone Oriental (1 canton), Mandoul (6 cantons), Tandjilé (1 canton), entre Koumra, Laï et Doba",
+   "autres_noms": "Goulei, Goulai, Goulaye, Gulai, Gulei",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "57000",
+   "regions": [
+    "Mandoul",
+    "Logone Oriental",
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Mandoul",
+    "Logone Oriental",
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Koumra",
+    "Laï",
+    "Doba"
+   ],
+   "nom_fr": "Goulaye",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -1696,7 +2721,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 134000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -1705,6 +2730,26 @@
    "atlas_motif": "",
    "glottocode": "herd1236",
    "lignes_traduction": null,
+   "region_tchad": "Mayo-Kebbi Ouest",
+   "localisation": "Mayo-Kebbi Est et Mayo-Kebbi Ouest : départements du Mayo-Dallah (Pala) et du Lac Léré (Léré), zone de Pala et Lamé, près de la zone pévé et à l'ouest de la zone ngeté",
+   "autres_noms": "Kado, He'dé, Ka'do Herdé, Zime, he’dé, ka’do herdé, zimé de pala, zimé",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Mayo-Kebbi Ouest",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Ouest",
+    "Mayo-Kebbi Est"
+   ],
+   "lieux_cites": [
+    "Pala",
+    "Lamé",
+    "Léré"
+   ],
+   "nom_fr": "Herdé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -1740,7 +2785,7 @@
    "region_atlas": "Mayo-Kebbi Ouest",
    "departement": "Mayo Dallah",
    "localite": "Lere",
-   "locuteurs": 6200.0,
+   "locuteurs": 0.0,
    "egids": "8a",
    "risque": "Très élevé",
    "notes_atlas": "Biu-Mandara tres menacee",
@@ -1749,6 +2794,33 @@
    "atlas_motif": "hrz = Harzani (Iran). Le horo a pour code hor.",
    "glottocode": "horo1247",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Non précisée ; éteinte au début du XXe siècle, locuteurs passés au ngam",
+   "autres_noms": "Hor",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "6200",
+   "regions": [
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Wikipédia ; liste UNESCO",
+   "locuteurs_annee": "XXe siècle",
+   "locuteurs_autres": [],
+   "statut": "éteinte",
+   "note_complement": "Éteinte au début du XXe siècle (Wikipédia) ou entre les années 1940 et 1960 (liste UNESCO) ; elle était parlée à Béhor, au nord de Sarh, sur le Chari. Ses locuteurs sont passés au ngam.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Horo_language"
+   ],
+   "lieux_cites": [
+    "Béhor"
+   ],
+   "nom_fr": "Horo",
+   "aes": "éteinte",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "moribonde"
@@ -1784,7 +2856,7 @@
    "region_atlas": "Mayo-Kebbi Est",
    "departement": "Mayo-Kebbi Est",
    "localite": "Fianga",
-   "locuteurs": 7200.0,
+   "locuteurs": 8900.0,
    "egids": "8a",
    "risque": "Très élevé",
    "notes_atlas": "Moins de 10% de jeunes",
@@ -1793,6 +2865,23 @@
    "atlas_motif": "",
    "glottocode": "jaya1242",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Bitkine, à environ 50 km au nord-nord-ouest de Bitkine",
+   "autres_noms": "Yaya",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "7200",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Bitkine",
+    "Djaya"
+   ],
+   "nom_fr": "Djaya",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "moribonde"
@@ -1837,6 +2926,27 @@
    "atlas_motif": "jnc n'existe pas dans le registre ISO 639-3. Le jonkor bourmataguil a pour code jeu.",
    "glottocode": "jonk1238",
    "lignes_traduction": null,
+   "region_tchad": "Salamat",
+   "localisation": "Salamat : département d'Aboudeïa, à l'ouest d'Aboudeïa, près de la limite du Guéra ; d'abord au village de Bourmataguil, aujourd'hui à Ader-Ader",
+   "autres_noms": "Djongor Bourmataguil, Dougne, Karakir, djongor de bourmataguil, jonkor",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "6000",
+   "regions": [
+    "Salamat",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Salamat",
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Bourmataguil",
+    "Ader-Ader",
+    "Ader Ader",
+    "Aboudéïa"
+   ],
+   "nom_fr": "Djongor Bourmataguil",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "moribonde"
@@ -1859,7 +2969,7 @@
    "outils": "",
    "page": "langues/kaba.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Kaba",
@@ -1872,7 +2982,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 75000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -1881,6 +2991,22 @@
    "atlas_motif": "",
    "glottocode": "kaba1281",
    "lignes_traduction": 2116.0,
+   "region_tchad": "Logone Oriental",
+   "localisation": "Logone Oriental : département de La Nya Pendé, sous-préfecture de Goré, zone de Goré et son sud-est",
+   "autres_noms": "Kaba de Baibokoum, Kaba de Paoua, Kabba, Western Kaba",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Logone Oriental"
+   ],
+   "regions_filtre": [
+    "Logone Oriental"
+   ],
+   "lieux_cites": [
+    "Goré"
+   ],
+   "nom_fr": "Kaba",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -1919,7 +3045,7 @@
    "region_atlas": "Mandoul",
    "departement": "Mandoul",
    "localite": "Bebalem",
-   "locuteurs": 11000.0,
+   "locuteurs": 72000.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "En recul progressif",
@@ -1928,6 +3054,22 @@
    "atlas_motif": "",
    "glottocode": "kaba1292",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : sous-préfecture de Laï, dont Laï et les zones au sud le long de la rive est du Logone",
+   "autres_noms": "Kaba-Lai, Gablai, Kabalay, Kabalaye, Keb-Kaye, Lai, Lay",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "11000",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Laï"
+   ],
+   "nom_fr": "Kabalaï",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -1963,7 +3105,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 53000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -1972,6 +3114,24 @@
    "atlas_motif": "",
    "glottocode": "kaja1254",
    "lignes_traduction": null,
+   "region_tchad": "Sila",
+   "localisation": "Nord-ouest du Sila ; Ouaddaï : département de Djourf Al Ahmar, au sud et sud-est d'Am Dam",
+   "autres_noms": "Mini, Kadjakse, Kajeske, Kawa Tadimini, Kujarke",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Sila",
+    "Ouaddaï"
+   ],
+   "regions_filtre": [
+    "Sila",
+    "Ouaddaï"
+   ],
+   "lieux_cites": [
+    "Am Dam"
+   ],
+   "nom_fr": "Kadjaksé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2007,7 +3167,7 @@
    "region_atlas": "Kanem ; Lac",
    "departement": "Mao",
    "localite": "Mao, Mondo, Ngouri",
-   "locuteurs": 220000.0,
+   "locuteurs": 1079000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Principale langue Kanem",
@@ -2016,8 +3176,52 @@
    "atlas_motif": "",
    "glottocode": "kane1243",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Kanem",
+   "localisation": "Barh el Gazel ; Hadjer-Lamis (département du Dagana, sous-préfecture de Massakory) ; Lac ; Kanem",
+   "autres_noms": "Karkawu, Kenembu, Kaidi-Kanembu, Bornu, Kanambu, Kanemhu, Kanuri",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "220000",
+   "regions": [
+    "Kanem",
+    "Barh El Gazel",
+    "Hadjer-Lamis",
+    "Lac",
+    "Chari-Baguirmi",
+    "N'Djamena"
+   ],
+   "regions_filtre": [
+    "Kanem",
+    "Barh El Gazel",
+    "Hadjer-Lamis",
+    "Lac",
+    "Chari-Baguirmi",
+    "N'Djamena"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Niger",
+    "Nigeria"
+   ],
+   "locuteurs_autres": [],
+   "total_mondial": "1 117 000 (Joshua Project)",
+   "note_complement": "Hadjer-Lamis : département de Dagana (Massakory) ; Mao, capitale historique du Kanem. Des Kanembou vivent aussi autour de Massenya et de N'Djamena.",
+   "sources_complement": [
+    "https://joshuaproject.net/languages/kbl"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Massakory",
+    "Mao",
+    "Massenya",
+    "N'Djamena"
+   ],
+   "nom_fr": "Kanembou",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -2031,7 +3235,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -2051,7 +3255,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 3700.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2060,6 +3264,45 @@
    "atlas_motif": "",
    "glottocode": "kara1478",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "La source décrit la zone principale au Cameroun (région du Nord, Mayo-Rey : Madingring jusqu'à Lawzigoy, 25 villages ; déplacés à Garoua, Ngaoundéré, Touboro, Tcholliré) ; localisation au Tchad non précisée",
+   "autres_noms": "Karang Laka, Lakka, Lakka Mbum, Sakpu, Eastern Mbum, Kareng, Mbum, Mbum Bakal, Mbum-East, Nzák Kàráng, Mbum East",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Logone Oriental"
+   ],
+   "regions_filtre": [
+    "Logone Oriental"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Cameroun"
+   ],
+   "locuteurs_catalogue": 3800.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026) (d'après Ethnologue 2016)",
+   "locuteurs_annee": "2016",
+   "locuteurs_autres": [
+    {
+     "valeur": "1 000 (avec Ngumi, Sakpu, Mbere)",
+     "annee": "1995",
+     "source": "Ethnologue, via Wikipédia"
+    },
+    {
+     "valeur": "3 800",
+     "annee": "",
+     "source": "tableau du projet (chiffre du groupe Bakha, de langue karanga)"
+    }
+   ],
+   "total_mondial": "31 000 (Joshua Project, 2 pays) ; 17 000 au Cameroun (2007)",
+   "note_complement": "Au Tchad, parlé au Logone Oriental ; l'essentiel des locuteurs vit au Cameroun (Nord, Mayo-Rey : Touboro, Tcholliré).",
+   "sources_complement": [
+    "https://www.wikidata.org/wiki/Q35681",
+    "https://webonary.org/karang/overview/introduction/?lang=en",
+    "https://en.wikipedia.org/wiki/Karang_language"
+   ],
+   "nom_fr": "Karang",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2095,7 +3338,7 @@
    "region_atlas": "Ouaddaï",
    "departement": "Ouaddai Central",
    "localite": "Abeche",
-   "locuteurs": 32000.0,
+   "locuteurs": 30000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Proche du Maba",
@@ -2104,6 +3347,27 @@
    "atlas_motif": "",
    "glottocode": "kara1484",
    "lignes_traduction": null,
+   "region_tchad": "Ouaddaï",
+   "localisation": "Ouaddaï : départements de Djourf Al Ahmar et Ouara ; Sila ; Batha ; zone d'Am Dam jusqu'à Abéché, au sud des Maba ; dialectes : Bakha (sud-ouest d'Am Dam), Karanga et Koniéré (nord-est d'Am Dam), Kashmere (sud d'Abéché)",
+   "autres_noms": "Kurunga, Karango",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "32000",
+   "regions": [
+    "Ouaddaï",
+    "Sila",
+    "Batha"
+   ],
+   "regions_filtre": [
+    "Ouaddaï",
+    "Sila",
+    "Batha"
+   ],
+   "lieux_cites": [
+    "Am Dam",
+    "Abéché"
+   ],
+   "nom_fr": "Karanga",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -2139,7 +3403,7 @@
    "region_atlas": "Ouaddaï",
    "departement": "Centre Ouaddai",
    "localite": "Abeche",
-   "locuteurs": 16000.0,
+   "locuteurs": 5800.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Assimilation Maba",
@@ -2148,6 +3412,24 @@
    "atlas_motif": "ldb = Dũya (Nigeria). Le kendeje a pour code klf.",
    "glottocode": "kend1253",
    "lignes_traduction": null,
+   "region_tchad": "Ouaddaï",
+   "localisation": "Ouaddaï : départements d'Assoungha et Ouara, zones rurales des sous-préfectures d'Abéché et Adré, au nord-ouest de Hadjer Hadid",
+   "autres_noms": "Kedendje, Kendeye, Yaali, Kindeje",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "16000",
+   "regions": [
+    "Ouaddaï"
+   ],
+   "regions_filtre": [
+    "Ouaddaï"
+   ],
+   "lieux_cites": [
+    "Hadjer Hadid",
+    "Abéché",
+    "Adré"
+   ],
+   "nom_fr": "Kendedjé",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -2183,7 +3465,7 @@
    "region_atlas": "Guéra",
    "departement": "Guera",
    "localite": "Bitkine, Am Timan",
-   "locuteurs": 15000.0,
+   "locuteurs": 143000.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "En recul progressif",
@@ -2192,8 +3474,33 @@
    "atlas_motif": "",
    "glottocode": "keng1240",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Bitkine, zone de Bitkine (52 villages, dont Bolongo et Bokiyo)",
+   "autres_noms": "Cenge, Kenge",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "15000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Bitkine",
+    "Bolongo",
+    "Bolong",
+    "Bokiyo",
+    "Boukiyo",
+    "Boullong"
+   ],
+   "nom_fr": "Kenga",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "en déclin"
   },
   {
@@ -2207,7 +3514,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -2227,7 +3534,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile Ouest",
    "localite": "Kelo, Lai",
-   "locuteurs": 52000.0,
+   "locuteurs": 180000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Bien documentee",
@@ -2236,6 +3543,23 @@
    "atlas_motif": "",
    "glottocode": "kera1255",
    "lignes_traduction": null,
+   "region_tchad": "Mayo-Kebbi Est",
+   "localisation": "Mayo-Kebbi Est : département du Mont d'Illi, juste au sud de Fianga, près du lac Tikem",
+   "autres_noms": "Kere, kéra",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "52000",
+   "regions": [
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est"
+   ],
+   "lieux_cites": [
+    "Fianga",
+    "Tikem"
+   ],
+   "nom_fr": "Kéra",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -2271,7 +3595,7 @@
    "region_atlas": "Sila",
    "departement": "Sila Est",
    "localite": "Koukou Angarana",
-   "locuteurs": 14000.0,
+   "locuteurs": 99000.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Pression arabe soudanais",
@@ -2280,6 +3604,26 @@
    "atlas_motif": "",
    "glottocode": "kibe1241",
    "lignes_traduction": null,
+   "region_tchad": "Salamat",
+   "localisation": "Sila ; Salamat : département du Barh Azoum ; au nord-est d'Am Timan et au sud-ouest de Goz Beïda",
+   "autres_noms": "Dagel, Mourro, Kaben, Kabentang, Kibeet, Kibeit",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "14000",
+   "regions": [
+    "Salamat",
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Salamat",
+    "Sila"
+   ],
+   "lieux_cites": [
+    "Am Timan",
+    "Goz Beïda",
+    "Goz-Beida"
+   ],
+   "nom_fr": "Kibet",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -2315,7 +3659,7 @@
    "region_atlas": "Mandoul",
    "departement": "Mandoul",
    "localite": "Koumra",
-   "locuteurs": 17000.0,
+   "locuteurs": 62000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Adamawa",
@@ -2324,8 +3668,33 @@
    "atlas_motif": "",
    "glottocode": "kimm1246",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Mayo-Kebbi Est",
+   "localisation": "Mayo-Kebbi Est : département du Mayo-Boneye, villages Eré, Djouman, Kolobo et Kim ; Tandjilé",
+   "autres_noms": "Garap, Jumam, Kolobo, Kosop, Kwasap, Masa, Kuasap",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "17000",
+   "regions": [
+    "Mayo-Kebbi Est",
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est",
+    "Tandjilé"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Eré",
+    "Djouman",
+    "Kolobo",
+    "Kim"
+   ],
+   "nom_fr": "Kim",
+   "aes": "menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -2359,7 +3728,7 @@
    "region_atlas": "Logone Oriental",
    "departement": "Doba Est",
    "localite": "Bebedja",
-   "locuteurs": 27000.0,
+   "locuteurs": 49000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Zone petroliere Doba",
@@ -2368,6 +3737,22 @@
    "atlas_motif": "",
    "glottocode": "kimr1241",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Est, à l'est de Laï",
+   "autres_noms": "Gabri-Kimre, Gabri-Kimré",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "27000",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Laï"
+   ],
+   "nom_fr": "Kimré",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -2403,7 +3788,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 2400.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2412,6 +3797,27 @@
    "atlas_motif": "",
    "glottocode": "koke1240",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Barh Signaka, sous-préfecture de Melfi, au sud-est de Melfi, villages Daguéla, Sengué et Djourab",
+   "autres_noms": "Khoke, Koké",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Daguéla",
+    "Sengué",
+    "Singue",
+    "Djourab",
+    "Melfi",
+    "Chinguil"
+   ],
+   "nom_fr": "Koké",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2447,7 +3853,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 5500.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2456,6 +3862,19 @@
    "atlas_motif": "",
    "glottocode": "kuja1239",
    "lignes_traduction": null,
+   "region_tchad": "Sila",
+   "localisation": "Sila : sept villages autour du Dar Fongoro, zone du Jebel Mirra ; aussi au Soudan (oueds Salih et Azum)",
+   "autres_noms": "Kadjakse, Kajeske, Kawa Tadimini, Kujarke, Mini, Kujargé",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Sila"
+   ],
+   "nom_fr": "Kujargé",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2471,14 +3890,14 @@
    "nb_audios": 2395.0,
    "duree_min": 83.02,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/kulfa.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Kulfa",
@@ -2491,7 +3910,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 16000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2500,6 +3919,26 @@
    "atlas_motif": "",
    "glottocode": "kulf1238",
    "lignes_traduction": 2421.0,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Moyen-Chari : sous-préfecture de Kyabé, au sud-ouest du lac Iro, autour d'Alako et Kirimikoro ; un peu au Guéra",
+   "autres_noms": "Kaba Kurumi, Kulfe, Bara, Kurumi, Kaba So, Koulfa, Kurmi",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Moyen-Chari",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Kyabé",
+    "Alako",
+    "Kirimikoro"
+   ],
+   "nom_fr": "Koulfa",
+   "aes": "en recul",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -2538,7 +3977,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 22000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2547,6 +3986,24 @@
    "atlas_motif": "",
    "glottocode": "kuoo1238",
    "lignes_traduction": null,
+   "region_tchad": "Logone Oriental",
+   "localisation": "Logone Oriental : département des Monts de Lam, sous-préfecture de Baïbokoum, près des cantons Baïbokoum, Pao et Bouroum",
+   "autres_noms": "Koh, Ko, Lakka",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Logone Oriental"
+   ],
+   "regions_filtre": [
+    "Logone Oriental"
+   ],
+   "lieux_cites": [
+    "Baïbokoum",
+    "Pao",
+    "Bouroum"
+   ],
+   "nom_fr": "Kuo",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2562,7 +4019,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -2582,7 +4039,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile",
    "localite": "Lai",
-   "locuteurs": 26000.0,
+   "locuteurs": 68000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Tchadique est",
@@ -2591,6 +4048,30 @@
    "atlas_motif": "kwj = Kwanga (Papouasie). Le kwang du Tchad a pour code kvi.",
    "glottocode": "kwan1285",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Chari-Baguirmi, Mayo-Kebbi Est, Tandjilé : département de la Tandjilé Est, au nord de Laï, à l'est de Bongor, au sud-ouest de Bousso ; dialectes mobou (Mobou) et aloa (Mogo)",
+   "autres_noms": "Kuang, Kwong, Kouang",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "26000",
+   "regions": [
+    "Tandjilé",
+    "Chari-Baguirmi",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Tandjilé",
+    "Chari-Baguirmi",
+    "Mayo-Kebbi Est"
+   ],
+   "lieux_cites": [
+    "Mobou",
+    "Mogo",
+    "Laï",
+    "Bongor",
+    "Bousso"
+   ],
+   "nom_fr": "Kouang",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -2606,7 +4087,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -2626,7 +4107,7 @@
    "region_atlas": "Guéra ; Moyen-Chari",
    "departement": "Rives du Chari",
    "localite": "Gori, Damtar (2 villages)",
-   "locuteurs": 750.0,
+   "locuteurs": 2300.0,
    "egids": "8b",
    "risque": "Critique",
    "notes_atlas": "ISOLAT LINGUISTIQUE. Aucun parent connu. Urgence absolue",
@@ -2635,6 +4116,39 @@
    "atlas_motif": "",
    "glottocode": "laal1242",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Moyen-Chari : département du Barh Kôh, entre Korbol et Dik ; villages de Gori (centre), Damtar et Mailao",
+   "autres_noms": "Gori",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "750",
+   "regions": [
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "750 locuteurs",
+     "annee": "2000",
+     "source": "Ethnologue, via Wikipédia"
+    }
+   ],
+   "note_complement": "Langue isolée parlée à Gori et Damtar, de part et d'autre du Chari, et à Mailao.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Laal_language"
+   ],
+   "lieux_cites": [
+    "Gori",
+    "Damtar",
+    "Mailao",
+    "Korbol",
+    "Dik"
+   ],
+   "nom_fr": "Laal",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "presque éteinte"
@@ -2650,7 +4164,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": false,
+   "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -2670,7 +4184,7 @@
    "region_atlas": "Lac",
    "departement": "Rive sud",
    "localite": "Logone-Birni",
-   "locuteurs": 55000.0,
+   "locuteurs": 31000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Peuple Kotoko",
@@ -2679,8 +4193,47 @@
    "atlas_motif": "kkj = Kako (Cameroun). Le kotoko de Logone-Birni est le lagwan, code kot, déjà présent dans le fichier.",
    "glottocode": "lagw1237",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "",
+   "localisation": "Chari-Baguirmi : zone de N'Djamena, au sud de N'Djamena le long du Logone, zone de Logone-Gana",
+   "autres_noms": "Kotoko, Kotoko-Logone, Logone, Bara, Makari, Moria, Lagouane, Lagwane, Lagwan Kotoko, Logone-Birni Kotoko",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "55000",
+   "regions": [
+    "Chari-Baguirmi",
+    "N'Djamena"
+   ],
+   "regions_filtre": [
+    "Chari-Baguirmi",
+    "N'Djamena"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Cameroun",
+    "Nigeria"
+   ],
+   "locuteurs_autres": [
+    {
+     "valeur": "38 500 au Cameroun",
+     "annee": "2012",
+     "source": "ALCAM"
+    }
+   ],
+   "note_complement": "Au sud de N'Djamena, le long du Logone (Logone-Gana).",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Lagwan_language"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Logone-Gana",
+    "Logone Gana"
+   ],
+   "nom_fr": "Lagouane",
+   "aes": "menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -2694,14 +4247,14 @@
    "nb_audios": 3164.0,
    "duree_min": 86.98,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/laka.html",
    "arbitrage": "Nommée « Laga [lap] » dans l'article Sara, « Laka [lap] » dans l'inventaire Ethnologue — même code ISO, graphie du nom à trancher.",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Laka",
@@ -2714,7 +4267,7 @@
    "region_atlas": "Logone Oriental",
    "departement": "Nya Pende",
    "localite": "Doba",
-   "locuteurs": 58000.0,
+   "locuteurs": 236000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sara Propre",
@@ -2723,6 +4276,36 @@
    "atlas_motif": "lak n'existe pas dans le registre ISO 639-3 ; Glottolog le rattache au laka de Lau, au Nigeria. Le laka du Tchad a pour code lap.",
    "glottocode": "laka1254",
    "lignes_traduction": 3972.0,
+   "region_tchad": "Logone Oriental",
+   "localisation": "Logone Occidental et Logone Oriental (310 villages) : département des Monts de Lam (sous-préfecture de Baïbokoum) et de La Nya Pendé (sous-préfecture de Goré) ; dialectes : mang (Goré ; cantons Ngadjibian, Békan, Timbéri), bémour (cantons Bessao et Pandzangué au sud de Moundou), maïngao (Ngamadja-Dodang II, Bessao-Oudoumian), goula (cantons Andoum et Pandzangué), paï (Oudoumian)",
+   "autres_noms": "Kabba, Kabba Laka, Laga, Lagou",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "58000",
+   "regions": [
+    "Logone Oriental",
+    "Logone Occidental"
+   ],
+   "regions_filtre": [
+    "Logone Oriental",
+    "Logone Occidental"
+   ],
+   "lieux_cites": [
+    "Goré",
+    "Baïbokoum",
+    "Ngadjibian",
+    "Gadjibian",
+    "Békan",
+    "Timbéri",
+    "Bessao",
+    "Pandzangué",
+    "Ngamadja",
+    "Gamadji",
+    "Andoum",
+    "Oudoumian",
+    "Odoumia"
+   ],
+   "nom_fr": "Laka",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -2741,7 +4324,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -2761,7 +4344,7 @@
    "region_atlas": "Mandoul",
    "departement": "Barh Koh",
    "localite": "Koumra",
-   "locuteurs": 21000.0,
+   "locuteurs": 114000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Est-tchadique",
@@ -2770,6 +4353,22 @@
    "atlas_motif": "",
    "glottocode": "lele1276",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Ouest, au sud de Kélo",
+   "autres_noms": "Chad, lélé",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "21000",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Kélo"
+   ],
+   "nom_fr": "Lélé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -2805,7 +4404,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 7000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2814,6 +4413,21 @@
    "atlas_motif": "",
    "glottocode": "luto1241",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Mandoul et Moyen-Chari : département de la Grande Sido, au sud de la zone ngam, à la frontière centrafricaine",
+   "autres_noms": "Nduka, Ruto",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "nom_fr": "Luto",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2829,7 +4443,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -2849,7 +4463,7 @@
    "region_atlas": "Ouaddaï",
    "departement": "Tout le dept",
    "localite": "Abeche, Abdi",
-   "locuteurs": 255000.0,
+   "locuteurs": 644000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sultanat du Ouaddai XVIe s.",
@@ -2858,6 +4472,53 @@
    "atlas_motif": "",
    "glottocode": "maba1277",
    "lignes_traduction": null,
+   "region_tchad": "Ouaddaï",
+   "localisation": "Batha ; Ouaddaï (départements d'Ouara et Djourf Al Ahmar) ; Sila ; Wadi Fira (département de Biltine, sous-préfecture de Biltine, et villages au sud de Biltine)",
+   "autres_noms": "Bitjoli, Borgu, Mabang, Mabangi, Wadaian, Bura-Mabang, Bura Mabang, Kana Mabang, Mabaa, Mabak, Ouaddai, Ouaddaien, Wadai, Waddayen, Maban",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "255000",
+   "regions": [
+    "Ouaddaï",
+    "Batha",
+    "Sila",
+    "Wadi Fira"
+   ],
+   "regions_filtre": [
+    "Ouaddaï",
+    "Batha",
+    "Sila",
+    "Wadi Fira"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Soudan"
+   ],
+   "locuteurs_catalogue": 628000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "567 000",
+     "annee": "",
+     "source": "Ethnologue, via W3C (2022)"
+    },
+    {
+     "valeur": "628 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "total_mondial": "677 000 (Joshua Project, 2 pays)",
+   "note_complement": "Surtout au Ouaddaï, autour d'Abéché.",
+   "sources_complement": [
+    "https://joshuaproject.net/languages/mde"
+   ],
+   "lieux_cites": [
+    "Biltine",
+    "Abéché"
+   ],
+   "nom_fr": "Maba",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -2893,7 +4554,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 3.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2902,6 +4563,38 @@
    "atlas_motif": "",
    "glottocode": "mabi1242",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : village d'Oulek ; autrefois Amdjaména, Arga et Mambire près du mont Mabire",
+   "autres_noms": "Mabiri",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Johnson et Hamm, SIL",
+   "locuteurs_annee": "2001",
+   "locuteurs_autres": [],
+   "statut": "quasi éteinte",
+   "note_complement": "Trois locuteurs en 2001, au canton Bidiyo (sous-préfecture de Mongo rural), villages d'Oulek et de Katch.",
+   "sources_complement": [
+    "Johnson et Hamm, enquête sociolinguistique SIL (2002)"
+   ],
+   "lieux_cites": [
+    "Oulek",
+    "Amdjaména",
+    "Am Djemena",
+    "Arga",
+    "Mambire",
+    "Katch"
+   ],
+   "nom_fr": "Mabire",
+   "aes": "éteinte",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2937,7 +4630,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 1700.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -2946,6 +4639,26 @@
    "atlas_motif": "",
    "glottocode": "maje1243",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Chari-Baguirmi et Mayo-Kebbi Est : département du Mayo Lémié, au nord de Guélendeng, village de Dogwea sur la rive est du Logone",
+   "autres_noms": "Daa, Da'a, Mayera, Mazera, Mida'a, Midah",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Chari-Baguirmi",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Chari-Baguirmi",
+    "Mayo-Kebbi Est"
+   ],
+   "lieux_cites": [
+    "Dogwea",
+    "Guélendeng",
+    "Guelengdeng"
+   ],
+   "nom_fr": "Majera",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -2981,7 +4694,7 @@
    "region_atlas": "Hadjer-Lamis",
    "departement": "Sud Hadjer-Lamis",
    "localite": "Ngouboua, Bol",
-   "locuteurs": 12400.0,
+   "locuteurs": 87000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Kotoko",
@@ -2990,6 +4703,26 @@
    "atlas_motif": "mpi est le code du mpade, déjà utilisé dans le fichier. Le malgbe a pour code mxf.",
    "glottocode": "malg1250",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Hadjer-Lamis : au nord de N'Djamena le long du Chari, villages de Douguia, Malalie, Oulio (Walia) et d'autres",
+   "autres_noms": "Gulfei, Malgwe, Ngwalkwe, Goulfei, Goulfey, Gulfe, Kotoko-Gulfei, Malbe, Mandage, Sanbalbe",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "12400",
+   "regions": [
+    "Hadjer-Lamis"
+   ],
+   "regions_filtre": [
+    "Hadjer-Lamis"
+   ],
+   "lieux_cites": [
+    "Douguia",
+    "Dougia",
+    "Malalie",
+    "Oulio",
+    "Walia"
+   ],
+   "nom_fr": "Malgbé",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -3025,7 +4758,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 6100.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3034,6 +4767,22 @@
    "atlas_motif": "",
    "glottocode": "mamb1294",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Mayo-Kebbi Ouest : département du Lac Léré, le long de la frontière camerounaise, à l'ouest de Léré",
+   "autres_noms": "Mambay, Mamgbay, Mamgbei, Manbai, Mangbai, Mangbaï de Biparé, Mangbei, Momboi, Mongbay",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "lieux_cites": [
+    "Léré"
+   ],
+   "nom_fr": "Mambaï",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3049,14 +4798,14 @@
    "nb_audios": 3417.0,
    "duree_min": 118.82,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/mango.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Mango",
@@ -3069,7 +4818,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 133000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3078,6 +4827,26 @@
    "atlas_motif": "",
    "glottocode": "mang1398",
    "lignes_traduction": 3402.0,
+   "region_tchad": "Logone Oriental",
+   "localisation": "Logone Oriental : département de La Pendé, sous-préfecture de Bodo ; aussi Mandoul et Tandjilé",
+   "autres_noms": "Doba Mbai, Mongo, Doba, Matepi, Mbay Doba",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Logone Oriental",
+    "Mandoul",
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Logone Oriental",
+    "Mandoul",
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Bodo"
+   ],
+   "nom_fr": "Mango",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -3125,6 +4894,51 @@
    "atlas_motif": "",
    "glottocode": "mara1396",
    "lignes_traduction": null,
+   "region_tchad": "Ouaddaï",
+   "localisation": "Wadi Fira : département de Biltine, sous-préfecture d'Am Zoer (Abou Charib) ; Ouaddaï : département d'Assoungha, sous-préfecture de Mabrone (Mararit)",
+   "autres_noms": "Abiyi, Abu Sharib, Ebiri, Ibilak, Abiri, Mararet, Merarit",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "93000",
+   "regions": [
+    "Ouaddaï",
+    "Wadi Fira",
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Ouaddaï",
+    "Wadi Fira",
+    "Sila"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Soudan"
+   ],
+   "locuteurs_catalogue": 62000.0,
+   "locuteurs_source": "Ethnologue 27e éd., via Wikipédia",
+   "locuteurs_annee": "2023",
+   "locuteurs_autres": [
+    {
+     "valeur": "109 000 (Abu Sharib)",
+     "annee": "2026",
+     "source": "Joshua Project"
+    },
+    {
+     "valeur": "62 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "note_complement": "Wadi Fira et Ouaddaï (district d'Am Dam ; Argid Mararit, Abid Mararit, Wadah) ; une minorité au Soudan. Am Dam relève aujourd'hui de la région du Sila (département de Djourf Al Ahmar).",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Mararit_language"
+   ],
+   "lieux_cites": [
+    "Am Zoer",
+    "Mabrone",
+    "Am Dam"
+   ],
+   "nom_fr": "Mararit",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -3140,7 +4954,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": false,
+   "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -3160,7 +4974,7 @@
    "region_atlas": "Mayo-Kebbi Est",
    "departement": "Kabbia",
    "localite": "Fianga",
-   "locuteurs": 42000.0,
+   "locuteurs": 364000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Mbum-Day",
@@ -3169,8 +4983,30 @@
    "atlas_motif": "",
    "glottocode": "marb1239",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Ouest ; Mayo-Kebbi Est : département de la Kabbia ; au nord de Kélo",
+   "autres_noms": "Kulung, 'Azumeina, Azumeina, Kolong, Kulong, Maraba",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "42000",
+   "regions": [
+    "Tandjilé",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Tandjilé",
+    "Mayo-Kebbi Est"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Kélo"
+   ],
+   "nom_fr": "Marba",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -3204,7 +5040,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 16000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3213,6 +5049,22 @@
    "atlas_motif": "",
    "glottocode": "marf1238",
    "lignes_traduction": null,
+   "region_tchad": "Ouaddaï",
+   "localisation": "Ouaddaï : département d'Ouara, au sud d'Abéché (Ethnologue 2010)",
+   "autres_noms": "",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Ouaddaï"
+   ],
+   "regions_filtre": [
+    "Ouaddaï"
+   ],
+   "lieux_cites": [
+    "Abéché"
+   ],
+   "nom_fr": "Marfa",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3227,8 +5079,8 @@
    "corpus_audio": false,
    "nb_audios": null,
    "duree_min": null,
-   "corpus_texte": false,
-   "alphabet": true,
+   "corpus_texte": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -3248,7 +5100,7 @@
    "region_atlas": "Sila",
    "departement": "Dar Sila",
    "localite": "Goz Beida, Kerfi",
-   "locuteurs": 103000.0,
+   "locuteurs": 151000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Aussi Soudan/Darfour",
@@ -3256,9 +5108,58 @@
    "atlas_iso_fichier": "mls",
    "atlas_motif": "",
    "glottocode": "nucl1440",
-   "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "lignes_traduction": 10000.0,
+   "region_tchad": "Ouaddaï",
+   "localisation": "Ouaddaï : département d'Assoungha, zone d'Adré ; Sila ; dialecte masalit occidental dans le Ouaddaï",
+   "autres_noms": "Kana Masaraka, Mesalit, Jwisince, Kaana Masala, Masale, Masara, Massalit, Massolit",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "103000",
+   "regions": [
+    "Ouaddaï",
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Ouaddaï",
+    "Sila"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Soudan"
+   ],
+   "locuteurs_catalogue": 147000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "147 000",
+     "annee": "",
+     "source": "tableau du projet"
+    },
+    {
+     "valeur": "980 000 au total (masalit et massalat confondus)",
+     "annee": "2025",
+     "source": "Ethnologue, 28e éd., via Wikipédia"
+    }
+   ],
+   "total_mondial": "980 000 (Ethnologue 2025, avec le massalat)",
+   "statut": "vigoureuse",
+   "note_complement": "Langue vigoureuse, bien parlée au Tchad (Ouaddaï : Assoungha, Adré ; Sila) et au Soudan (Darfour-Ouest, El Geneina). Depuis 2023, la plupart des réfugiés soudanais arrivés à Adré viennent du Darfour-Ouest et sont masalit : la langue est d'autant plus présente le long de la frontière. À ne pas confondre avec le massalat (mdg), une autre langue du Batha et du Guéra.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Masalit_language",
+    "https://www.thenewhumanitarian.org/opinion/first-person/2024/02/26/inside-darfur-neglected-refugee-crisis"
+   ],
+   "lignes_plus_de": true,
+   "ressources_note": "Plus de 10 000 lignes masalit-français pour la traduction automatique ; reconnaissance et synthèse vocales visées.",
+   "ressources_source": "équipe Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Adré"
+   ],
+   "nom_fr": "Masalit",
+   "aes": "non menacée",
+   "statuts": [
+    "corpus_texte"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -3292,7 +5193,7 @@
    "region_atlas": "Mayo-Kebbi Est",
    "departement": "Mayo Boneye, Kabbia",
    "localite": "Bongor, Fianga",
-   "locuteurs": 250000.0,
+   "locuteurs": 304000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Aussi appele Moussey",
@@ -3301,8 +5202,30 @@
    "atlas_motif": "",
    "glottocode": "masa1322",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "",
+   "localisation": "Mayo-Kebbi Est : département du Mayo-Boneye, sous-préfecture de Bongor, le long du Logone ; petite enclave au Chari-Baguirmi",
+   "autres_noms": "Banana, Masa, Wine, Yagoua, Massa, Walia",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "250000",
+   "regions": [
+    "Mayo-Kebbi Est",
+    "Chari-Baguirmi"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est",
+    "Chari-Baguirmi"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Bongor"
+   ],
+   "nom_fr": "Massa",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -3336,7 +5259,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 1000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3345,6 +5268,32 @@
    "atlas_motif": "",
    "glottocode": "masl1241",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "N'Djamena ; Hadjer-Lamis : département du Haraze Al Biar, sous-préfecture de Mani, au nord de N'Djamena le long du Chari ; dialecte maslam : villages Miskini et Blabli ; dialecte sao : Farcha-Milezi et Ngara-Mandju (Gourmadjo)",
+   "autres_noms": "Maltam, Kotoko-Maltam, Mandage, Mandagué, Mendage",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "N'Djamena",
+    "Hadjer-Lamis"
+   ],
+   "regions_filtre": [
+    "N'Djamena",
+    "Hadjer-Lamis"
+   ],
+   "lieux_cites": [
+    "Mani",
+    "Miskini",
+    "Blabli",
+    "Blablin",
+    "Farcha-Milezi",
+    "Milezi",
+    "Ngara-Mandju",
+    "Gourmadjo",
+    "N'Djamena"
+   ],
+   "nom_fr": "Maslam",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3360,7 +5309,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -3380,7 +5329,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 104000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3389,6 +5338,39 @@
    "atlas_motif": "",
    "glottocode": "masm1239",
    "lignes_traduction": null,
+   "region_tchad": "Batha",
+   "localisation": "Batha : département du Batha Est, sous-préfecture d'Oum Hadjer, au sud-ouest d'Oum Hadjer et au nord de la zone mubi",
+   "autres_noms": "Masmadje, Mesmedje",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Batha",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Batha",
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "25 727 personnes du groupe",
+     "annee": "1993",
+     "source": "RGPH, d'après Ethnologue"
+    }
+   ],
+   "note_complement": "Batha Est, sous-préfecture d'Oum Hadjer, au sud-ouest d'Oum Hadjer ; aussi dans la sous-préfecture de Bitchotchi, au Guéra (département de Mangalmé).",
+   "sources_complement": [
+    "http://people.umass.edu/nconstan/representatives/missing.html"
+   ],
+   "lieux_cites": [
+    "Oum Hadjer",
+    "Bitchotchi",
+    "Bitchochi"
+   ],
+   "nom_fr": "Masmadjé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3404,7 +5386,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -3424,7 +5406,7 @@
    "region_atlas": "Kanem",
    "departement": "Nord Kanem",
    "localite": "Moussoro, Chedra",
-   "locuteurs": 21000.0,
+   "locuteurs": 10.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Variante Saharo-Kanouri",
@@ -3433,6 +5415,41 @@
    "atlas_motif": "mdg est le code du massalat, langue maban du Tchad, et non d'un parler nommé « Modgel ».",
    "glottocode": "mass1262",
    "lignes_traduction": null,
+   "region_tchad": "Batha",
+   "localisation": "Ouaddaï",
+   "autres_noms": "Masala, Masara, Kanaa Masarak, Mesalit, massalit",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "21000",
+   "regions": [
+    "Batha",
+    "Ouaddaï",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Batha",
+    "Ouaddaï",
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Ethnologue, via Wikipédia",
+   "locuteurs_annee": "1991",
+   "locuteurs_autres": [
+    {
+     "valeur": "30 000 personnes du groupe",
+     "annee": "1993",
+     "source": "RGPH, d'après Ethnologue"
+    }
+   ],
+   "statut": "quasi éteinte",
+   "note_complement": "Le massalat (mdg) est une langue distincte du masalit (mls) : il est parlé à l'est du Batha, près du Ouaddaï, et au nord du Guéra (Library of Congress, Chad: A Country Study). Ethnologue n'en comptait que 10 locuteurs en 1991, le groupe ayant adopté une autre langue.",
+   "sources_complement": [
+    "https://countrystudies.us/chad/19.htm",
+    "https://en.wikipedia.org/wiki/Masalit_language"
+   ],
+   "nom_fr": "Massalat",
+   "aes": "moribonde",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -3468,7 +5485,7 @@
    "region_atlas": "Batha",
    "departement": "Est Batha",
    "localite": "Abou Deia",
-   "locuteurs": 18000.0,
+   "locuteurs": 21000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Langue stable",
@@ -3477,6 +5494,23 @@
    "atlas_motif": "",
    "glottocode": "mawa1270",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Bitkine, zone du village de Mahoua, au sud-est de la zone mukulu",
+   "autres_noms": "Mahwa, Mana, Mahoua, Mahoura",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "18000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Mahoua",
+    "Bitkine"
+   ],
+   "nom_fr": "Mahoua",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -3512,7 +5546,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 4800.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3521,6 +5555,27 @@
    "atlas_motif": "",
    "glottocode": "mbar1260",
    "lignes_traduction": null,
+   "region_tchad": "Mayo-Kebbi Est",
+   "localisation": "Chari-Baguirmi : département du Baguirmi, sous-préfecture de Massenya ; Mayo-Kebbi Est : département du Mayo-Boneye, sous-préfecture de Bongor ; département du Mayo-Lémié le long du Chari, zone de Guélendeng",
+   "autres_noms": "G'kelendeg, G'kelendeng, Guelengdeng, Massa de Guelengdeng",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Mayo-Kebbi Est",
+    "Chari-Baguirmi"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est",
+    "Chari-Baguirmi"
+   ],
+   "lieux_cites": [
+    "Guélendeng",
+    "Guelengdeng",
+    "Massenya",
+    "Bongor"
+   ],
+   "nom_fr": "Mbara",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3536,14 +5591,14 @@
    "nb_audios": 11645.0,
    "duree_min": 333.78,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/mbay.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Mbay",
@@ -3556,7 +5611,7 @@
    "region_atlas": "Mandoul ; Tandjilé",
    "departement": "Barh Koh",
    "localite": "Koumra, Bebedja",
-   "locuteurs": 145000.0,
+   "locuteurs": 343000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sara du Mandoul",
@@ -3565,6 +5620,24 @@
    "atlas_motif": "",
    "glottocode": "mbay1241",
    "lignes_traduction": 14654.0,
+   "region_tchad": "Logone Oriental",
+   "localisation": "Mandoul : département du Barh Sara, près de Moïssala ; territoire traditionnel à cheval sur la frontière Tchad-Centrafrique",
+   "autres_noms": "Mbaye, Mbai, Mbay Moissala, Moissala Mbai, Sara Mbai",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "145000",
+   "regions": [
+    "Logone Oriental",
+    "Mandoul"
+   ],
+   "regions_filtre": [
+    "Logone Oriental",
+    "Mandoul"
+   ],
+   "lieux_cites": [
+    "Moïssala"
+   ],
+   "nom_fr": "Mbaye",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -3603,7 +5676,7 @@
    "region_atlas": "Logone Oriental",
    "departement": "Logone",
    "localite": "Bebedja, Moundou",
-   "locuteurs": 14000.0,
+   "locuteurs": 81000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Zone carrefour",
@@ -3612,6 +5685,23 @@
    "atlas_motif": "zie n'existe pas dans le registre ISO 639-3. « Zime » est un autre nom du mesme (zim), recensé par Ethnologue.",
    "glottocode": "mesm1239",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Ouest, au sud et à l'ouest de Kélo, entre Kélo et Pala",
+   "autres_noms": "Zime, Djime, Djiwe, mesmé, zimé de kélo",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "14000",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Kélo",
+    "Pala"
+   ],
+   "nom_fr": "Mesmé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -3647,7 +5737,7 @@
    "region_atlas": "Batha",
    "departement": "Batha Est",
    "localite": "Oum Hadjer",
-   "locuteurs": 26000.0,
+   "locuteurs": 63000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Agropastoral",
@@ -3656,6 +5746,46 @@
    "atlas_motif": "",
    "glottocode": "miga1249",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Mongo, à l'est de Mongo, zone d'Abou Telfane (canton Abou Telfane) ; dialectes : baro (Migaama), fityari (Doga), game et julkulkili (Gamiya), mala (Dambiya)",
+   "autres_noms": "Dionkor, Djonkor, Jongor, Migaami, Migama, Jonkor, Djonkor Abou Telfane, Dyongor, Djonkor About Telfane",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "26000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": 55000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "55 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "sources_complement": [
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "lieux_cites": [
+    "Mongo",
+    "Migaama",
+    "Migami",
+    "Baro",
+    "Doga",
+    "Gamiya",
+    "Game",
+    "Dambiya",
+    "Abou Telfane",
+    "Hadjer Abou Telfane"
+   ],
+   "nom_fr": "Migama",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -3691,7 +5821,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 1100.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3700,6 +5830,25 @@
    "atlas_motif": "",
    "glottocode": "milt1241",
    "lignes_traduction": null,
+   "region_tchad": "Chari-Baguirmi",
+   "localisation": "Chari-Baguirmi : département du Loug Chari, sous-préfecture de Bousso, autour de la ville de Miltou ; aussi Moyen-Chari (le groupe parle aujourd'hui surtout le bagirmi)",
+   "autres_noms": "Miltou, Miltú",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Chari-Baguirmi",
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Chari-Baguirmi",
+    "Moyen-Chari"
+   ],
+   "lieux_cites": [
+    "Miltou",
+    "Bousso"
+   ],
+   "nom_fr": "Miltou",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3735,7 +5884,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 25000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3744,6 +5893,26 @@
    "atlas_motif": "",
    "glottocode": "mogu1251",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra (sous-préfectures de Bitkine et Mongo) et sous-préfecture de Melfi (Barh Signaka), au sud de la zone bidiyo",
+   "autres_noms": "Koffa, Mogoum",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Bitkine",
+    "Mongo",
+    "Melfi",
+    "Sorki",
+    "Chinguil"
+   ],
+   "nom_fr": "Mogoum",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3779,7 +5948,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 12000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3788,6 +5957,30 @@
    "atlas_motif": "",
    "glottocode": "moro1281",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Bitkine ; Hadjer-Lamis : département du Dababa, sous-préfectures de Bokoro et Gama",
+   "autres_noms": "Bernde, Murba, Tar Murba",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra",
+    "Hadjer-Lamis"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Hadjer-Lamis"
+   ],
+   "lieux_cites": [
+    "Bitkine",
+    "Bokoro",
+    "Gama",
+    "Ngama",
+    "Boullong",
+    "Morbo",
+    "Marbo"
+   ],
+   "nom_fr": "Morom",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3823,7 +6016,7 @@
    "region_atlas": "Lac",
    "departement": "Rive sud",
    "localite": "Goulfei, Ngouboua",
-   "locuteurs": 10000.0,
+   "locuteurs": 6700.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Kotoko en recul",
@@ -3832,6 +6025,25 @@
    "atlas_motif": "",
    "glottocode": "mpad1242",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Hadjer-Lamis : département du Haraze Al Biar, sous-préfecture de Mani, juste au sud du lac Tchad ; ville de N'Djamena ; zone de Mani le long du Logone, au nord de N'Djamena",
+   "autres_noms": "Makari, Shoe, Kotoko-Makari, Mackeri, Makary, Mandage, Mandague, Mandagué, Mendage",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "10000",
+   "regions": [
+    "Hadjer-Lamis",
+    "N'Djamena"
+   ],
+   "regions_filtre": [
+    "Hadjer-Lamis",
+    "N'Djamena"
+   ],
+   "lieux_cites": [
+    "Mani",
+    "N'Djamena"
+   ],
+   "nom_fr": "Mpadé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -3867,7 +6079,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 2300.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3876,6 +6088,22 @@
    "atlas_motif": "",
    "glottocode": "mser1242",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Ville de N'Djamena, à la frontière camerounaise (Ethnologue 2010)",
+   "autres_noms": "Kalo, Kuseri, Klesem, Kotoko-Kuseri, Kouseri, Kousseri, Mandage, Mandague, Mendage",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "N'Djamena"
+   ],
+   "regions_filtre": [
+    "N'Djamena"
+   ],
+   "lieux_cites": [
+    "N'Djamena"
+   ],
+   "nom_fr": "Mser",
+   "aes": "moribonde",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3891,7 +6119,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -3911,7 +6139,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 124000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -3920,6 +6148,25 @@
    "atlas_motif": "",
    "glottocode": "mubi1246",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Mangalmé, à l'est de Mongo (135 villages) ; grande zone dans le Batha",
+   "autres_noms": "Moubi, Minjile",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra",
+    "Batha"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Batha"
+   ],
+   "lieux_cites": [
+    "Mangalmé",
+    "Oum Hadjer"
+   ],
+   "nom_fr": "Moubi",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -3955,7 +6202,7 @@
    "region_atlas": "Batha",
    "departement": "Est Batha",
    "localite": "Oum Hadjer",
-   "locuteurs": 16000.0,
+   "locuteurs": 53000.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "En recul vs arabe",
@@ -3964,6 +6211,30 @@
    "atlas_motif": "mkj = Mokilese (Micronésie). Le mokilko (mukulu) a pour code moz.",
    "glottocode": "muku1242",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Bitkine, au pied du massif du Guéra ; villages Moukoulou, Séguine, Doli, Morgué, Djarkatché (Mezimi) et Gougué",
+   "autres_noms": "Jongor Guera, Mokulu, Mokilko, Diongor Guera, Djonkor Guera, Dyongor Guera, Jonkor-Gera, Mokoulou, moukoulou",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "16000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Moukoulou",
+    "Mokoulou",
+    "Séguine",
+    "Doli",
+    "Morgué",
+    "Djarkatché",
+    "Mezimi",
+    "Gougué",
+    "Bitkine"
+   ],
+   "nom_fr": "Mokilko",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -3999,7 +6270,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 10000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -4008,6 +6279,22 @@
    "atlas_motif": "",
    "glottocode": "mire1238",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Est, sous-préfecture de Laï, entre les zones ndam et kimré",
+   "autres_noms": "Chad",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Laï"
+   ],
+   "nom_fr": "Mulgi",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -4022,7 +6309,7 @@
    "corpus_audio": false,
    "nb_audios": null,
    "duree_min": null,
-   "corpus_texte": false,
+   "corpus_texte": true,
    "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
@@ -4043,7 +6330,7 @@
    "region_atlas": "Mayo-Kebbi Est",
    "departement": "Kabbia",
    "localite": "Fianga",
-   "locuteurs": 82000.0,
+   "locuteurs": 447000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Culture du sorgho",
@@ -4051,9 +6338,35 @@
    "atlas_iso_fichier": "mua",
    "atlas_motif": "",
    "glottocode": "mund1325",
-   "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "lignes_traduction": 10000.0,
+   "region_tchad": "Mayo-Kebbi Ouest",
+   "localisation": "Mayo-Kebbi Ouest : départements du Lac Léré (Léré) et du Mayo-Dallah (Pala) ; Mayo-Kebbi Est : département du Mont d'Illi (Fianga)",
+   "autres_noms": "Lere, Susang, Kaele, Marhay, Moundan, Moundang, Musemban, Nda",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "82000",
+   "regions": [
+    "Mayo-Kebbi Ouest",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Ouest",
+    "Mayo-Kebbi Est"
+   ],
+   "lignes_plus_de": true,
+   "ressources_note": "Plus de 10 000 lignes de texte parallèle pour la traduction automatique.",
+   "ressources_source": "équipe Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Léré",
+    "Pala",
+    "Fianga"
+   ],
+   "nom_fr": "Moundang",
+   "aes": "non menacée",
+   "statuts": [
+    "corpus_texte",
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -4087,7 +6400,7 @@
    "region_atlas": "Mayo-Kebbi Est",
    "departement": "Kabbia",
    "localite": "Fianga",
-   "locuteurs": 63000.0,
+   "locuteurs": 489000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Langue stable Adamawa",
@@ -4096,8 +6409,53 @@
    "atlas_motif": "",
    "glottocode": "muse1242",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Mayo-Kebbi Est",
+   "localisation": "Mayo-Kebbi Est : départements de la Kabbia et du Mont d'Illi (Gounou Gaya, Fianga) ; Tandjilé : département de la Tandjilé Ouest (Kélo) ; centre : Gounou Gaya ; petite enclave au Mayo-Kebbi Ouest",
+   "autres_noms": "Banana, Mousseyi, Musei, Mussei, Bananna, Bananna Ho Ho, Mosi, Moussei, Moussey, Musaya, Museyna, Musiina, Musoi, Mussoi, Mussoy",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "63000",
+   "regions": [
+    "Mayo-Kebbi Est",
+    "Tandjilé",
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est",
+    "Tandjilé",
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Cameroun"
+   ],
+   "locuteurs_catalogue": 477000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "477 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "total_mondial": "575 000 (Joshua Project, 2 pays)",
+   "sources_complement": [
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Gounou Gaya",
+    "Fianga",
+    "Kélo",
+    "Bongor"
+   ],
+   "nom_fr": "Moussey",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -4111,7 +6469,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": false,
+   "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -4131,7 +6489,7 @@
    "region_atlas": "Chari-Baguirmi ; Hadjer-Lamis",
    "departement": "Chari / Hadjer",
    "localite": "Gamsay, Mailao",
-   "locuteurs": 38000.0,
+   "locuteurs": 96000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Cases obus",
@@ -4140,8 +6498,28 @@
    "atlas_motif": "",
    "glottocode": "musg1254",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Mayo-Kebbi Est",
+   "localisation": "La source décrit la zone au Cameroun (Extrême-Nord, Mayo-Danay, arrondissement de Maga) ; localisation au Tchad non précisée",
+   "autres_noms": "Mouloui, Moupoui, Mulwi, Mousgou, Mousgoum, Mousgoun, Munjuk, Musga, Musgum, Musuk, Muzuk",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "38000",
+   "regions": [
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Bongor"
+   ],
+   "nom_fr": "Mousgoum",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -4155,7 +6533,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -4175,7 +6553,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 0.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -4184,6 +6562,36 @@
    "atlas_motif": "",
    "glottocode": "musk1256",
    "lignes_traduction": null,
+   "region_tchad": "Chari-Baguirmi",
+   "localisation": "Non précisée",
+   "autres_noms": "Muzgum, Muzuk",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Wikipédia, d'après Ethnologue 25e éd.",
+   "locuteurs_annee": "fin des années 1970",
+   "locuteurs_autres": [],
+   "statut": "éteinte",
+   "note_complement": "Langue éteinte à la fin des années 1970, ses locuteurs étant passés au musgu. Elle était parlée au village de Muskum (Mouskoun), à 10 km au nord de Katoa, le long du Logone (Mayo-Kebbi Est), et non au Chari-Baguirmi.",
+   "sources_complement": [
+    "http://people.umass.edu/nconstan/representatives/missing.html"
+   ],
+   "lieux_cites": [
+    "Muskum",
+    "Mouskoun",
+    "Mouskoum",
+    "Katoa"
+   ],
+   "nom_fr": "Muskum",
+   "aes": "éteinte",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -4219,7 +6627,7 @@
    "region_atlas": "Guéra",
    "departement": "Centre",
    "localite": "Mongo",
-   "locuteurs": 12000.0,
+   "locuteurs": 321000.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Pression arabe tchadien",
@@ -4228,6 +6636,40 @@
    "atlas_motif": "nhr = Naro (Botswana). Le naba a pour code mne.",
    "glottocode": "naba1253",
    "lignes_traduction": null,
+   "region_tchad": "Batha",
+   "localisation": "Batha : départements du Batha Est (Ati) et du Batha Ouest (Oum Hadjer) ; sud-est du Barh el Gazel ; dialectes : bilala (du lac Fitri vers l'est jusqu'à Ati), kuka (sous-préfecture de Bokoro, de Moïto à Bokoro, d'Ati à Oum Hadjer), medogo (sud-ouest d'Ati)",
+   "autres_noms": "Boulala, Bulala, Kuka, Medogo",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "12000",
+   "regions": [
+    "Batha",
+    "Barh El Gazel",
+    "Hadjer-Lamis"
+   ],
+   "regions_filtre": [
+    "Batha",
+    "Barh El Gazel",
+    "Hadjer-Lamis"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "180 000 Kuka, autre groupe de langue naba",
+     "annee": "2026",
+     "source": "Joshua Project"
+    }
+   ],
+   "note_complement": "Région du lac Fitri ; Yao. Le dialecte kuka se parle aussi au Hadjer-Lamis, de Moïto à Bokoro.",
+   "lieux_cites": [
+    "Ati",
+    "Oum Hadjer",
+    "Bokoro",
+    "Moïto",
+    "Yao"
+   ],
+   "nom_fr": "Naba",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -4263,7 +6705,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile Est",
    "localite": "Lai, Guidari",
-   "locuteurs": 36000.0,
+   "locuteurs": 184000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Langue stable",
@@ -4272,12 +6714,31 @@
    "atlas_motif": "",
    "glottocode": "nanc1253",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Ouest, sous-préfectures de Béré, Delban et Kélo",
+   "autres_noms": "Nanjere, Nanchere, Nangcere, Nangire, Nangjere, Nanjeri, Nantcere, nandjeré, nangdjeré",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "36000",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Béré",
+    "Delban",
+    "Delbian",
+    "Kélo"
+   ],
+   "nom_fr": "Nantchéré",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
   },
   {
-   "nom": "Bedjond (Nangnda, Bediondo)",
+   "nom": "Nangnda (Bediondo)",
    "iso": "bjv",
    "famille": "Soudanique central",
    "famille_source": "Glottolog 5.2 (classement généalogique, via code ISO 639-3)",
@@ -4287,14 +6748,14 @@
    "nb_audios": 1694.0,
    "duree_min": 37.8,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/nangnda.html",
    "arbitrage": "Collectée par le projet sous les noms Nangnda et Bediondo, qui désignent le bedjond [bjv]. L'article Sara (2025) la nommait « Bebiondo (Nangnda) », sans code, et attribuait [bjv] à « Sar ».",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Bedjond",
@@ -4307,7 +6768,7 @@
    "region_atlas": "Mandoul",
    "departement": "Mandoul Occidental",
    "localite": "Zone Bediondo",
-   "locuteurs": 36000.0,
+   "locuteurs": 254000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Ethnologue: Bediondo area",
@@ -4316,6 +6777,26 @@
    "atlas_motif": "",
    "glottocode": "bedj1245",
    "lignes_traduction": 3778.0,
+   "region_tchad": "Mandoul",
+   "localisation": "Mandoul : département du Mandoul Occidental, zone de Bediondo, à l'ouest de la zone day ; centre-est du Logone Oriental",
+   "autres_noms": "Bediondo, Bediondo Mbai, Bedjondo, Bédjonde, Mbay Bediondo, Mbay Bejondo",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "36000",
+   "regions": [
+    "Mandoul",
+    "Logone Oriental"
+   ],
+   "regions_filtre": [
+    "Mandoul",
+    "Logone Oriental"
+   ],
+   "lieux_cites": [
+    "Bédiondo",
+    "Bediondo",
+    "Bedjondo"
+   ],
+   "nom_fr": "Bédjond",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -4354,7 +6835,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile Ouest",
    "localite": "Lai",
-   "locuteurs": 7100.0,
+   "locuteurs": 29000.0,
    "egids": "8a",
    "risque": "Très élevé",
    "notes_atlas": "Locuteurs ages uniquement",
@@ -4363,6 +6844,29 @@
    "atlas_motif": "nqq = kyan-karyaw naga (Birmanie). Le ndam a pour code ndm.",
    "glottocode": "ndam1251",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Est, sous-préfecture de Laï, au nord-est de Laï et au sud-est de Bousso ; sud du Chari-Baguirmi, nord-ouest du Moyen-Chari, nord du Mandoul",
+   "autres_noms": "Dam, Guli, Gulei, Ndamm",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "7100",
+   "regions": [
+    "Tandjilé",
+    "Chari-Baguirmi",
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "regions_filtre": [
+    "Tandjilé",
+    "Chari-Baguirmi",
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "lieux_cites": [
+    "Laï",
+    "Bousso"
+   ],
+   "nom_fr": "Ndam",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "moribonde"
@@ -4378,14 +6882,14 @@
    "nb_audios": 610.0,
    "duree_min": 103.35,
    "corpus_texte": true,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
    "outils": "",
    "page": "langues/ngam.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Ngam",
@@ -4398,7 +6902,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile",
    "localite": "Kelo",
-   "locuteurs": 9500.0,
+   "locuteurs": 176000.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Declin intergenerationnel",
@@ -4407,6 +6911,32 @@
    "atlas_motif": "",
    "glottocode": "ngam1269",
    "lignes_traduction": 2811.0,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Moyen-Chari : département de la Grande Sido (Maro) ; Mandoul : département du Barh Sara, sous-préfecture de Dembo ; dialectes : ngam tel (canton de Maro, sous-préfecture de Moussafoyo, Barh Kôh), ngam tira (Maro, Moyo, Danamadji), kon ngam (canton de Djéké), kle (Nara, canton de Djéké)",
+   "autres_noms": "Ngama, Sarngam, Ngahm, Ngamh",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "9500",
+   "regions": [
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "lieux_cites": [
+    "Maro",
+    "Moyo",
+    "Danamadji",
+    "Djéké",
+    "Nara",
+    "Dembo",
+    "Moussafoyo",
+    "Modélé",
+    "Nadili"
+   ],
+   "nom_fr": "Ngam",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte"
@@ -4432,7 +6962,7 @@
    "outils": "",
    "page": "langues/ngambay.html",
    "arbitrage": "",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Ngambay",
@@ -4445,7 +6975,7 @@
    "region_atlas": "Logone Occidental ; Logone Oriental ; Mandoul ; Moyen-Chari ; N'Djamena",
    "departement": "Marches, quartiers, maisons",
    "localite": "N'Djamena",
-   "locuteurs": 1000000.0,
+   "locuteurs": 2157000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Lingua franca du sud",
@@ -4454,6 +6984,53 @@
    "atlas_motif": "",
    "glottocode": "ngam1268",
    "lignes_traduction": 5251.0,
+   "region_tchad": "Logone Occidental",
+   "localisation": "Logone Occidental et Logone Oriental (départements de La Nya/Bébedjia et de La Nya Pendé, sous-préfecture de Goré) ; Mayo-Kebbi Ouest (département du Mayo-Dallah) ; Tandjilé et Mayo-Kebbi Est ; centre autour de Moundou",
+   "autres_noms": "Gamba, Gambaye, Gamblai, Ngambai, Sara-Ngambay, Gambai, Gamb-Lai, Sara Ngambai",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "1000000",
+   "regions": [
+    "Logone Occidental",
+    "Logone Oriental",
+    "Mayo-Kebbi Ouest",
+    "Tandjilé",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Logone Occidental",
+    "Logone Oriental",
+    "Mayo-Kebbi Ouest",
+    "Tandjilé",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Cameroun"
+   ],
+   "locuteurs_autres": [
+    {
+     "valeur": "896 000",
+     "annee": "2013",
+     "source": "Ethnologue, via arXiv"
+    },
+    {
+     "valeur": "812 003",
+     "annee": "1993",
+     "source": "recensement"
+    }
+   ],
+   "total_mondial": "2 271 000 (Joshua Project, 3 pays)",
+   "note_complement": "Centre : Moundou. Aussi au Cameroun (Nord, Mayo-Rey).",
+   "sources_complement": [
+    "https://joshuaproject.net/people_groups/14763/cd"
+   ],
+   "lieux_cites": [
+    "Moundou",
+    "Bébédjia",
+    "Goré"
+   ],
+   "nom_fr": "Ngambay",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte",
@@ -4494,7 +7071,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 43000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -4503,6 +7080,25 @@
    "atlas_motif": "",
    "glottocode": "nget1241",
    "lignes_traduction": null,
+   "region_tchad": "Mayo-Kebbi Est",
+   "localisation": "Mayo-Kebbi Ouest : département du Mayo-Dallah, à l'est de Pala, zone du village de Ngeté, près de la zone pévé et à l'est de la zone herdé ; sud du Mayo-Kebbi Est",
+   "autres_noms": "Ngede, Ka'do Ngueté, Nge'dé, Nguetté, Ngueté, Zime, ngeté, ka’do ngueté, nge’dé, zimé",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est",
+    "Mayo-Kebbi Ouest"
+   ],
+   "lieux_cites": [
+    "Ngeté",
+    "Pala"
+   ],
+   "nom_fr": "Nguété",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -4538,7 +7134,7 @@
    "region_atlas": "Moyen-Chari",
    "departement": "Moyen-Chari",
    "localite": "Moissala",
-   "locuteurs": 31000.0,
+   "locuteurs": 14000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Kaba",
@@ -4547,6 +7143,36 @@
    "atlas_motif": "",
    "glottocode": "niel1243",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Moyen-Chari : département du Barh Kôh, près de la ville de Niellim sur la rive sud-ouest du Chari, et Niou sur la rive nord-est",
+   "autres_noms": "Mjillem, Lua, Nielim, Nyilem",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "31000",
+   "regions": [
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "5 157",
+     "annee": "1993",
+     "source": "recensement, via Wikipédia"
+    }
+   ],
+   "note_complement": "Le long du Chari au nord de Sarh (Niellim, Niou).",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Bua_languages"
+   ],
+   "lieux_cites": [
+    "Niellim",
+    "Niou"
+   ],
+   "nom_fr": "Niellim",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -4582,7 +7208,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 36.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -4591,6 +7217,40 @@
    "atlas_motif": "",
    "glottocode": "noyy1238",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Moyen-Chari et Mandoul : zone entre Sarh, Djoli, Bédaya, Koumra et Koumogo",
+   "autres_noms": "Loo",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Mandoul"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "RGPH 1993, d'après Wikipédia",
+   "locuteurs_annee": "1993",
+   "locuteurs_autres": [],
+   "statut": "quasi éteinte",
+   "note_complement": "36 locuteurs au recensement de 1993 ; donnée comme éteinte dans le tableau de Boyeldieu. Les locuteurs passent au sar.",
+   "sources_complement": [
+    "Wikipédia (en), d'après Boyeldieu"
+   ],
+   "lieux_cites": [
+    "Sarh",
+    "Djoli",
+    "Bédaya",
+    "Koumra",
+    "Koumogo",
+    "Balimba"
+   ],
+   "nom_fr": "Noy",
+   "aes": "moribonde",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -4626,7 +7286,7 @@
    "region_atlas": "Logone Occidental",
    "departement": "Logone Occ.",
    "localite": "Moundou",
-   "locuteurs": 31000.0,
+   "locuteurs": 51000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Adamawa",
@@ -4635,6 +7295,27 @@
    "atlas_motif": "",
    "glottocode": "nzak1246",
    "lignes_traduction": null,
+   "region_tchad": "Logone Oriental",
+   "localisation": "Logone Oriental : département des Monts de Lam, sous-préfecture de Baïbokoum, près de la frontière camerounaise ; dialecte zoli dans les Monts de Lam",
+   "autres_noms": "Gonge, Nzak Mbai, Mboum, Mbum, Mbum Nzakambay, Njakambai, Nzak Mbay, Nzaka Mbay, Nzakmbay",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "31000",
+   "regions": [
+    "Logone Oriental"
+   ],
+   "regions_filtre": [
+    "Logone Oriental"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Cameroun"
+   ],
+   "locuteurs_autres": [],
+   "lieux_cites": [
+    "Baïbokoum"
+   ],
+   "nom_fr": "Nzakambay",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -4670,7 +7351,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 3400.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -4679,6 +7360,29 @@
    "atlas_motif": "",
    "glottocode": "pana1293",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Logone Oriental ; dialecte pana au village de Makele, dialecte gonge aux villages de Giriwon et Diahoke",
+   "autres_noms": "Bana, Kai Pai, Pani, Phana",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Logone Oriental"
+   ],
+   "regions_filtre": [
+    "Logone Oriental"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Centrafrique"
+   ],
+   "locuteurs_autres": [],
+   "lieux_cites": [
+    "Makele",
+    "Giriwon",
+    "Diahoke"
+   ],
+   "nom_fr": "Pana",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -4714,7 +7418,7 @@
    "region_atlas": "Logone Occidental ; Mayo-Kebbi Ouest",
    "departement": "Lac Lere",
    "localite": "Lere, Pala",
-   "locuteurs": 26000.0,
+   "locuteurs": 101000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Groupe Mbum-Day",
@@ -4723,6 +7427,22 @@
    "atlas_motif": "pev = Pémono (Venezuela). Le peve a pour code lme — que le fichier attribue par ailleurs à « Lame ».",
    "glottocode": "peve1243",
    "lignes_traduction": null,
+   "region_tchad": "Mayo-Kebbi Ouest",
+   "localisation": "Sud-ouest : Mayo-Kebbi Ouest, centré sur Lamé",
+   "autres_noms": "Dari, Lame, Lamé, Kado, Ka'do, Ka'do Pevé, Zime, ka’do pevé",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "26000",
+   "regions": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Ouest"
+   ],
+   "lieux_cites": [
+    "Lamé"
+   ],
+   "nom_fr": "Pévé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -4758,7 +7478,7 @@
    "region_atlas": "Salamat",
    "departement": "Salamat",
    "localite": "Am Timan",
-   "locuteurs": 42000.0,
+   "locuteurs": 87000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Aussi parle en RCA",
@@ -4767,6 +7487,21 @@
    "atlas_motif": "",
    "glottocode": "rung1258",
    "lignes_traduction": null,
+   "region_tchad": "Salamat",
+   "localisation": "Salamat : département du Haraze-Mangueigne ; Sila",
+   "autres_noms": "Rounga, Aiki, Ayki, Aykindang, Roungo, Runga de Ndele",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "42000",
+   "regions": [
+    "Salamat",
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Salamat",
+    "Sila"
+   ],
+   "nom_fr": "Rounga",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -4802,7 +7537,7 @@
    "region_atlas": "Chari-Baguirmi ; Ouaddaï",
    "departement": "Ouaddai Est",
    "localite": "Adre",
-   "locuteurs": 21000.0,
+   "locuteurs": 4400.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Vitalite en baisse",
@@ -4811,6 +7546,44 @@
    "atlas_motif": "",
    "glottocode": "saba1276",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : canton de Sorki, sous-préfecture de Chinguil",
+   "autres_noms": "Jelkung",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "21000",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": null,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "1 300 (avec le jelkung)",
+     "annee": "2000",
+     "source": "Ethnologue"
+    },
+    {
+     "valeur": "environ 1 500",
+     "annee": "",
+     "source": "Afrika und Übersee"
+    }
+   ],
+   "note_complement": "Guéra : département du Barh Signaka (sous-préfecture de Melfi) et canton de Sorki (sous-préfecture de Chinguil).",
+   "sources_complement": [
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "lieux_cites": [
+    "Sorki",
+    "Chinguil"
+   ],
+   "nom_fr": "Saba",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -4833,7 +7606,7 @@
    "outils": "",
    "page": "langues/sar.html",
    "arbitrage": "L'article Sara (2025) associait « Sar » au code [bjv] ; l'inventaire donne Sar [mwm] et attribue [bjv] au bedjond, que le projet collecte sous les noms Nangnda et Bediondo (novembre 2026).",
-   "source": "Ethnologue",
+   "source": "Ethnologue ; Harane (2025), « Étude des langues Sara du Tchad » ; Kalam-na, décompte du corpus (novembre 2026)",
    "phylum": "Nilo-saharienne",
    "ethnologue": "autochtone",
    "nom_ethnologue": "Sar",
@@ -4846,7 +7619,7 @@
    "region_atlas": "Moyen-Chari",
    "departement": "La Nya, Bahr Sara",
    "localite": "Sarh, Kyabe",
-   "locuteurs": 83000.0,
+   "locuteurs": 596000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sara centrale",
@@ -4855,6 +7628,44 @@
    "atlas_motif": "",
    "glottocode": "sarr1246",
    "lignes_traduction": 8037.0,
+   "region_tchad": "Mandoul",
+   "localisation": "Moyen-Chari et Mandoul : cantons de Sarh, Koumra, Balimba, Bessada, Bédaya, Djoli, Matékaga et Koumogo",
+   "autres_noms": "Madjingai-ngama, Sara Madjingay",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "83000",
+   "regions": [
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Mandoul",
+    "Moyen-Chari"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "180 000",
+     "annee": "1993",
+     "source": "recensement, via Wikipédia"
+    }
+   ],
+   "note_complement": "Langue véhiculaire à Sarh.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Sar_language"
+   ],
+   "lieux_cites": [
+    "Sarh",
+    "Koumra",
+    "Balimba",
+    "Bessada",
+    "Bédaya",
+    "Djoli",
+    "Matékaga",
+    "Koumogo"
+   ],
+   "nom_fr": "Sar",
+   "aes": "non menacée",
    "statuts": [
     "corpus_audio",
     "corpus_texte",
@@ -4875,7 +7686,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -4895,7 +7706,7 @@
    "region_atlas": "Moyen-Chari",
    "departement": "Moyen-Chari",
    "localite": "Moissala",
-   "locuteurs": 63000.0,
+   "locuteurs": 161000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Bien documentee SIL",
@@ -4904,6 +7715,40 @@
    "atlas_motif": "kwa = Dâw (Brésil). Le sara kaba deme a pour code kwg.",
    "glottocode": "sara1322",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Guéra et Moyen-Chari : départements du Barh Kôh et du Lac Iro, entre Sarh et Kyabé, le long du Chari ; villages Bobé, Hélibongo, Banda, Moussafoyo et Kemata",
+   "autres_noms": "Deme, Kaba Deme, Siime, Kaba 'Dem, Kaba Demi, Sara Kaba Dem, Tà Sàra, Dem",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "63000",
+   "regions": [
+    "Moyen-Chari",
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari",
+    "Guéra"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Centrafrique"
+   ],
+   "locuteurs_autres": [],
+   "sources_complement": [
+    "http://people.umass.edu/nconstan/representatives/missing.html"
+   ],
+   "lieux_cites": [
+    "Bobé",
+    "Boobe",
+    "Hélibongo",
+    "Hellibongo",
+    "Banda",
+    "Moussafoyo",
+    "Kemata",
+    "Sarh",
+    "Kyabé"
+   ],
+   "nom_fr": "Sara Kaba Démé",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -4919,7 +7764,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -4939,7 +7784,7 @@
    "region_atlas": "Moyen-Chari ; Salamat",
    "departement": "Bahr Sara",
    "localite": "Sarh, Moissala",
-   "locuteurs": 90000.0,
+   "locuteurs": 141000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sara importante",
@@ -4948,6 +7793,34 @@
    "atlas_motif": "",
    "glottocode": "sara1321",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Moyen-Chari : département du Lac Iro, centré sur Kyabé ; dialecte dinje dans la sous-préfecture de Kyabé (villages Dindjebo et Dindjekono)",
+   "autres_noms": "Dindjo, Kaba Nar, Tie, Dana, Kaba Na, Kaba Naa, Na",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "90000",
+   "regions": [
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Centrafrique"
+   ],
+   "locuteurs_autres": [],
+   "note_complement": "Aussi dans les villages mbanga de Centrafrique.",
+   "sources_complement": [
+    "http://people.umass.edu/nconstan/representatives/missing.html"
+   ],
+   "lieux_cites": [
+    "Kyabé",
+    "Dindjebo",
+    "Dindjekono",
+    "Djindjikono"
+   ],
+   "nom_fr": "Sara Kaba Naa",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -4983,7 +7856,7 @@
    "region_atlas": "Batha",
    "departement": "Centre Batha",
    "localite": "Mangalme",
-   "locuteurs": 13000.0,
+   "locuteurs": 7200.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Locuteurs vieillissants",
@@ -4992,6 +7865,23 @@
    "atlas_motif": "srv = southern sorsoganon (Philippines). Le sarua a pour code swy.",
    "glottocode": "saru1245",
    "lignes_traduction": null,
+   "region_tchad": "Chari-Baguirmi",
+   "localisation": "Chari-Baguirmi : département du Loug Chari, sous-préfecture de Bousso, entre Bousso et Miltou le long du Chari",
+   "autres_noms": "Sharwa, Tchevi, Saroua, Sarwa",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "13000",
+   "regions": [
+    "Chari-Baguirmi"
+   ],
+   "regions_filtre": [
+    "Chari-Baguirmi"
+   ],
+   "lieux_cites": [
+    "Bousso",
+    "Miltou"
+   ],
+   "nom_fr": "Saroua",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -5027,7 +7917,7 @@
    "region_atlas": "Sila",
    "departement": "Sila Est",
    "localite": "Tissi",
-   "locuteurs": 19000.0,
+   "locuteurs": 38000.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Locuteurs vieillissants",
@@ -5036,6 +7926,19 @@
    "atlas_motif": "",
    "glottocode": "siny1243",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "Sila : près du confluent des rivières Kaja, Azum et Salih",
+   "autres_noms": "Shamya, Shamyan, Shemya, Sinya, Symiarta, Taar Shamyan, Zimirra",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "19000",
+   "regions": [
+    "Sila"
+   ],
+   "regions_filtre": [
+    "Sila"
+   ],
+   "nom_fr": "Sinyar",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -5071,7 +7974,7 @@
    "region_atlas": "Batha",
    "departement": "Guera / Batha",
    "localite": "Mangalme",
-   "locuteurs": 23000.0,
+   "locuteurs": 22000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Tchadique Est",
@@ -5080,6 +7983,26 @@
    "atlas_motif": "",
    "glottocode": "soko1263",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Sud-est du Hadjer-Lamis ; Guéra : département du Bahr Signaka, sous-préfecture de Melfi, de Gogmi à Badanga",
+   "autres_noms": "Tunjur, Bedanga",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "23000",
+   "regions": [
+    "Guéra",
+    "Hadjer-Lamis"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Hadjer-Lamis"
+   ],
+   "lieux_cites": [
+    "Gogmi",
+    "Badanga",
+    "Melfi"
+   ],
+   "nom_fr": "Sokoro",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -5115,7 +8038,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile",
    "localite": "Lai, Binder",
-   "locuteurs": 22000.0,
+   "locuteurs": 29000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Langue stable",
@@ -5124,6 +8047,23 @@
    "atlas_motif": "",
    "glottocode": "somr1248",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Est, sous-préfecture de Laï, au nord-est de Laï, centré sur Domogou",
+   "autres_noms": "Sabine, Shibne, Sibine, Somre, Somrei, Soumrai, Soumray, Sounrai, Sumrai",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "22000",
+   "regions": [
+    "Tandjilé"
+   ],
+   "regions_filtre": [
+    "Tandjilé"
+   ],
+   "lieux_cites": [
+    "Domogou",
+    "Laï"
+   ],
+   "nom_fr": "Soumraye",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -5159,7 +8099,7 @@
    "region_atlas": "Ouaddaï",
    "departement": "Ouaddai Nord",
    "localite": "Biltine / Abeche",
-   "locuteurs": 9400.0,
+   "locuteurs": 24000.0,
    "egids": "8a",
    "risque": "Très élevé",
    "notes_atlas": "Communaute reduite",
@@ -5168,6 +8108,39 @@
    "atlas_motif": "bkv = bekwarra (Nigeria). Rattaché au surbakhal (sbj), langue maban du Ouaddaï recensée par Ethnologue, dont « Bakha » est une forme abrégée du nom. Rapprochement à confirmer.",
    "glottocode": "surb1238",
    "lignes_traduction": null,
+   "region_tchad": "Ouaddaï",
+   "localisation": "Ouaddaï : département d'Assoungha, sous-préfecture d'Adré, entre Hadjer Hadid et Alacha",
+   "autres_noms": "Sourbakhal",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "9400",
+   "regions": [
+    "Ouaddaï"
+   ],
+   "regions_filtre": [
+    "Ouaddaï"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": 25000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "25 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "sources_complement": [
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "lieux_cites": [
+    "Hadjer Hadid",
+    "Alacha",
+    "Adré"
+   ],
+   "nom_fr": "Sourbakhal",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "moribonde"
@@ -5203,7 +8176,7 @@
    "region_atlas": "Wadi Fira",
    "departement": "Dar Tama",
    "localite": "Biltine",
-   "locuteurs": 50000.0,
+   "locuteurs": 247000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Sultanat du Tama",
@@ -5212,6 +8185,43 @@
    "atlas_motif": "",
    "glottocode": "tama1331",
    "lignes_traduction": null,
+   "region_tchad": "Wadi Fira",
+   "localisation": "Wadi Fira : département du Dar Tama, près de Guéréda ; un peu dans le Ouaddaï",
+   "autres_noms": "Gimr, Tamongobo, Miisiirii, Jabaal, Mileere, Tamok, Tamot, Damut",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "50000",
+   "regions": [
+    "Wadi Fira",
+    "Ouaddaï"
+   ],
+   "regions_filtre": [
+    "Wadi Fira",
+    "Ouaddaï"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Soudan"
+   ],
+   "locuteurs_catalogue": 254000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "254 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "total_mondial": "339 000 (Joshua Project, 2 pays)",
+   "note_complement": "Dar Tama : à Guéréda, environ 60 % des habitants sont tama (Wikipédia).",
+   "sources_complement": [
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "lieux_cites": [
+    "Guéréda"
+   ],
+   "nom_fr": "Tama",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -5247,7 +8257,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 1700.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -5256,6 +8266,23 @@
    "atlas_motif": "",
    "glottocode": "tamk1242",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Bahr Signaka, sous-préfecture de Melfi, village de Tamki",
+   "autres_noms": "Temki",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Tamki",
+    "Melfi"
+   ],
+   "nom_fr": "Temki",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -5270,7 +8297,7 @@
    "corpus_audio": false,
    "nb_audios": null,
    "duree_min": null,
-   "corpus_texte": false,
+   "corpus_texte": true,
    "alphabet": true,
    "echantillon": false,
    "echantillon_fichier": "",
@@ -5291,7 +8318,7 @@
    "region_atlas": "Tibesti",
    "departement": "Tibesti",
    "localite": "Bardai, Zouar, Aouzou",
-   "locuteurs": 51000.0,
+   "locuteurs": 115000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Nomades massif Tibesti",
@@ -5299,9 +8326,52 @@
    "atlas_iso_fichier": "tuq",
    "atlas_motif": "",
    "glottocode": "teda1241",
-   "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "lignes_traduction": 10000.0,
+   "region_tchad": "",
+   "localisation": "Désert du nord : zone de Bardaï (Tibesti), Borkou, Ennedi, Kanem",
+   "autres_noms": "Teda, Tebu, Toubou, Tubu, Tudaga, Gorane, Tebou, Tib-bo, Tibbu, Toda, Todaga, Todga, Tuda, Tū-bu",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "51000",
+   "regions": [
+    "Tibesti",
+    "Borkou",
+    "Kanem"
+   ],
+   "regions_filtre": [
+    "Tibesti",
+    "Borkou",
+    "Kanem"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Libye",
+    "Niger"
+   ],
+   "locuteurs_autres": [
+    {
+     "valeur": "112 000",
+     "annee": "2026",
+     "source": "Joshua Project (autre lecture)"
+    }
+   ],
+   "total_mondial": "161 000 (Joshua Project, 5 pays)",
+   "note_complement": "Principal groupe du Tibesti.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Tibesti_(region)"
+   ],
+   "lignes_plus_de": true,
+   "ressources_note": "Plus de 10 000 lignes de texte parallèle (tedaga, français, anglais) pour la traduction automatique.",
+   "ressources_source": "équipe Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Bardaï"
+   ],
+   "nom_fr": "Tédaga",
+   "aes": "menacée",
+   "statuts": [
+    "corpus_texte",
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -5335,7 +8405,7 @@
    "region_atlas": "Guéra",
    "departement": "Guera Est",
    "localite": "Mongo",
-   "locuteurs": 7400.0,
+   "locuteurs": 101000.0,
    "egids": "8a",
    "risque": "Très élevé",
    "notes_atlas": "Abandon rapide",
@@ -5344,6 +8414,24 @@
    "atlas_motif": "",
    "glottocode": "toba1280",
    "lignes_traduction": null,
+   "region_tchad": "Tandjilé",
+   "localisation": "Tandjilé : département de la Tandjilé Est, sous-préfecture de Déressia ; ouest du Mayo-Kebbi Est",
+   "autres_noms": "Gabere, Northern Gabri, Tungur, Gabri-Nord, Gabri-North",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "7400",
+   "regions": [
+    "Tandjilé",
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Tandjilé",
+    "Mayo-Kebbi Est"
+   ],
+   "lieux_cites": [
+    "Déressia"
+   ],
+   "nom_fr": "Tobanga",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "moribonde"
@@ -5379,7 +8467,7 @@
    "region_atlas": "Guéra",
    "departement": "Barh Signaka",
    "localite": "Mongo, Bitkine",
-   "locuteurs": 16000.0,
+   "locuteurs": 27000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Documentation SIL recente",
@@ -5388,6 +8476,38 @@
    "atlas_motif": "",
    "glottocode": "tora1267",
    "lignes_traduction": null,
+   "region_tchad": "Salamat",
+   "localisation": "Salamat : département d'Aboudeïa, au sud-est d'Aboudeïa et au sud de la zone birgit, à Ter et à l'ouest de Ter",
+   "autres_noms": "Torum, Torom",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "16000",
+   "regions": [
+    "Salamat"
+   ],
+   "regions_filtre": [
+    "Salamat"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_catalogue": 28000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "28 000",
+     "annee": "",
+     "source": "tableau du projet"
+    }
+   ],
+   "sources_complement": [
+    "https://joshuaproject.net/countries/CD"
+   ],
+   "lieux_cites": [
+    "Ter",
+    "Aboudéïa"
+   ],
+   "nom_fr": "Torom",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -5423,7 +8543,7 @@
    "region_atlas": "Guéra",
    "departement": "Niergui",
    "localite": "Mongo, Melfi",
-   "locuteurs": 42000.0,
+   "locuteurs": 102000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Tchadique oriental",
@@ -5432,6 +8552,28 @@
    "atlas_motif": "",
    "glottocode": "tuma1260",
    "lignes_traduction": null,
+   "region_tchad": "Mandoul",
+   "localisation": "Mandoul : département du Mandoul Oriental, sous-préfecture de Gouindi, au sud-ouest de la zone niellim ; est de la Tandjilé et nord-ouest du Moyen-Chari",
+   "autres_noms": "Toumak, Dije, Sara Toumak, Tumac, Tumag, Tummok",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "42000",
+   "regions": [
+    "Mandoul",
+    "Tandjilé",
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Mandoul",
+    "Tandjilé",
+    "Moyen-Chari"
+   ],
+   "lieux_cites": [
+    "Goundi",
+    "Gouindi",
+    "Koumra"
+   ],
+   "nom_fr": "Toumak",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -5467,7 +8609,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 9100.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -5476,6 +8618,32 @@
    "atlas_motif": "",
    "glottocode": "tuni1251",
    "lignes_traduction": null,
+   "region_tchad": "Moyen-Chari",
+   "localisation": "Moyen-Chari : département du Barh Kôh, autour de Sarh et trois petits villages au nord",
+   "autres_noms": "Tounia, Tun, Tunya",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Moyen-Chari"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [],
+   "locuteurs_autres": [
+    {
+     "valeur": "2 255",
+     "annee": "1993",
+     "source": "recensement, via Wikipédia"
+    }
+   ],
+   "note_complement": "Autour de Sarh.",
+   "lieux_cites": [
+    "Sarh"
+   ],
+   "nom_fr": "Tounia",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -5511,7 +8679,7 @@
    "region_atlas": "Mayo-Kebbi Ouest",
    "departement": "Mayo Dallah",
    "localite": "Pala, Lere",
-   "locuteurs": 223000.0,
+   "locuteurs": 244000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Cithare pluriarc - patrimoine UNESCO",
@@ -5520,8 +8688,28 @@
    "atlas_motif": "",
    "glottocode": "tupu1244",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "",
+   "localisation": "Mayo-Kebbi Est : département du Mont d'Illi, zone de Fianga",
+   "autres_noms": "Ndore, Toupouri, Tuburi, Dema, Honya, Mata, Ndoore, Tongoyna, Toubouri, Wina, tpuri",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "223000",
+   "regions": [
+    "Mayo-Kebbi Est"
+   ],
+   "regions_filtre": [
+    "Mayo-Kebbi Est"
+   ],
+   "ressources_note": "Alphabet complet publié dans la section « Écriture ».",
+   "ressources_source": "fiches Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Fianga"
+   ],
+   "nom_fr": "Toupouri",
+   "aes": "non menacée",
+   "statuts": [
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -5555,7 +8743,7 @@
    "region_atlas": "Tandjilé",
    "departement": "Tandjile Est",
    "localite": "Lai",
-   "locuteurs": 8500.0,
+   "locuteurs": 9200.0,
    "egids": "7",
    "risque": "Élevé",
    "notes_atlas": "Peu de jeunes locuteurs",
@@ -5564,6 +8752,23 @@
    "atlas_motif": "",
    "glottocode": "ubii1238",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Guéra, sous-préfecture de Mongo, au sud-ouest de Tounkoul, zone du village d'Oubi",
+   "autres_noms": "Oubi",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "8500",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Oubi",
+    "Tounkoul"
+   ],
+   "nom_fr": "Oubi",
+   "aes": "menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "en déclin"
@@ -5579,7 +8784,7 @@
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
-   "alphabet": true,
+   "alphabet": false,
    "echantillon": false,
    "echantillon_fichier": "",
    "modele": false,
@@ -5599,7 +8804,7 @@
    "region_atlas": "Lac",
    "departement": "Lac-Tchad",
    "localite": "Bol, Liwa, îles",
-   "locuteurs": 93000.0,
+   "locuteurs": 244000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Langue commerciale du Lac Tchad",
@@ -5608,6 +8813,37 @@
    "atlas_motif": "kby = kanuri manga, situé au Niger et au Nigeria. Ethnologue recense au Tchad le kanuri yerwa (knc), auquel l'entrée est rattachée.",
    "glottocode": "cent2050",
    "lignes_traduction": null,
+   "region_tchad": "",
+   "localisation": "La source décrit seulement le Nigeria (États de Borno, Yobe, Gombe) ; localisation au Tchad non précisée (région du Lac / N'Djamena probable, non vérifié)",
+   "autres_noms": "Beriberi, Bornu, Kanuri, Mober, Yerwa, Baribari, Aga, Bornouan, Bornouans, Kanouri, Kanoury, Kole, Kolere, Sirata, Yerwa Kanuri",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "93000",
+   "regions": [
+    "Lac",
+    "N'Djamena"
+   ],
+   "regions_filtre": [
+    "Lac",
+    "N'Djamena"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Nigeria",
+    "Niger",
+    "Cameroun"
+   ],
+   "locuteurs_catalogue": 244000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [],
+   "total_mondial": "9 577 000 (Joshua Project, 5 pays) ; 9 270 000 locuteurs L1 (Ethnologue, 28e éd., 2025)",
+   "note_complement": "Au Tchad, de petits groupes vivent dans les centres urbains (Wikipédia, « Kanuri people ») ; langue de commerce du lac Tchad (atlas du projet). Régions : Lac et N'Djamena, d'après le tableau du projet, sans relevé plus fin.",
+   "sources_complement": [
+    "https://en.wikipedia.org/wiki/Kanuri_people",
+    "https://joshuaproject.net/languages/knc"
+   ],
+   "nom_fr": "Kanouri yerwa",
+   "aes": "non menacée",
    "statuts": [],
    "documentee": false,
    "egids_libelle": "vigoureuse"
@@ -5619,7 +8855,7 @@
    "famille_source": "Glottolog 5.2 (classement généalogique, via code ISO 639-3)",
    "groupe": "",
    "region": "Ennedi-Est ; Wadi Fira",
-   "corpus_audio": false,
+   "corpus_audio": true,
    "nb_audios": null,
    "duree_min": null,
    "corpus_texte": false,
@@ -5641,9 +8877,9 @@
    "famille_fichier": "Saharien",
    "nom_atlas": "",
    "region_atlas": "Ennedi-Est ; Wadi Fira",
-   "departement": "Biltine, Dar Tama",
-   "localite": "Biltine, Iriba, Tiné",
-   "locuteurs": 152000.0,
+   "departement": "Biltine, Kobe, Dar Tama",
+   "localite": "Biltine, Iriba",
+   "locuteurs": 209000.0,
    "egids": "6a",
    "risque": "Faible",
    "notes_atlas": "Peuple cavalier Sahel-Sahara",
@@ -5652,8 +8888,60 @@
    "atlas_motif": "",
    "glottocode": "zagh1240",
    "lignes_traduction": null,
-   "statuts": [],
-   "documentee": false,
+   "region_tchad": "Ennedi-Est",
+   "localisation": "Wadi Fira : département de Kobé, sous-préfecture d'Iriba ; Ennedi Est et Ennedi Ouest",
+   "autres_noms": "Beri, Berri, Soghaua, Zeghawa, Zoghaua, Beri-Aa, Kebadi, Kuyuk, Merida, Zagaoua, Zagawa, Zauge, Zeggaoua, Zorhaua",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "152000",
+   "regions": [
+    "Ennedi-Est",
+    "Wadi Fira",
+    "Ennedi-Ouest"
+   ],
+   "regions_filtre": [
+    "Ennedi-Est",
+    "Wadi Fira",
+    "Ennedi-Ouest"
+   ],
+   "regions_vehiculaires": [],
+   "pays_ajout": [
+    "Soudan"
+   ],
+   "locuteurs_catalogue": 360000.0,
+   "locuteurs_source": "Joshua Project, groupes du Tchad (consulté en 2026)",
+   "locuteurs_annee": "2026",
+   "locuteurs_autres": [
+    {
+     "valeur": "12 000 Bideyat (Beri), groupe parlant zaghawa",
+     "annee": "2026",
+     "source": "Joshua Project"
+    },
+    {
+     "valeur": "360 000 à 400 000",
+     "annee": "",
+     "source": "tableau du projet (total qui correspond au total mondial de Joshua Project)"
+    }
+   ],
+   "total_mondial": "363 000 (Joshua Project, 3 pays) ; 274 000 (Ethnologue, 2006, via Wikidata)",
+   "note_complement": "Parlé au Wadi Fira (département de Kobé, Iriba), dans l'Ennedi-Est et l'Ennedi-Ouest, et au Soudan (Darfour-Nord et Darfour-Ouest). Des réfugiés zaghawa venus du Darfour sont arrivés dans l'Est du Tchad depuis 2023.",
+   "sources_complement": [
+    "https://joshuaproject.net/people_groups/16080/CD",
+    "https://reliefweb.int/report/sudan/flash-update-38-new-sudanese-refugee-influx-chad-29-december-2025"
+   ],
+   "audio_heures_brutes": 200.0,
+   "ressources_note": "Plus de 200 heures d'audio brut, enregistré avec le consentement écrit des participants ; transcriptions en écriture beria erfe en cours.",
+   "ressources_source": "équipe Kalam-na, déc. 2026",
+   "lieux_cites": [
+    "Iriba",
+    "Bahaï"
+   ],
+   "nom_fr": "Zaghawa",
+   "aes": "non menacée",
+   "statuts": [
+    "corpus_audio",
+    "alphabet"
+   ],
+   "documentee": true,
    "egids_libelle": "vigoureuse"
   },
   {
@@ -5687,7 +8975,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 15000.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -5696,6 +8984,25 @@
    "atlas_motif": "",
    "glottocode": "zang1249",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : département du Bahr Signaka, sous-préfecture de Melfi, dont Chinguil ; Moyen-Chari, au nord-ouest du lac Iro",
+   "autres_noms": "Moriil, Goula, Gula Guera, Morre, zan goula",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra",
+    "Moyen-Chari"
+   ],
+   "regions_filtre": [
+    "Guéra",
+    "Moyen-Chari"
+   ],
+   "lieux_cites": [
+    "Chinguil",
+    "Melfi"
+   ],
+   "nom_fr": "Zan Goula",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""
@@ -5731,7 +9038,7 @@
    "region_atlas": "",
    "departement": "",
    "localite": "",
-   "locuteurs": null,
+   "locuteurs": 8600.0,
    "egids": "",
    "risque": "",
    "notes_atlas": "",
@@ -5740,6 +9047,26 @@
    "atlas_motif": "",
    "glottocode": "zire1244",
    "lignes_traduction": null,
+   "region_tchad": "Guéra",
+   "localisation": "Guéra : sous-préfecture de Mongo, canton Dadjo I, villages Dambiro, Sirbodom et Nikel",
+   "autres_noms": "",
+   "locuteurs_max": null,
+   "locuteurs_atlas": "",
+   "regions": [
+    "Guéra"
+   ],
+   "regions_filtre": [
+    "Guéra"
+   ],
+   "lieux_cites": [
+    "Dambiro",
+    "Damboro",
+    "Sirbodom",
+    "Nikel",
+    "Mongo"
+   ],
+   "nom_fr": "Zerenkel",
+   "aes": "en recul",
    "statuts": [],
    "documentee": false,
    "egids_libelle": ""

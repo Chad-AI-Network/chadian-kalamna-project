@@ -10,8 +10,8 @@ body-classes: kn-page-langue
 
 ```{=html}
 <div class="kn-lfiche kn-lfiche--page">
-  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">myb</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">mbay1241</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Mbaye</span></span></p>
-  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">145 000</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Provinces</dt><dd>Mandoul, Tandjilé</dd></div></dl>
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">myb</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">mbay1241</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Mbaye, Mbai, Mbay Moissala, Moissala Mbai, Sara Mbai</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Population</dt><dd><span class="kn-num">343 000</span><span class="kn-lfiche__detail">du groupe au Tchad</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Région</dt><dd>Logone Oriental</dd></div><div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt><dd>Mandoul : département du Barh Sara, près de Moïssala ; territoire traditionnel à cheval sur la frontière Tchad-Centrafrique</dd></div></dl>
   <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Central</li><li>Sara Central Logone-Chari</li><li>Sido</li></ol></section>
   <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">11 645</span> segments, 5 h 34 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">14 654</span> lignes, français et anglais</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
 </div>
@@ -28,6 +28,55 @@ body-classes: kn-page-langue
 **14 654 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
 
 
+## Présentation
+
+### Le peuple et le territoire
+
+Le mbay (*sara mbay*) est une langue sara parlée au Tchad, dans le Mandoul et la Tandjilé, et en Centrafrique. On compte 90 000 locuteurs (1990-1996).
+
+### Histoire
+
+Le missionnaire et linguiste John M. Keegan en a publié une grammaire de référence (1997) et un dictionnaire, et c'est sur le mbay qu'il illustre le rôle du ton : *là*, *bā* et *ká* ne diffèrent que par la hauteur.
+
+Les Sara représentent près de 30 % de la population tchadienne et vivent aussi en Centrafrique et dans le nord du Cameroun. Une tradition les fait venir de la vallée du Nil et arriver au XVIe siècle, en partie pour fuir la traite ; c'est un récit d'origine, pas un fait établi par la linguistique. Razziés par le Baguirmi musulman, qui les appelait *kirdi*, ils sont soumis sous la colonisation au travail forcé, notamment pour le chemin de fer Congo-Océan (1922-1934). En 1940, les tirailleurs sara du Régiment de tirailleurs sénégalais du Tchad (RTST) soutiennent le ralliement du territoire à la France libre. Plus tôt scolarisés en français, les Sara ont dominé la vie politique après l'indépendance ; le premier président, François Tombalbaye (1918-1975), était sara.
+
+### Culture et traditions
+
+La société sara est patrilinéaire, organisée en clans et en terres de lignage. Les *yondo*, rites d'initiation longtemps tenus secrets, marquent le passage à l'âge adulte. Le mot a voyagé loin : au Tibesti, les Teda appellent *yondo* un hochet que des femmes venues du sud y ont apporté, et qui signifie « initiation » chez les Sara. L'agriculture repose sur le mil, le sorgho, le manioc, l'igname et le coton.
+
+La religion traditionnelle distingue *Louah*, dieu créateur, de *Souh*, force du mal, et honore les ancêtres ; elle connaît aussi des pratiques totémiques. La majorité des Sara est aujourd'hui chrétienne ou fidèle aux religions traditionnelles, avec une minorité musulmane.
+
+Chez les Sara, l'unité sociale de base est le lignage, désigné par le nom de l'ancêtre masculin dont on se réclame : *gir ka* chez les Sara de l'est, *gin ka* au centre, *gel ka* à l'ouest. Le village est gouverné par les anciens ; quand plusieurs lignages y vivent, les aînés du lignage arrivé le premier président le conseil. L'administration coloniale a superposé à ce système des cantons dirigés par des chefs nommés, souvent choisis hors de l'autorité traditionnelle, et a regroupé les villages le long des routes. Le nouvel an commence avec la première nouvelle lune après la récolte : le lendemain, on chasse au filet et au feu, on offre le gibier et des libations aux ancêtres, puis on mange le premier repas de la nouvelle récolte.
+
+Chez les Mbaye, les esprits de l'eau et de la foudre passent pour causer les morts violentes et inciter d'autres esprits à intervenir dans la vie quotidienne ; l'esprit du soleil, capable de rendre service comme de nuire, doit lui aussi être apaisé.
+
+### La langue et la recherche
+
+13 travaux en parlent ; le plus ancien remonte à 1905 : Georges Bruel, *Le cercle du Moyen-Logone*. Sa grammaire a été décrite par Joseph Fortier (1971, *Grammaire mbaye-moïssala (Tchad, groupe sara)*) ; John M. Keegan (1997, *A Reference Grammar of Mbay*). Pour le lexique, on peut consulter John Michael Keegan (1996, *Dictionary of Mbay*).
+
+Le mbay a été l'une des premières langues sara outillées : dictionnaire mbay-français de Joseph Fortier (1961), phonologie (1968) et lexique (1969) de Jean-Pierre Caprile, puis grammaire de référence et projet numérique (*Digital Mbay Language Project*, 2009) de John M. Keegan.
+
+### Noms et graphies
+
+Noms et graphies relevés : **Mbay**, Mbaye, Mbai, Mbay Moissala, Moissala Mbai, Sara Mbai, Mbai of Bruel, Mbaï de Bangoul, Mbaï de Beïara, S Bai of Decorse, Sara-Mbay, Sara-m'baye.
+
+### Écriture
+
+Une Bible en mbay a été publiée en 1980.
+
+Les langues sara s'écrivent en alphabet latin, avec des lettres propres aux langues africaines (ɓ, ɗ, ə, ɛ, ɔ…) et la notation des tons. Une première réflexion d'ensemble sur l'orthographe des langues sara est due à Linda et James Thayer (*Orthography in the Sara languages*, 1969) ; Jean-Pierre Caprile et Jacques Fédry ont publié la même année une bibliographie du groupe sara qui recense de nombreux travaux ronéotypés ou manuscrits, souvent dus à des missionnaires. Le Centre d'études linguistiques du collège Charles-Lwanga, à Sarh, a joué un rôle central dans la lexicographie sara des années 1970 et 1980.
+
+**Clavier** :
+
+- Keyman : clavier [« Tchad »](https://keyman.com/keyboards/sil_tchad) de la SIL Tchad (version 4.3.2, 2025, licence libre MIT), fait pour toutes les langues du pays selon l'alphabet national tchadien ; Windows, macOS, Linux, Android et iOS, ou [en ligne](https://keymanweb.com/#shu-latn,Keyboard_sil_tchad) sans rien installer ([mode d'emploi](https://help.keyman.com/keyboard/sil_tchad)). Les lettres spéciales se tapent avec le point-virgule suivi d'une lettre (`;b` → ɓ, `;d` → ɗ, `;e` → ɛ, `;f` → ə, `;n` → ŋ, `;o` → ɔ) et les tons avec une touche placée après la voyelle (`[` ton haut, `]` ton bas, `=` ton moyen).
+
+### Aujourd'hui
+
+Une première édition d'un événement culturel consacré aux Mbaye s'est tenue à N'Djaména sous le thème « Mémoire, art et avenir », pour faire connaître un patrimoine souvent méconnu.
+
+Sur l'échelle de vitalité AES, elle est considérée comme **non menacée**.
+
+C'est la langue la mieux dotée du corpus Kalam-na (plus de 11 600 segments audio).
 
 
 [← Revenir au catalogue des langues](../langues.qmd#myb)

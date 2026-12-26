@@ -10,8 +10,8 @@ body-classes: kn-page-langue
 
 ```{=html}
 <div class="kn-lfiche kn-lfiche--page">
-  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">bmi</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">bagi1246</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Barma (Bagirmi)</span></span></p>
-  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">52 000</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Province</dt><dd>Chari-Baguirmi</dd></div></dl>
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">bmi</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">bagi1246</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Barma (Bagirmi), Lisi, Tar Barma, Barma, Baghirmi, Bagrima, Bagrimi, Bagrimma, Baguirme, Baguirmi, Lis, Mbarma, Tar Bagrimma</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Population</dt><dd><span class="kn-num">181 000</span><span class="kn-lfiche__detail">du groupe au Tchad</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Régions</dt><dd>Chari-Baguirmi, Mayo-Kebbi Est, Moyen-Chari, N&#x27;Djamena</dd></div><div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt><dd>Chari-Baguirmi : sous-préfectures de Massenya et Bousso ; aussi Mayo-Kebbi Est et Moyen-Chari ; dialectes : Gol (Massenya), Kibar (est de Massenya), Bangri (ouest de Massenya et le long du Chari entre Guélendeng et N&#x27;Djamena), Dam (le long du Chari de Bousso à Guélendeng)</dd></div></dl>
   <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Bagirmic</li></ol></section>
   <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">5 521</span> segments, 3 h 28 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">5 248</span> lignes, français et anglais</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
 </div>
@@ -26,6 +26,54 @@ body-classes: kn-page-langue
 ## Corpus de traduction
 
 **5 248 lignes de texte** en français et en anglais, traduites dans cette langue : le corpus parallèle qui sert à entraîner et à évaluer la traduction automatique. Détail des seize langues sur la page [Ressources](../corpus.qmd#texte).
+
+
+## Présentation
+
+### Le peuple et le territoire
+
+Le bagirmi (autonyme *tàrà ɓármà*) est la langue du peuple barma, dans le Chari-Baguirmi et la sous-préfecture de Mokofi (Guéra). Le recensement de 1993 comptait environ 45 000 locuteurs. C'est une langue du groupe bongo-bagirmi (soudanique central), dont certains sons (*f*, *v*, *z*, *ʃ*, *h*) n'apparaissent que dans des mots empruntés.
+
+La langue est parlée au Tchad et dans les pays voisins : le Nigeria.
+
+Les Barma vivent autour de Massenya, le long du Chari près de N'Djaména, ainsi qu'à Melfi, Madiago et au nord de Mandjafa. Ils se disent soit Barma « du fleuve », pêcheurs sur des portions soigneusement délimitées du Chari et du Bahr Ergig, soit Barma « de la terre », cultivateurs de mil, sorgho, haricot, sésame, arachide et coton. Une estimation de 1964 ne comptait qu'environ 35 000 Barma « de souche », mais de nombreux groupes voisins (Peuls, Kanuri, Sara, Massa, Niellim) se sont plus ou moins assimilés à eux par la langue ou les coutumes.
+
+### Histoire
+
+Le bagirmi fut la langue du royaume du Baguirmi, fondé en 1522 selon les traditions, avec Massenya pour capitale, au nord du Chari. La cour adopta l'islam sous Abdullah (1568-1608), tandis qu'une grande partie de la population restait fidèle aux religions traditionnelles. Longtemps tributaire du Bornou, puis du Ouaddaï après la conquête de 1805 et le pillage de Massenya, le royaume fut pris par Rabih az-Zubayr en 1893. Le mbang Gaourang II demanda alors l'aide de la France : un traité de 1897 en fit un protectorat, puis une colonie en 1902.
+
+La tradition attribue la fondation de Massenya, vers 1512, à des éléments kouka, kenga, barma et peuls, un clan kenga ayant joué un rôle dans la dynastie fondatrice ; les légendes ne concordent pas toutes. Le premier roi aurait été Birni-Bessé, et le septième, Bourkomanda Ier, est crédité de l'expansion vers le Kanem. Vers 1775, le Baguirmi, fondé sur les razzias dans le pays sara et la vente de captifs vers le nord, se spécialisa dans la fourniture d'eunuques à l'Empire ottoman.
+
+Sous le dix-septième sultan, Abder Rahman Gaourang Ier, le Ouaddaï envahit le pays : presque toute la dynastie fut tuée et quelque 20 000 habitants capturés et vendus. Massenya fut de nouveau rasée sous Mohamad Abou Sekin (1858-1877), puis le royaume fut détruit par les troupes de Rabih en 1892, et Gaourang II demanda en 1897 la protection de la France. Le *mbang*, personnage presque sacré, n'était jamais vu qu'à travers un écran et n'était intronisé qu'après une retraite de quarante jours ; en 1915, l'administration française réduisit sa charge à celle d'un chef de canton.
+
+### Culture et traditions
+
+La société barma garde une famille royale, et son souverain porte toujours le titre de *mbang*, héritage du sultanat. Les Barma cultivent surtout le sorgho et le mil et élèvent bovins, chèvres, moutons et volailles ; l'élevage bovin se concentre vers N'Djaména, la mouche tsé-tsé le rendant difficile plus au sud. Les hommes pêchent, commercent sur les marchés et bâtissent les maisons. Le pays barma s'étend de N'Djaména à Bousso, le long du Chari, autour de Massenya ; on y distingue plusieurs parlers : celui de Massenya (*gol*), celui de l'est (*kibar*), celui de l'ouest et des rives du Chari entre Guélendeng et N'Djaména (*bangri*), et celui des rives du fleuve (*dam*). Dans le cœur de l'ancien royaume, un recensement de 1954 comptait environ 25 000 Barma pour 78 000 Arabes et 25 000 Peuls : les Barma dominaient l'État, les Arabes formaient la population la plus nombreuse, et les Peuls pesaient dans la vie religieuse.
+
+Le bagirmi compte de nombreux emprunts à l'arabe, liés à l'islamisation et au voisinage des éleveurs arabes, ainsi qu'un vocabulaire commercial emprunté au kanouri.
+
+### La langue et la recherche
+
+22 travaux en parlent ; le plus ancien remonte à 1816 : Ulrich J. Seetzen, *Proben Deutscher Volks-Mundarten*. Sa grammaire a été décrite par Roland C. Stevenson (1969, *Bagirmi Grammar*). Pour le lexique, on peut consulter Henri Gaden (1909, *Essai de Grammaire de la Langue Baguirmienne suivi de textes et de Vocubulaires Baguirmien-Français et Français-Baguirmien*) ; John M. Keegan et Mahamat Idriss Djibrine (2016, *Bagirmi Lexicon: Bagirmi-French / French-Bagirmi with Grammatical Introduction in English*). Son peuple a fait l'objet d'études ethnographiques, notamment Annie M. D. Lebeuf (1978, *L'ancien royaume du Baguirmi*) ; Hermann Forkl (1983, *Die Beziehungen der zentralsudanischen Reiche Bornu, Mandara und Bagirmi*) ; Gustav Nachtigal (1987, *The Chad Basin and Bagirmi*).
+
+### Noms et graphies
+
+**Barma** est le nom que se donnent les gens du Baguirmi (langue : *tar barma*) ; les Massa les appellent **damakay**. Le souverain porte le titre de **mbang**.
+
+Noms et graphies relevés : **Bagirmi**, Barma, Lisi, Tar Barma, Baghirmi, Bagrima, Bagrimi, Bagrimma, Baguirme, Baguirmi, Lis, Mbarma, Tar Bagrimma, Bagermi, Baghermi, Barma of Barth, Barma of Decorse, Begharmi, Begirma.
+
+### Écriture
+
+La forme écrite a été mise au point dans les années 1990 par les missionnaires Don et Orpha Raun ; une police et un clavier Keyman ont été créés en 2003.
+
+**Clavier** :
+
+- Keyman : clavier [« Tchad »](https://keyman.com/keyboards/sil_tchad) de la SIL Tchad (version 4.3.2, 2025, licence libre MIT), fait pour toutes les langues du pays selon l'alphabet national tchadien ; Windows, macOS, Linux, Android et iOS, ou [en ligne](https://keymanweb.com/#shu-latn,Keyboard_sil_tchad) sans rien installer ([mode d'emploi](https://help.keyman.com/keyboard/sil_tchad)). Les lettres spéciales se tapent avec le point-virgule suivi d'une lettre (`;b` → ɓ, `;d` → ɗ, `;e` → ɛ, `;f` → ə, `;n` → ŋ, `;o` → ɔ) et les tons avec une touche placée après la voyelle (`[` ton haut, `]` ton bas, `=` ton moyen).
+
+### Aujourd'hui
+
+Sur l'échelle de vitalité AES, elle est considérée comme **non menacée**.
+
 
 [← Revenir au catalogue des langues](../langues.qmd#bmi)
 

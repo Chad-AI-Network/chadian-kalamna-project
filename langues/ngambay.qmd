@@ -10,8 +10,8 @@ body-classes: kn-page-langue
 
 ```{=html}
 <div class="kn-lfiche kn-lfiche--page">
-  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">sba</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">ngam1268</span></span></p>
-  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">1 000 000</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Provinces</dt><dd>Logone Occidental, Logone Oriental, Mandoul, Moyen-Chari, N&#x27;Djamena</dd></div></dl>
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">sba</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">ngam1268</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Gamba, Gambaye, Gamblai, Ngambai, Sara-Ngambay, Gambai, Gamb-Lai, Sara Ngambai</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Population</dt><dd><span class="kn-num">2 157 000</span><span class="kn-lfiche__detail">du groupe au Tchad</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Région</dt><dd>Logone Occidental</dd></div><div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt><dd>Logone Occidental et Logone Oriental (départements de La Nya/Bébedjia et de La Nya Pendé, sous-préfecture de Goré) ; Mayo-Kebbi Ouest (département du Mayo-Dallah) ; Tandjilé et Mayo-Kebbi Est ; centre autour de Moundou</dd></div></dl>
   <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Central</li><li>Sara Central Logone</li></ol></section>
   <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">5 628</span> segments, 2 h 24 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">5 251</span> lignes, français et anglais</span></li><li><b>Alphabet</b><span>relevé, ci-dessous</span></li><li><b>Échantillon sonore</b><span>en écoute ci-dessous</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
 </div>
@@ -95,6 +95,65 @@ L'étude annonce **32 caractères**, la liste publiée en compte **34**. Le cara
 :::
 
 
+## Présentation
+
+### Le peuple et le territoire
+
+Le ngambay (*sara*, *sara ngambai*, *gambaye*) est la plus répandue des langues sara. On le parle dans le sud-ouest du Tchad (Logone Occidental et Oriental, Mandoul, Moyen-Chari, et jusqu'à N'Djaména) ainsi qu'au Cameroun et au Nigeria. On compte 1,38 million de locuteurs de première langue (2005-2013).
+
+Longtemps rattachés aux Mbaye, les Ngambaye ne sont reconnus comme un groupe distinct par les chercheurs qu'à partir de 1926. On les trouve à l'ouest de la Pendé, dans les deux Logone et le Mayo-Kebbi, et dans de nombreux villages de pêcheurs le long du Logone et du Chari, ainsi qu'au Cameroun (région de Garoua), au Nigeria et en Centrafrique. Une estimation publiée en 1987 leur attribuait environ 40 % des Sara.
+
+### Histoire
+
+Les Sara représentent près de 30 % de la population tchadienne et vivent aussi en Centrafrique et dans le nord du Cameroun. Une tradition les fait venir de la vallée du Nil et arriver au XVIe siècle, en partie pour fuir la traite ; c'est un récit d'origine, pas un fait établi par la linguistique. Razziés par le Baguirmi musulman, qui les appelait *kirdi*, ils sont soumis sous la colonisation au travail forcé, notamment pour le chemin de fer Congo-Océan (1922-1934). En 1940, les tirailleurs sara du Régiment de tirailleurs sénégalais du Tchad (RTST) soutiennent le ralliement du territoire à la France libre. Plus tôt scolarisés en français, les Sara ont dominé la vie politique après l'indépendance ; le premier président, François Tombalbaye (1918-1975), était sara.
+
+Les Ngambaye ont subi les razzias du Baguirmi au nord et des émirats peuls du Cameroun à l'ouest. Les premiers Européens n'arrivent pas avant 1905, et les premières missions en 1911 ; pourtant, dès 1945, Moundou est la ville du Tchad qui compte le plus de diplômés. L'opposition à la culture forcée du coton, les scandales des « cordes du chef » et les émeutes de l'époque coloniale se sont concentrés en pays ngambaye, la plus violente à Bébalem. C'est aussi en pays ngambaye qu'est né le Parti progressiste tchadien (PPT), d'abord opposé à la culture du coton.
+
+### Culture et traditions
+
+Le ngambay sert de langue véhiculaire entre locuteurs d'autres langues sara.
+
+La société sara est patrilinéaire, organisée en clans et en terres de lignage. Les *yondo*, rites d'initiation longtemps tenus secrets, marquent le passage à l'âge adulte. Le mot a voyagé loin : au Tibesti, les Teda appellent *yondo* un hochet que des femmes venues du sud y ont apporté, et qui signifie « initiation » chez les Sara. L'agriculture repose sur le mil, le sorgho, le manioc, l'igname et le coton.
+
+La religion traditionnelle distingue *Louah*, dieu créateur, de *Souh*, force du mal, et honore les ancêtres ; elle connaît aussi des pratiques totémiques. La majorité des Sara est aujourd'hui chrétienne ou fidèle aux religions traditionnelles, avec une minorité musulmane.
+
+Chez les Sara, l'unité sociale de base est le lignage, désigné par le nom de l'ancêtre masculin dont on se réclame : *gir ka* chez les Sara de l'est, *gin ka* au centre, *gel ka* à l'ouest. Le village est gouverné par les anciens ; quand plusieurs lignages y vivent, les aînés du lignage arrivé le premier président le conseil. L'administration coloniale a superposé à ce système des cantons dirigés par des chefs nommés, souvent choisis hors de l'autorité traditionnelle, et a regroupé les villages le long des routes. Le nouvel an commence avec la première nouvelle lune après la récolte : le lendemain, on chasse au filet et au feu, on offre le gibier et des libations aux ancêtres, puis on mange le premier repas de la nouvelle récolte.
+
+### La langue et la recherche
+
+Kalam-na en a relevé l'alphabet et publie un échantillon sonore sur la page de la langue.
+
+17 travaux en parlent ; le plus ancien remonte à 1851 : A. Petermann, *Progress of the African Mission, Consisting of Messrs. Richardson, Barth, and Overweg, to Central Africa*. Sa grammaire a été décrite par James Edward Thayer (1978, *The deep structure of the sentence in Sara-Ngambay dialogues: including a description of phrase, clause, and paragraph*) ; Ngabot G. Ndjerassem (1982, *Phonologie, morphologie et categories grammaticales du Ngambay de benoye (tchad méridional)*). Pour le lexique, on peut consulter Noël Mbaïndo le Djemadjioudjiel et Jacques Fédry (1979, *Lexique ngàmbáy-français, français-ngàmbáy*) ; Nangone Jacob Chata et coll. (2015, *Petit Dictionnaire de la Langue Ngambaye*). Des textes et des récits ont été publiés : Dingamtoudji Maikoubou (2010, *Su et Njaamgodo: Contes ngambayes du Tchad*).
+
+Outre les ouvrages cités, on compte un manuel d'apprentissage, *50 Lessons in Sara-Ngambay* (James Thayer et coll., 1971), une description du ngambay de Moundou par Charles Vandame et un recueil de proverbes ngambaye de Dingamtoudji Maikoubou (2004). En 2023, Sakayo Toadoum Sari et ses coauteurs ont publié le premier système de traduction automatique ngambay-français évalué par les pairs.
+
+### Noms et graphies
+
+**Ngambaye**, **Gambaye** (Gamba), **Sara-Ngambay**. Les Ngambaye se répartissent en plusieurs groupes : **Makoula** (Bao, Krim-Krim, Dadjilé), **Mang** (Bébalem, Bénoyé), **Mbaoua** le long du Logone, **Kilang** près de la frontière sud, **Dogo** et **Mbeur**. Le rite d'initiation équivalent au *yondo* s'appelle chez eux **lao**.
+
+Noms et graphies relevés : **Ngambay**, Gamba, Gambaye, Gamblai, Ngambai, Sara-Ngambay, Gambai, Gamb-Lai, Sara Ngambai, Bang-Bay, Moundou.
+
+### Écriture
+
+Il s'écrit en alphabet latin.
+
+L'orthographe en usage a été établie dans le cadre de l'Agence de coopération culturelle et technique ; le ngambay figure dans *Alphabets de langues africaines* (Hartell, UNESCO-SIL, 1993). La Bible complète en ngambay a paru en 1989, et des enregistrements audio en ngambay sont diffusés par Global Recordings Network.
+
+Les langues sara s'écrivent en alphabet latin, avec des lettres propres aux langues africaines (ɓ, ɗ, ə, ɛ, ɔ…) et la notation des tons. Une première réflexion d'ensemble sur l'orthographe des langues sara est due à Linda et James Thayer (*Orthography in the Sara languages*, 1969) ; Jean-Pierre Caprile et Jacques Fédry ont publié la même année une bibliographie du groupe sara qui recense de nombreux travaux ronéotypés ou manuscrits, souvent dus à des missionnaires. Le Centre d'études linguistiques du collège Charles-Lwanga, à Sarh, a joué un rôle central dans la lexicographie sara des années 1970 et 1980.
+
+L'alphabet ci-dessous est celui que relève l'*Étude des langues Sara du Tchad* (mars 2025), reproduit caractère pour caractère : les digrammes *mb*, *nd*, *ng* et *nj* y sont des lettres à part entière, et les voyelles au tilde souscrit (a̰, ḛ, ḭ, o̰, ṵ) s'ajoutent aux lettres ɓ, ɗ, ə et ɨ. L'étude annonce 32 caractères ; la liste publiée en compte 34.
+
+**Alphabet** : `a a̰ b ɓ d e ḛ ə g h i ḭ ɨ j k l m mb n nd ng nj o o̰ ↄ p r ɗ s t u ṵ w y`
+
+**Clavier** :
+
+- Keyman : clavier [« Tchad »](https://keyman.com/keyboards/sil_tchad) de la SIL Tchad (version 4.3.2, 2025, licence libre MIT), fait pour toutes les langues du pays selon l'alphabet national tchadien ; Windows, macOS, Linux, Android et iOS, ou [en ligne](https://keymanweb.com/#shu-latn,Keyboard_sil_tchad) sans rien installer ([mode d'emploi](https://help.keyman.com/keyboard/sil_tchad)). Pour cet alphabet, on tape `;b` → ɓ, `;d` → ɗ, `;f` → ə, `;k` → ɨ ; les signes diacritiques se tapent après la lettre : `_` (tilde souscrit). Sa table de frappe ne prévoit pas ↄ (U+2184 ; la lettre ɔ, elle, se tape avec `;o`).
+
+### Aujourd'hui
+
+Sur l'échelle de vitalité AES, elle est considérée comme **non menacée**.
+
+C'est l'une des seize langues sara du corpus Kalam-na.
 
 
 [← Revenir au catalogue des langues](../langues.qmd#sba)

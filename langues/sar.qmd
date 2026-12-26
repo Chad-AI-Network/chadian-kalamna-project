@@ -10,8 +10,8 @@ body-classes: kn-page-langue
 
 ```{=html}
 <div class="kn-lfiche kn-lfiche--page">
-  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">mwm</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">sarr1246</span></span></p>
-  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Locuteurs (L1)</dt><dd><span class="kn-num">83 000</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Province</dt><dd>Moyen-Chari</dd></div></dl>
+  <p class="kn-lfiche__ids"><span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> <span translate="no">mwm</span></span><span class="kn-lfiche__id">Glottocode <span translate="no">sarr1246</span></span><span class="kn-lfiche__aussi">Aussi : <span translate="no">Madjingai-ngama, Sara Madjingay</span></span></p>
+  <dl class="kn-lfiche__faits"><div class="kn-lfiche__fait"><dt>Famille</dt><dd>Nilo-saharienne<span class="kn-lfiche__detail">Soudanique central</span></dd></div><div class="kn-lfiche__fait"><dt>Population</dt><dd><span class="kn-num">596 000</span><span class="kn-lfiche__detail">du groupe au Tchad</span></dd></div><div class="kn-lfiche__fait"><dt>Vitalité</dt><dd><span class="kn-jauge" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span> vigoureuse <span class="kn-cat__code" translate="no">EGIDS 6a</span><span class="kn-lfiche__detail">risque faible</span></dd></div><div class="kn-lfiche__fait"><dt>Région</dt><dd>Mandoul</dd></div><div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt><dd>Moyen-Chari et Mandoul : cantons de Sarh, Koumra, Balimba, Bessada, Bédaya, Djoli, Matékaga et Koumogo</dd></div></dl>
   <section class="kn-lfiche__rubrique"><h3>Classification</h3><ol class="kn-lignee" translate="no"><li>Central Sudanic</li><li>Sara-Bongo-Bagirmi</li><li>SBB Occidental</li><li>Nuclear SBB Occidental</li><li>Saraic</li><li>Sara Central</li><li>Sara Central Chari</li></ol></section>
   <section class="kn-lfiche__rubrique"><h3>Ressources Kalam-na</h3><ul class="kn-lfiche__res"><li><b>Corpus audio</b><span><span class="kn-num">3 488</span> segments, 3 h 53 de parole</span></li><li><b>Corpus de traduction</b><span><span class="kn-num">8 037</span> lignes, français et anglais</span></li><li><b>Alphabet</b><span>relevé, ci-dessous</span></li><li><b>Échantillon sonore</b><span>en écoute ci-dessous</span></li><li><b>Modèle</b><span>aucun publié à ce jour</span></li></ul></section>
 </div>
@@ -94,6 +94,72 @@ Relevé dans l'étude de mars 2025. Les digrammes *mb*, *nd*, *ng*, *nj* sont de
 L'étude annonce **32 caractères**, la liste publiée en compte **34**. Le caractère *ↄ* y est le point de code U+2184, là où la notation phonétique emploie *ɔ* (U+0254).
 :::
 
+
+## Présentation
+
+### Le peuple et le territoire
+
+Le sar (*sara*, *madjingay*) est une langue sara du groupe oriental, langue véhiculaire de Sarh, la grande ville du Moyen-Chari. Dialectes : sar et nar. Le recensement de 1993 comptait 180 000 locuteurs.
+
+La langue n'est parlée qu'au Tchad.
+
+Les Madjingaye du Moyen-Chari, autour de Koumra, forment un groupe très homogène d'environ 100 000 personnes (estimation publiée en 1987), arrivé sur son territoire à la fin du XVIIe siècle. Leurs plus proches parents sont les Nar, les Goulaye et les Ngama.
+
+Les **Nar** (environ 38 000) vivent sur les deux rives du Mandoul, surtout dans le canton de Koumra. Ils sont réputés excellents musiciens (on leur attribue l'invention du balafon), n'ont pas de chefferie hiérarchique et ont une organisation sociale très égalitaire.
+
+### Histoire
+
+Les Sara représentent près de 30 % de la population tchadienne et vivent aussi en Centrafrique et dans le nord du Cameroun. Une tradition les fait venir de la vallée du Nil et arriver au XVIe siècle, en partie pour fuir la traite ; c'est un récit d'origine, pas un fait établi par la linguistique. Razziés par le Baguirmi musulman, qui les appelait *kirdi*, ils sont soumis sous la colonisation au travail forcé, notamment pour le chemin de fer Congo-Océan (1922-1934). En 1940, les tirailleurs sara du Régiment de tirailleurs sénégalais du Tchad (RTST) soutiennent le ralliement du territoire à la France libre. Plus tôt scolarisés en français, les Sara ont dominé la vie politique après l'indépendance ; le premier président, François Tombalbaye (1918-1975), était sara.
+
+Razziés à de nombreuses reprises par le Baguirmi, les deux centres madjingaye, Koumra et Bédaya, furent pris par Rabih en 1888-1889. Bédaya reste le siège du *mbang* des Madjingaye et un très grand centre religieux. Les missions y ont peu pénétré : la première implantation protestante date de 1925, l'influence catholique de 1952.
+
+Bédaya, ville natale du président Tombalbaye, est l'un des principaux sites du *yondo* : jusqu'à un millier de jeunes gens pouvaient y être initiés en même temps. Les rites, qui se tenaient autrefois tous les cinq à dix ans, transmettent aux non-initiés, qui ne peuvent pas se marier, les traditions et les symboles secrets des Sara.
+
+### Culture et traditions
+
+Le sar attire les locuteurs de langues plus petites des alentours, comme le noy.
+
+La société sara est patrilinéaire, organisée en clans et en terres de lignage. Les *yondo*, rites d'initiation longtemps tenus secrets, marquent le passage à l'âge adulte. Le mot a voyagé loin : au Tibesti, les Teda appellent *yondo* un hochet que des femmes venues du sud y ont apporté, et qui signifie « initiation » chez les Sara. L'agriculture repose sur le mil, le sorgho, le manioc, l'igname et le coton.
+
+La religion traditionnelle distingue *Louah*, dieu créateur, de *Souh*, force du mal, et honore les ancêtres ; elle connaît aussi des pratiques totémiques. La majorité des Sara est aujourd'hui chrétienne ou fidèle aux religions traditionnelles, avec une minorité musulmane.
+
+Chez les Sara, l'unité sociale de base est le lignage, désigné par le nom de l'ancêtre masculin dont on se réclame : *gir ka* chez les Sara de l'est, *gin ka* au centre, *gel ka* à l'ouest. Le village est gouverné par les anciens ; quand plusieurs lignages y vivent, les aînés du lignage arrivé le premier président le conseil. L'administration coloniale a superposé à ce système des cantons dirigés par des chefs nommés, souvent choisis hors de l'autorité traditionnelle, et a regroupé les villages le long des routes. Le nouvel an commence avec la première nouvelle lune après la récolte : le lendemain, on chasse au filet et au feu, on offre le gibier et des libations aux ancêtres, puis on mange le premier repas de la nouvelle récolte.
+
+### La langue et la recherche
+
+Kalam-na en a relevé l'alphabet et publie un échantillon sonore sur la page de la langue.
+
+20 travaux en parlent ; le plus ancien remonte à 1897 : Maurice Delafosse, *Essai sur le peuple et la langue Sara*. Sa grammaire a été décrite par Pierre Palayer (1989, *La langue Sar (sud du Tchad)*). Pour le lexique, on peut consulter Rassemngué Todonane et John M. Keegan (2011, *Lexique Nar*) ; Gotengaye Constant et John M. Keegan (2016, *Dictionnaire Sar*). Son peuple a fait l'objet d'études ethnographiques, notamment James Edward Thayer (1968, *The Chad Republic, the Sara and related tribes (a cultural outline)*) ; Joseph Fortier (1982, *Histoire du pays Sara (Sar du Moyen-Chari)*) ; Ellen P. Brown (1983, *Nourrir les gens, nourrir les haines*).
+
+Jacques Hallaire a consacré aux contes sar du Moyen-Chari un ouvrage de 578 pages, *Au confluent des traditions de la savane et de la forêt* (CEFOD, 1987), ainsi que des études sur les noms et les prières traditionnelles du pays sara.
+
+### Noms et graphies
+
+Au sens strict, seuls les **Sara Madjingaye** (Madjingay) ont droit au nom de *Sara*, un nom lui-même impropre, selon le dictionnaire historique de Samuel Decalo ; le **nar** est un dialecte du sar.
+
+Noms et graphies relevés : **Sar**, Madjingai-ngama, Sara Madjingay, Sara, Kumra, Madjingay, Nar, Sar-Madjingay, Sara de Bessada, Sara de Yabanda, Sara of Delafosse, Sara-Nar, Sara-madjinngaye.
+
+### Écriture
+
+Une Bible en sar a été publiée (éditions de 2006 et de 2010).
+
+Les langues sara s'écrivent en alphabet latin, avec des lettres propres aux langues africaines (ɓ, ɗ, ə, ɛ, ɔ…) et la notation des tons. Une première réflexion d'ensemble sur l'orthographe des langues sara est due à Linda et James Thayer (*Orthography in the Sara languages*, 1969) ; Jean-Pierre Caprile et Jacques Fédry ont publié la même année une bibliographie du groupe sara qui recense de nombreux travaux ronéotypés ou manuscrits, souvent dus à des missionnaires. Le Centre d'études linguistiques du collège Charles-Lwanga, à Sarh, a joué un rôle central dans la lexicographie sara des années 1970 et 1980.
+
+L'alphabet ci-dessous est celui que relève l'*Étude des langues Sara du Tchad* (mars 2025), reproduit caractère pour caractère. Proche de celui du ngambay, il s'en distingue par la lettre ᶉ et n'a pas de ə ; les digrammes *mb*, *nd*, *ng* et *nj* y sont des lettres à part entière.
+
+**Alphabet** : `a a̰ b ɓ d e ḛ g h i ḭ ɨ j k l m mb n nd ng nj o o̰ ↄ p r ᶉ ɗ s t u ṵ w y`
+
+**Clavier** :
+
+- Keyman : clavier [« Tchad »](https://keyman.com/keyboards/sil_tchad) de la SIL Tchad (version 4.3.2, 2025, licence libre MIT), fait pour toutes les langues du pays selon l'alphabet national tchadien ; Windows, macOS, Linux, Android et iOS, ou [en ligne](https://keymanweb.com/#shu-latn,Keyboard_sil_tchad) sans rien installer ([mode d'emploi](https://help.keyman.com/keyboard/sil_tchad)). Pour cet alphabet, on tape `;b` → ɓ, `;d` → ɗ, `;k` → ɨ ; les signes diacritiques se tapent après la lettre : `_` (tilde souscrit). Sa table de frappe ne prévoit pas ↄ (U+2184 ; la lettre ɔ, elle, se tape avec `;o`), ᶉ.
+
+### Aujourd'hui
+
+Le *mbang* de Bédaya, souverain coutumier des Sara Madjingaye, est l'une des grandes figures de l'autorité traditionnelle du sud. Les associations sara le décrivent comme « l'expression vivante de notre identité, le gardien de notre cohésion sociale et le pivot de la médiation locale ». Son autorité, antérieure aux circonscriptions administratives modernes, croise parfois celle des chefs de canton : en 2025, les sept chefs de canton sara madjingaye du Mandoul et du Moyen-Chari ont contesté certaines de ses décisions, et une tentative de réconciliation à Bédaya a échoué en février 2026.
+
+Sur l'échelle de vitalité AES, elle est considérée comme **non menacée**.
+
+C'est l'une des seize langues sara du corpus Kalam-na. L'article sara de 2025 lui associait le code bjv ; le catalogue a retenu mwm.
 
 
 [← Revenir au catalogue des langues](../langues.qmd#mwm)

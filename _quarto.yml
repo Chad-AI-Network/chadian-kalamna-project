@@ -7,7 +7,7 @@ project:
     - images/**
     - "!images/originaux/**"
     - "!data/recherche.yml"
-    # L'atlas....
+    # atlas....
     - "!data/atlas_langues_tchad.csv"
     - "!data/atlas_source_brut.csv"
 
@@ -15,7 +15,6 @@ lang: fr
 
 website:
   title: "Kalam-na"
-  # Adresse publique du site
   site-url: "https://kalam-na.org"
   repo-url: "https://github.com/Chad-AI-Network/Corpus-Chadian-Languages"
   description: >-
@@ -23,7 +22,7 @@ website:
     manquent et développe les technologies de la parole et du langage qui les
     rendront utilisables dans les outils numériques. Programme de recherche linguistique de Chad AI Network.
   favicon: assets/img/favicon.svg
-  # Image d'aperçu par défaut...; chaque
+  # default apercu image...; chaque
   # article a la sienne.
   image: assets/img/partage/kalam-na.png
   open-graph: true
@@ -47,7 +46,11 @@ website:
           - text: "Collaborer"
             href: collaborer.qmd    
       - text: "Langues"
-        href: langues.qmd
+        menu:
+          - text: "Catalogue des langues"
+            href: langues.qmd
+          - text: "Atlas linguistique"
+            href: atlas.qmd
         
       - text: "Recherche"
         href: recherche.qmd
@@ -89,7 +92,8 @@ format:
     code-overflow: wrap
     highlight-style: github
     # MathML natif : rendu par le navigateur, sans MathJax ni polyfill
-    # chargés depuis un CDN : déterminant sur connexion lente.
+    # chargés depuis un CDN (nous devons avoir une autre technique pour s'en passer
+    # sinon il sera déterminant sur connexion lente.
     html-math-method: mathml
     fig-cap-location: bottom
     tbl-cap-location: bottom

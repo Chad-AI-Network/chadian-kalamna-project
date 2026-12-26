@@ -150,7 +150,7 @@
   <span class="kn-nuage__leg kn-nuage__leg--ns">Nilo-saharienne <b>46</b></span>
   <span class="kn-nuage__leg kn-nuage__leg--nc">Niger-Congo <b>23</b></span>
   <span class="kn-nuage__leg kn-nuage__leg--doc">Documentée par Kalam-na <b>13</b></span>
-  <span class="kn-nuage__note">127 langues, regroupées par famille</span>
+  <!--<span class="kn-nuage__note">127 langues, regroupées par famille</span> -->
   <a class="kn-nuage__lien" href="langues.html">Explorer les 127 langues <span aria-hidden="true" translate="no">&rarr;</span></a>
 </figcaption>
 </figure>

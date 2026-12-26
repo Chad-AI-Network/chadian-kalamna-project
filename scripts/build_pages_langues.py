@@ -1,22 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Génère une fiche .qmd par langue effectivement documentée.
-
-Les fiches sont dérivées de data/langues_tchad.csv : modifier le CSV puis
-relancer ce script suffit, il n'y a jamais à éditer les .qmd à la main.
+Génère une fiche makdown par langue effectivement documentée.
 
 Seules les langues portant une valeur dans la colonne `page` reçoivent une
 fiche. Les autres restent dans le catalogue, sans page dédiée : une fiche
 vide donnerait à croire qu'une documentation existe là où il n'y en a pas.
-
-Usage :  python3 scripts/build_pages_langues.py
 """
 from __future__ import annotations
 
 import csv
 import html
 import pathlib
+import re
+
+from build_langues import regions as regions_de  # même règle que le catalogue
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "data" / "langues_tchad.csv"
@@ -120,7 +118,11 @@ def fiche(r: dict) -> str:
             sources.append((champ, s))
 
     # --- identifiants -----------------------------------------------------
-    aussi = [x for x in (r.get("nom_atlas"), r.get("nom_ethnologue")) if x and x != nom]
+    aussi, vus = [], {nom.lower()}
+    for x in [r.get("nom_atlas"), r.get("nom_ethnologue")] + (r.get("autres_noms") or "").split(","):
+        x = (x or "").strip()
+        if x and x.lower() not in vus and x != "Chad":
+            vus.add(x.lower()); aussi.append(x)
     ids = []
     if iso:
         ids.append(f'<span class="kn-lfiche__id"><abbr title="Code ISO 639-3">ISO</abbr> '
@@ -132,25 +134,29 @@ def fiche(r: dict) -> str:
         ids.append(f'<span class="kn-lfiche__aussi">Aussi : <span translate="no">{h(", ".join(dict.fromkeys(aussi)))}</span></span>')
 
     # --- faits essentiels -------------------------------------------------
-    provs = [p for p in (r.get("region_atlas") or "").split(" ; ") if p]
+    provs = regions_de(r)[0] if (r.get("region_tchad") or r.get("localisation")) else []
     phylum = r.get("phylum") or r.get("famille_auteur") or ""
     br = branche(r) or (r.get("groupe") if not r.get("phylum") else "")
     faits = (
         fait("Famille", h(phylum), h(br) if br else "")
-        + fait("Locuteurs (L1)", f'<span class="kn-num">{fr(int(float(r["locuteurs"])))}</span>' if r.get("locuteurs") else "",
-               "")
+        + fait("Population", (f'<span class="kn-num">{fr(int(float(r["locuteurs"])))}</span>'
+                              + (f' à <span class="kn-num">{fr(int(float(r["locuteurs_max"])))}</span>' if r.get("locuteurs_max") else ""))
+               if r.get("locuteurs") and r.get("region_tchad") is not None and r.get("ethnologue") == "autochtone" else "",
+               "du groupe au Tchad" if r.get("locuteurs") and r.get("ethnologue") == "autochtone" else "")
         + fait("Vitalité", (jauge(r) + " " + h(EGIDS.get(r["egids"], "")) +
                             f' <span class="kn-cat__code" translate="no">EGIDS {h(r["egids"])}</span>') if r.get("egids") else "",
                f"risque {h((r.get('risque') or '').lower())}" if r.get("risque") else "")
-        + fait("Provinces" if len(provs) > 1 else "Province", h(", ".join(provs)) if provs else h(r.get("region") or ""))
+        + fait("Régions" if len(provs) > 1 else "Région", h(", ".join(provs)) if provs else h(r.get("region") or ""))
+        + (f'<div class="kn-lfiche__fait kn-lfiche__fait--large"><dt>Départements et villages</dt>'
+           f'<dd>{h(r["localisation"])}</dd></div>' if r.get("localisation") else "")
     )
     if r.get("phylum"):
         src("Famille", SOURCES["eth"])
     elif r.get("famille_auteur"):
         src("Famille", r.get("famille_auteur_source") or "")
-    if r.get("locuteurs") or r.get("egids") or provs:
-        src("Provinces, locuteurs et vitalité", SOURCES["atlas"])
-    elif r.get("region"):
+    if r.get("egids"):
+        src("Vitalité", SOURCES["atlas"])
+    if not provs and r.get("region"):
         src("Zone citée", r["source"].split(" ; ")[-1])
 
     # --- classification ----------------------------------------------------
@@ -294,35 +300,23 @@ def fiche(r: dict) -> str:
         )
         src("Tokeniseur", "Harane (2024), « Tokenization des langues tchadiennes »")
 
-    # --- compléments : seulement ce qui apporte une information ------------
-    compl = []
-    if not iso:
-        compl.append(("Inventaire", "Absente de l'inventaire Ethnologue pour le Tchad et sans code "
-                      "ISO 639-3 : elle ne figure pas au catalogue, mais son corpus compte "
-                      "dans les volumes publiés."))
-    if r.get("localite"):
-        compl.append(("Localités citées", r["localite"]))
-    if r.get("notes_atlas") and not r["notes_atlas"].startswith("Ethnologue:"):
-        compl.append(("Note de terrain", r["notes_atlas"]))
-    if r.get("arbitrage") and iso:
-        compl.append(("À vérifier", r["arbitrage"]))
-    if r.get("atlas_motif"):
-        compl.append(("Code de l'atlas",
-                      f"L'atlas porte cette langue sous le code « {r['atlas_iso_fichier']} ». {r['atlas_motif']}"))
-    if compl:
-        out.append("\n## Compléments\n")
-        out.append(
-            "```{=html}\n<dl class=\"kn-lfiche__liste\">"
-            + "".join(fait(t, h(v)) for t, v in compl)
-            + "</dl>\n```\n"
-        )
-
     # --- sources : regroupées ----------------------------------------------
     regroupe: dict[str, list[str]] = {}
     for champ, s_ in sources:
         regroupe.setdefault(s_, [])
         if champ not in regroupe[s_]:
             regroupe[s_].append(champ)
+    # --- description (data/langues_descriptions.md, la même que dans le catalogue)
+    desc = ROOT / "data" / "langues_descriptions.md"
+    if iso and desc.exists():
+        texte = re.sub(r"<!--.*?-->", "", desc.read_text(encoding="utf-8"), flags=re.S)
+        m = re.search(rf"^## {iso} ·[^\n]*\n(.*?)(?=^## |\Z)", texte, flags=re.M | re.S)
+        if m:
+            corps = re.split(r"^### Références", m.group(1), flags=re.M)[0]
+            # « À vérifier » : notes de travail, gardées dans le fichier, pas publiées
+            corps = re.sub(r"^### À vérifier\n.*?(?=^### |\Z)", "", corps, flags=re.M | re.S).strip()
+            out.append("\n## Présentation\n\n" + corps + "\n")
+
     out.append(f"\n[← Revenir au catalogue des langues](../langues.qmd{'#' + iso if iso else ''})\n")
     return "\n".join(out) + "\n"
 

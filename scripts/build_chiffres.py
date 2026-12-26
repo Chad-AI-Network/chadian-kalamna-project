@@ -6,12 +6,6 @@ verte par langue documentée, une case orange par langue sara enregistrée
 (une case en contour signalerait une langue de l'étude encore sans audio),
 une case vide en pointillé pour le modèle qui n'est pas encore publié.
 
-Sources
-  - tous les chiffres : assets/data/langues.json, lui-même issu de
-    data/langues_tchad.csv.py).
-  - 16 langues sara-baguirmi : posts/langues_sara.qmd, premier paragraphe ;
-    depuis novembre 2026, les seize ont un corpus audio et un corpus de
-    traduction.
 """
 from __future__ import annotations
 
@@ -45,6 +39,11 @@ def main() -> None:
     r, langues = d["resume"], d["langues"]
     total, doc, audio, modeles = r["repertoriees"], r["documentees"], r["corpus_audio"], r["modeles"]
     assert total == len(langues), "le résumé et la liste des langues ne concordent pas"
+    # Depuis décembre 2026, d'autres langues ont un corpus (audio brut zaghawa,
+    # textes de l'arabe tchadien, du dazaga…) : ce bloc ne compte que le corpus sara.
+    hors_sara = [l for l in langues if l.get("audio_heures_brutes") or l.get("lignes_plus_de")]
+    audio -= sum(1 for l in hors_sara if l.get("audio_heures_brutes"))
+    lignes_sara = r["total_lignes_traduction"] - int(sum(l.get("lignes_traduction") or 0 for l in hors_sara if l.get("lignes_plus_de")))
     assert audio <= SARA_ETUDIEES
 
     # Une case par langue. Gris : répertoriée. Vert : documentée.
@@ -58,7 +57,7 @@ def main() -> None:
              cases=cases(["doc"] * doc), mod=""),
         dict(n=SARA_ETUDIEES, titre="Langues sara au corpus",
              texte=(f"{fr(r['total_audios'])} segments, {duree(r['total_minutes'])} de parole ; "
-                    f"{fr(r['total_lignes_traduction'])} lignes pour la traduction."
+                    f"{fr(lignes_sara)} lignes pour la traduction."
                     if audio == SARA_ETUDIEES else
                     f"{audio} ont un corpus audio\u00a0: {fr(r['total_audios'])} segments, {duree(r['total_minutes'])}."),
              cases=cases(["audio"] * audio + ["vide"] * (SARA_ETUDIEES - audio)), mod=""),

@@ -1,0 +1,155 @@
+---
+title: "Un atlas pour les 127 langues du Tchad : où elles se parlent, combien de locuteurs, et ce que l'on sait vraiment"
+author: "Abdel-aziz Harane Abounounou"
+date: "2027-01-05"
+categories: [Données, Atlas, Cartographie, Démographie]
+couverture: "assets/img/mosaique/couv-atlas.svg"
+image: "../assets/img/partage/couv-atlas.png"
+description: >-
+  Kalam-na ouvre un atlas linguistique interactif du Tchad. Région par région,
+  langue par langue, il montre où l'on parle quoi, avec des chiffres sourcés.
+---
+
+::: {.kn-bref}
+En bref
+
+- Le programme a désormais un **[atlas linguistique interactif](../atlas.qmd)** : une carte du Tchad où chaque langue a son point, ses régions, ses noms, sa famille, ses dialectes, ses chiffres et ses ressources.
+- Le **Guéra** est la région la plus diverse du pays : **34 langues** y sont parlées. Suivent le **Moyen-Chari (23)** et la **Tandjilé (20)**. Au nord, le **Tibesti**, l'**Ennedi-Est** et l'**Ennedi-Ouest** n'en comptent qu'une chacun, sans l'arabe tchadien.
+- L'**arabe tchadien** est compté comme langue "véhiculaire" (_on n'aime pas utiliser ce terme_) dans les **23 régions**.
+- Le **3e recensement (RGPH-3)** a fini sa collecte le **6 août 2026**, mais aucun chiffre de population n'est encore publié : nos effectifs restent des estimations, chacune avec sa source.
+- En vérifiant les chiffres, nous avons trouvé des erreurs. Le chiffre du zaghawa (360 000) était le total mondial et non celui du Tchad. Le muskum était placé dans la mauvaise région. Trois langues sont éteintes, quatre presque.
+
+**_Attiser votre curiosité !_**
+:::
+
+Dans le seul Guéra se parlent le dangaléat, le kenga, le migaama, le mukulu, le bidiyo et une trentaine d'autres langues ; entre voisins qui ne partagent pas la même, on passe à l'arabe tchadien. Dans l'Ennedi, nos sources ne citent qu'une langue : le zaghawa, avec le parler des Bideyat. Entre ces deux extrêmes, il y a tout le Tchad : 127 langues, trois grandes familles, des langues de plusieurs millions de personnes et d'autres qui n'ont plus qu'une poignée de locuteurs âgés.
+
+Notre [catalogue](../langues.qmd) les décrivait une par une. Il manquait de quoi les **voir ensemble** : savoir, en un coup d'œil, ce qui se parle dans une région, jusqu'où une langue s'étend, ce qui la relie au Soudan ou au Cameroun. C'est le rôle de l'atlas que nous ouvrons aujourd'hui. Cet article raconte comment nous l'avons construit, ce que nous avons appris en chemin et où s'arrête ce que l'on sait.
+
+![L'atlas linguistique à l'ouverture : la liste des 127 langues à gauche, la carte à droite. Chaque point est une langue ; sa couleur dit sa famille, sa taille la population estimée.](../images/blog/atlas/atlas-accueil.png){#fig-atlas-accueil fig-alt="Vue globale de l'atlas linguistique de Kalam-na : un panneau à gauche avec la recherche et la liste des langues, la carte du Tchad à droite avec des points colorés par famille."}
+
+## Ce que montre l'atlas
+
+On clique sur une langue, dans la liste ou sur la carte, et la carte se recentre sur elle. Le panneau de gauche rassemble alors tout ce que le catalogue sait d'elle :
+
+- ses **noms** : le nom d'usage, ceux que donnent les voisins, les graphies d'Ethnologue, de Glottolog et de l'atlas du projet ;
+- sa **famille** et sa **classification** complète, puis ses **dialectes** tels que Glottolog les recense ;
+- **où elle se parle** : les régions, les départements, les villages cités, les localités que l'on a pu situer sur la carte, et les pays voisins où elle vit aussi ;
+- sa **population**, avec la source et l'année de chaque chiffre, et les autres estimations quand elles divergent ;
+- sa **vitalité** : l'échelle EGIDS, le risque de disparition et, pour toutes les langues, l'échelle AES de Glottolog ;
+- les **ressources Kalam-na** : corpus audio, corpus de traduction, alphabet ;
+- la **présentation** longue de la langue, déjà rédigée pour le catalogue : le peuple, l'histoire, la culture, l'écriture.
+
+On peut aussi cliquer sur une **région** : le panneau liste alors toutes les langues qui y sont parlées, avec leur répartition par famille.
+
+::: {layout-ncol="2"}
+![Le zaghawa : Wadi Fira, Ennedi-Est et Ennedi-Ouest, et le Soudan cité parmi les pays.](../images/blog/atlas/atlas-zaghawa.png){#fig-atlas-zaghawa fig-alt="L'atlas centré sur le zaghawa : les régions du Wadi Fira et de l'Ennedi colorées en vert, le panneau de la langue à gauche."}
+
+![Le Guéra : 34 langues de la région, plus l'arabe tchadien comme langue véhiculaire.](../images/blog/atlas/atlas-guera.png){#fig-atlas-guera fig-alt="L'atlas centré sur la région du Guéra, avec la liste de ses langues et les noms des langues sur la carte."}
+:::
+
+L'atlas marche aussi sur téléphone : le panneau devient un tiroir que l'on fait glisser du bas de l'écran.
+
+![Sur mobile, le masalit : Ouaddaï et Sila.](../images/blog/atlas/atlas-mobile-masalit.png){#fig-atlas-mobile width="45%" fig-alt="L'atlas sur un écran de téléphone : la carte du Ouaddaï et du Sila en haut, la fiche du masalit en bas."}
+
+## Une région, combien de langues ?
+
+C'était la question la plus simple, et le premier défaut de l'atlas : certaines régions affichaient trop peu de langues, parce qu'une langue n'y figurait que si le catalogue la plaçait dans sa **région principale**. Une langue parlée à cheval sur trois régions n'apparaissait que dans une.
+
+Nous avons donc repris chaque fiche. Une langue compte maintenant dans **toutes** les régions où une source la situe : la région principale, celles que nomme sa localisation détaillée et celles qu'ajoute un complément sourcé. Le zaghawa est le cas d'école : il compte au Wadi Fira, dans l'Ennedi-Est et dans l'Ennedi-Ouest, et la fiche rappelle qu'il se parle aussi au Soudan.
+
+![Nombre de langues parlées dans chaque région, sans l'arabe tchadien, véhiculaire partout.](../images/blog/atlas/carte-langues-par-region.svg){#fig-carte-regions fig-alt="Carte du Tchad dont les régions sont colorées en vert selon le nombre de langues qui y sont parlées, de 1 au Tibesti et dans l'Ennedi à 34 au Guéra."}
+
+La carte dit une chose très nette : **la diversité est au centre et au sud**. Le Guéra (34 langues) est un véritable conservatoire : les langues hadjeraï, tchadiques pour la plupart, y vivent souvent à l'échelle d'un massif ou d'un canton. Le Moyen-Chari (23) et la Tandjilé (20) prolongent ce foyer vers le sud, avec les langues sara-baguirmiennes et adamawa. Au nord, le désert et l'élevage nomade dessinent de grands territoires à une ou deux langues : le tedaga au Tibesti, le zaghawa dans l'Ennedi, le dazaga et le tedaga au Borkou.
+
+![Les mêmes chiffres, région par région.](../images/blog/atlas/barres-langues-par-region.svg){#fig-barres-regions fig-alt="Diagramme en barres horizontales du nombre de langues par région, du Guéra (34) au Tibesti et à l'Ennedi (1)."}
+
+Deux précautions. D'abord, ces chiffres **comptent des langues, pas des locuteurs** : le Logone Occidental n'a que 3 langues de la région, mais le ngambay y rassemble à lui seul l'essentiel de la population. Ensuite, les limites viennent d'OCHA (régions de 2016, départements de 2017) : les départements créés depuis n'y figurent pas.
+
+## L'arabe tchadien, partout mais pas de la même façon
+
+L'arabe tchadien posait un problème particulier. Il est langue maternelle surtout au centre et au sud, mais il est surtout la langue que l'on partage : au marché, sur la route, entre deux villages qui ne parlent pas la même langue. Selon l'OIF (*La langue française dans le monde*, 2014, citée par Wikipédia), il serait parlé par environ **60 % de la population**, dont 10 % comme langue maternelle et 50 % comme langue seconde. Aucune source ne publie, en revanche, de liste région par région.
+
+Nous l'avons donc placé dans **les 23 régions comme langue véhiculaire**, ce que l'équipe constate sur le terrain en 2026 : il se parle aujourd'hui presque partout, même si, dans certaines régions, seule une partie de la population le parle couramment. Sur la carte, ses régions sont **hachurées** et non pleines, pour ne pas le confondre avec une langue maternelle de la région.
+
+![L'arabe tchadien : les 23 régions hachurées, signe d'une langue véhiculaire.](../images/blog/atlas/atlas-arabe-tchadien.png){#fig-atlas-shu fig-alt="L'atlas centré sur l'arabe tchadien : toutes les régions du Tchad hachurées en orange clair."}
+
+## Combien de locuteurs ? Ce que le recensement n'a pas encore dit
+
+C'est ici que l'atlas doit être le plus honnête.
+
+Le Tchad a recensé sa population en **1993** (6 279 931 habitants) et en **2009** (11 039 873 habitants, chiffre définitif de l'INSEED). Le **troisième recensement (RGPH-3)** a bien eu lieu : sa cartographie a commencé le 11 avril 2025, un recensement pilote s'est tenu du 28 février au 20 mars 2026, et le dénombrement, lancé le 20 juin 2026, s'est achevé le 6 août 2026 avec **4 314 752 ménages** recensés. Mais au 21 décembre 2026, l'INSEED n'a publié **ni population totale, ni chiffres par région, par ethnie ou par langue**. La publication sera progressive.
+
+![Les recensements du Tchad, de 1993 au RGPH-3.](../images/blog/atlas/frise-recensements.svg){#fig-frise fig-alt="Frise chronologique : RGPH-1 en 1993, RGPH-2 en 2009, cartographie du RGPH-3 en 2025, dénombrement du 20 juin au 6 août 2026, résultats à venir."}
+
+En attendant, la population du pays n'est connue que par projections, et elles divergent : **21,56 millions** en 2026 selon les Nations unies (World Population Prospects 2024), **20,03 millions** selon la projection affichée par l'INSEED.
+
+Aucun recensement tchadien publié ne donne d'ailleurs la **langue maternelle**. Celui de 2009 regroupe « plus de 150 ethnies en 22 grands groupes » : Sara 26,6 %, Arabes 12,9 %, Kanembou 8,5 %, Ouaddaïens 7,2 %, Gorane 6,9 %, selon l'Observatoire national du dividende démographique. Ce sont des appartenances, pas des langues.
+
+Les chiffres de notre catalogue sont donc des **estimations**. En les vérifiant une à une, nous avons compris d'où venait la plupart : ce sont des **effectifs de groupes** publiés par Joshua Project, et non des nombres de locuteurs de langue maternelle. Les deux peuvent être très éloignés. Pour le sar, Joshua Project donne 596 000 personnes, alors que le recensement de 1993 comptait 180 000 locuteurs. Pour le laal, les chiffres vont de 2 300 personnes à 750 locuteurs. Désormais, chaque fiche dit **de quel chiffre il s'agit, d'où il vient et de quelle année il date**, et garde les autres estimations sous « Autres estimations ».
+
+## Ce que la vérification a corrigé
+
+| Langue | Avant | Après | Pourquoi |
+|:---|:---|:---|:---|
+| Zaghawa [zag] | 360 000 | **209 000** au Tchad (Joshua Project, 2026) ; 363 000 au total, dans 3 pays | 360 000 était le total mondial, pas le chiffre du Tchad. On y ajoute 12 000 Bideyat (Beri). |
+| Karang [kzr] | 3 800 ; aucune région | **3 700**, Logone Oriental ; l'essentiel des locuteurs vit au Cameroun | 3 800 était le chiffre du groupe bakha, de langue karanga [kth]. |
+| Muskum [mje] | Chari-Baguirmi | **Mayo-Kebbi Est**, langue **éteinte** à la fin des années 1970 | Le village de Muskum se trouve au bord du Logone, à l'ouest de Guélengdeng. |
+| Mararit [mgb] | 62 000 | **93 000** (Ethnologue, 2023) | Le chiffre du catalogue était ancien. |
+| Naba [mne], baguirmi [bmi], kanembou [kbl], mararit [mgb], masmadjé [mes] | régions incomplètes | **+** Hadjer-Lamis ; Guéra ; Chari-Baguirmi et N'Djamena ; Sila ; Guéra | Localités citées par les sources, retrouvées dans ces régions. |
+| Birgit [btf] | 4 régions | **+ Guéra** | Cantons Moubi Goz et Moubi Zarga, selon l'Atlas du Guéra (2016). |
+| Langue des signes [cds] | Chari-Baguirmi, N'Djamena | **+ Moyen-Chari, Logone Occidental** | Associations et écoles de sourds à Sarh et à Moundou. |
+| Berakou, horo | sans chiffre | **éteintes** | 2 locuteurs du berakou en 1995 ; le horo s'est éteint au XXe siècle. |
+| Goundo, noy, mabire, massalat | sans chiffre | **presque éteintes** : 30 (1998), 36 (1993), 3 (2001), 10 (1991) | Les locuteurs sont passés à des langues voisines. |
+| Boor, saba | sans chiffre | **300** et **4 400** (Joshua Project, 2026) | Cases vides comblées. |
+
+: Les principales corrections du catalogue et de l'atlas (décembre 2026). {#tbl-corrections}
+
+Il reste **une seule** langue sans aucun effectif publié : le **buso** [bso]. Ethnologue le dit « en danger », parlé seulement par des personnes âgées, sans donner de nombre. Nous ne l'inventerons pas.
+
+### Masalit et massalat : deux langues, pas une
+
+Les noms se ressemblent et prêtent souvent à confusion. Le **masalit** [mls] est une langue vigoureuse, bien parlée au Tchad (Ouaddaï : Assoungha, Adré ; Sila) et au Soudan, au Darfour-Ouest autour d'El Geneina. Depuis 2023, la plupart des réfugiés soudanais arrivés au Tchad viennent du Darfour-Ouest et sont masalit : ils ont fui El Geneina pour la ville frontalière d'Adré. La langue est donc d'autant plus présente le long de la frontière. Le **massalat** [mdg] est une autre langue : il était parlé à l'est du Batha et au nord du Guéra, et Ethnologue n'en comptait plus que dix locuteurs en 1991. Ethnologue additionne d'ailleurs les deux dans son total de 980 000. Le catalogue les sépare, et chaque fiche renvoie à l'autre.
+
+## Ce que Kalam-na a déjà collecté
+
+L'atlas montre aussi, langue par langue, ce que le projet a rassemblé :
+
+- **16 parlers sara** (dont quatre sans code ISO propre : bebote, daba, kabana, nar) : environ **35 heures** d'audio transcrit, 58 647 segments, et des dizaines de milliers de lignes traduites vers le français et l'anglais ;
+- **zaghawa** : plus de **200 heures d'audio brut**, enregistrées avec le consentement écrit des participants, et des transcriptions en écriture beria erfe en cours ;
+- **arabe tchadien** : plus de **100 000 lignes** de texte parallèle pour la traduction automatique ;
+- **dazaga**, **tedaga**, **masalit** et **mundang** : plus de **10 000 lignes** chacune pour la traduction automatique ;
+- **19 alphabets complets**, publiés dans la section « Écriture » des fiches.
+
+Au total, le catalogue recense au moins **212 000 lignes** de texte parallèle. Il reste pourtant plus de 90 langues pour lesquelles le projet n'a encore rien collecté. L'atlas sert aussi à cela : montrer où sont les manques.
+
+## Comment l'atlas est construit, et comment le compléter
+
+L'atlas ne dessine que ce qui est documenté.
+
+- **Les zones colorées sont des régions administratives**, celles où une source situe la langue. Elles ne tracent pas l'aire exacte de la langue : nous n'avons dessiné aucune frontière linguistique à la main.
+- **Le point d'une langue** est son point de référence dans Glottolog 5.2 : une position indicative, au centre de son aire générale. Pour 19 langues transfrontalières, ce point tombe hors du Tchad ; il est alors cerclé de pointillés.
+- **Les villes et villages** que citent nos sources ont été cherchés dans le répertoire « Chad - Villages » de l'INSEED et d'OCHA, publié sur Humanitarian Data Exchange, et dans GeoNames : 23 152 localités en tout. L'atlas place ainsi 331 mentions de lieux, pour 117 langues : 252 villes et villages cités, et 79 repères (« au sud de Mongo »), marqués d'un point creux. Quand plusieurs villages portent le même nom et que rien ne permet de trancher, ou que le nom est absent du répertoire, la localité reste « non située » (49 cas).
+- **On peut chercher un lieu** : en tapant « Bitkine », « Goz Beïda » ou le nom d'un village, on voit les langues que les sources y citent, celles citées à moins de 40 km, puis celles du département et de la région.
+
+
+Quand l'INSEED publiera les résultats du RGPH-3, nous les ajouterons région par région, sans effacer les estimations actuelles : chacune gardera sa source et sa date, pour que l'on puisse toujours retracer d'où vient chaque chiffre.
+_Nous vous tiendrons au courant de la publication des résultats, et de la mise à jour de l'atlas, sur notre [fil LinkedIn](https://linkedin.com/company/chadainetwork)._
+
+## Sources
+
+- INSEED, *Résultats globaux définitifs du RGPH-2* : <http://www.inseedtchad.com/img/pdf/rapport_resultats_definitifs_rapport.pdf>
+- INSEED, « Le Tchad a bouclé son premier recensement entièrement numérique » : <https://www.inseed.td/actualites/le-tchad-a-boucle-son-premier-recensement-entierement-numerique>
+- UNFPA Tchad, lancement de la cartographie du RGPH-3 (avril 2025) et de la phase pilote (2026) : <https://chad.unfpa.org/fr/news/le-tchad-lance-la-phase-de-cartographie-du-troisi%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population-et>
+- Onama, clôture des opérations du RGPH-3 : <https://www.onama.td/rgph-3-le-coordonnateur-national-annonce-la-cloture-officielle-des-operations-plus-de-43-millions-de-menages-recenses-au-tchad/>
+- Observatoire national du dividende démographique (ONDD) : <https://www.ondd.td/publies/rapport/5.pdf>
+- Nations unies, World Population Prospects 2024, via Statistics Times : <https://statisticstimes.com/demographics/country/chad-population.php>
+- Joshua Project, groupes du Tchad : <https://joshuaproject.net/countries/CD>
+- CEFAN, Université Laval, « Tchad » : <https://www.axl.cefan.ulaval.ca/afrique/tchad.htm>
+- Glottolog 5.2 : <https://glottolog.org>
+- INSEED et OCHA Tchad, « Chad - Villages », Humanitarian Data Exchange : <https://data.humdata.org/dataset/chad-populated-places-settlements>
+- GeoNames : <https://www.geonames.org> ; Natural Earth : <https://www.naturalearthdata.com>
+- Wikipédia (en), articles « Masalit language », « Mararit language », « Birgit language », « Laal language », « Sar language », « Goundo language », « Berakou language », « Karang language » ; N. Constant, Université du Massachusetts, localisations Ethnologue (2011) : <http://people.umass.edu/nconstan/representatives/missing.html>
+- The New Humanitarian, « Inside Darfur's neglected refugee crisis » (février 2024) : <https://www.thenewhumanitarian.org/opinion/first-person/2024/02/26/inside-darfur-neglected-refugee-crisis>
+- OCHA, *Flash Update #38, New Sudanese Refugee Influx into Chad* (décembre 2025) : <https://reliefweb.int/report/sudan/flash-update-38-new-sudanese-refugee-influx-chad-29-december-2025>
+- Library of Congress, *Chad: A Country Study* : <https://countrystudies.us/chad/19.htm>
